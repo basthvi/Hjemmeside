@@ -10,6 +10,8 @@ Workflowet `.github/workflows/update-news.yml` henter RSS fra DR, Børsen og Ver
 
 Scriptet `scripts/update_news.py` bruger kun Python-standardbiblioteket. Hver RSS-kilde hentes uafhængigt; fejl fra én kilde stopper ikke behandling af de andre. Nyhedskort viser overskrift, kilde, dato og et link til originalartiklen. Korte RSS-resuméer bruges kun til kategorisering og til mulige tematiske aktiekoblinger.
 
+På højre side ligger en personlig aktieliste med de syv selskaber fra briefet. Søg efter selskab eller ticker, tilføj/fjern aktier, eller indtast en anden ticker. Listen gemmes lokalt i browseren. Hvert selskab kan åbnes i TradingViews diagramvisning; siden henter ikke kurser.
+
 ## Manuel opdatering
 
 Kør `python scripts/update_news.py` fra repository-roden. JSON-filen er tom fra start og fyldes, når scriptet eller workflowet har kørt med mindst én tilgængelig feedkilde.
