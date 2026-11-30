@@ -25,7 +25,7 @@ FEEDS = [
 KEYWORDS = {
     "økonomi": [
         "økonomi", "økonomisk", "finans", "rente", "inflation", "bnp", "konjunktur",
-        "regnskab", "aktie", "børs", "investering", "skat", "bank", "marked", "valuta",
+        "regnskab", "aktie", "børs", "investering", "skat", "bank", "aktiemarked", "finansmarked", "valuta",
         "virksomhed", "erhverv", "budget", "forbrug", "arbejdsløshed", "eksport", "import",
     ],
     "ledelse": [
@@ -35,7 +35,7 @@ KEYWORDS = {
     ],
     "teknik": [
         "teknologi", "teknisk", "kunstig intelligens", " ai ", "software", "hardware", "digital",
-        "cyber", "it-", "chip", "robot", "data", "app", "internet", "programmering", "computer",
+        "cyber", "it-", "chip", "robot", "databrud", "datacenter", "app", "internet", "programmering", "computer",
         "elektronik", "tele", "version2", "tech", "open source", "sikkerhedshul",
     ],
     "samfund": [
@@ -98,10 +98,13 @@ def parse_date(raw: str) -> str | None:
 def categorize(title: str, summary: str) -> str:
     text = f" {clean_text(title).casefold()} {clean_text(summary).casefold()} "
     scores = {
-        category: sum(text.count(term.casefold()) for term in terms)
+        category: sum(
+            len(re.findall(r"(?<!\w)" + re.escape(term.strip().casefold()) + r"(?!\w)", text))
+            for term in terms
+        )
         for category, terms in KEYWORDS.items()
     }
-    # Generelle ord som "data" eller "arbejde" tæller kun som svagt signal.
+    # Ord matches som hele ord, så fx et julemarked ikke tæller som finansmarked.
     if max(scores.values(), default=0) == 0:
         return "samfund"
     return max(KEYWORDS, key=lambda category: scores[category])
