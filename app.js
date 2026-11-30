@@ -11,16 +11,17 @@
     { symbol: 'DKIGI.CO', name: 'Danske Invest Global Indeks, klasse DKK d', category: 'danmark', initials: 'DI', currency: 'DKK', isin: 'DK0010263052' }
   ];
 
-  const NEWS = [
-    { category: 'økonomi', time: '07:12', title: 'Renter, inflation og den danske husholdning', summary: 'Et roligt blik på de nøgletal, der påvirker købekraften, boligmarkedet og virksomhedernes planer.', source: 'Danmarks Statistik', url: 'https://www.dst.dk/da/Statistik/emner/oekonomi' },
-    { category: 'ledelse', time: '07:05', title: 'Når AI flytter ind i bestyrelseslokalet', summary: 'Ansvarlig brug af ny teknologi er blevet en ledelsesopgave med både muligheder og nye spørgsmål.', source: 'Erhvervsstyrelsen', url: 'https://erhvervsstyrelsen.dk/' },
-    { category: 'teknik', time: '06:58', title: 'Teknologiinvesteringer med længere horisont', summary: 'Markedets fokus rækker ud over næste produktlancering: infrastruktur, energi og afkast er også en del af regnestykket.', source: 'DR Viden', url: 'https://www.dr.dk/viden' },
-    { category: 'samfund', time: '06:45', title: 'Grøn omstilling møder hverdagens økonomi', summary: 'Omstillingen påvirker virksomheder, arbejdspladser og forbrugere i forskelligt tempo.', source: 'DR Nyheder', url: 'https://www.dr.dk/nyheder' }
+  const NEWS_FEEDS = [
+    { name: 'DR', url: 'https://www.dr.dk/nyheder/service/feeds/allenyheder' },
+    { name: 'TV 2', url: 'https://feeds.services.tv2.dk/api/feeds/nyheder/rss' },
+    { name: 'Finans', url: 'https://feeds.jp.dk/finans/frontpage/' }
   ];
+  let NEWS = [];
 
   const state = { marketFilter: 'teknologi', newsFilter: 'alle', quotes: new Map(), quoteErrors: new Map(), portfolio: loadPortfolio(), dialog: null, activeHolding: null, editingPurchaseId: null, historical: null, manualMode: false, quoteLoadId: 0, searchLoadId: 0 };
   const $ = (selector) => document.querySelector(selector);
   const newsList = $('#news-list');
+  const newsStatus = $('#news-status');
   const marketList = $('#market-list');
   const quoteStatus = $('#quote-status');
   const portfolioList = $('#portfolio-list');
@@ -87,7 +88,7 @@
     items.forEach((item) => {
       const article = document.createElement('article');
       article.className = 'news-card';
-      const time = document.createElement('time'); time.className = 'news-time'; time.textContent = item.time;
+      const time = document.createElement('time'); time.className = 'news-time'; time.textContent = item.time; if (item.published) time.dateTime = item.published.toISOString();
       const content = document.createElement('div');
       const category = document.createElement('span'); category.className = 'news-category';
       const dot = document.createElement('span'); dot.className = 'category-dot'; dot.setAttribute('aria-hidden', 'true');
@@ -97,7 +98,69 @@
       const source = document.createElement('a'); source.className = 'news-read'; source.href = item.url; source.target = '_blank'; source.rel = 'noopener noreferrer'; source.textContent = `Læs mere hos ${item.source} ↗`;
       content.append(category, title, summary, source); article.append(time, content); newsList.append(article);
     });
-    if (!items.length) newsList.textContent = 'Der er ingen nyheder i denne kategori.';
+    if (!items.length) {
+      const empty = document.createElement('p'); empty.className = 'market-empty';
+      empty.textContent = NEWS.length ? 'Ingen aktuelle overskrifter i denne kategori.' : 'Der er ingen aktuelle overskrifter at vise lige nu.';
+      newsList.append(empty);
+    }
+  }
+
+  function classifyNews(title, summary, source) {
+    const text = `${title} ${summary} ${source}`.toLocaleLowerCase('da-DK');
+    if (['ai', 'kunstig intelligens', 'software', 'teknolog', 'tech', 'chip', 'digital', 'it-branche', 'semiconductor'].some((word) => text.includes(word))) return 'teknik';
+    if (['ledelse', 'direktør', 'topchef', 'bestyrelse', 'ceo', 'chef', 'virksomhedsled', 'erhvervsleder'].some((word) => text.includes(word))) return 'ledelse';
+    if (['økonomi', 'økonomisk', 'rente', 'inflation', 'aktie', 'aktiemarked', 'børs', 'finans', 'investering', 'krone', 'regnskab', 'skat', 'bank', 'fond', 'vækst', 'marked'].some((word) => text.includes(word))) return 'økonomi';
+    return 'samfund';
+  }
+
+  function parseRss(xml, sourceName) {
+    const documentNode = new DOMParser().parseFromString(xml, 'application/xml');
+    if (documentNode.querySelector('parsererror')) throw new Error(`${sourceName} sendte et ugyldigt RSS-feed.`);
+    const entries = [...documentNode.querySelectorAll('item, entry')];
+    return entries.map((entry) => {
+      const read = (selector) => entry.querySelector(selector)?.textContent?.trim() || '';
+      const title = read('title');
+      const linkNode = entry.querySelector('link');
+      const rawUrl = linkNode?.getAttribute('href') || linkNode?.textContent?.trim() || read('guid');
+      let url;
+      try { const parsed = new URL(rawUrl); if (parsed.protocol === 'https:' || parsed.protocol === 'http:') url = parsed.href; } catch { return null; }
+      const rawDate = read('pubDate') || read('published') || read('updated');
+      const parsedDate = rawDate ? new Date(rawDate) : new Date();
+      const published = Number.isNaN(parsedDate.getTime()) ? null : parsedDate;
+      const summaryText = read('description') || read('summary') || read('content');
+      const summary = summaryText.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 180);
+      if (!title || !url) return null;
+      return { title, url, source: sourceName, summary, published, category: classifyNews(title, summary, sourceName), time: published ? new Intl.DateTimeFormat('da-DK', { hour: '2-digit', minute: '2-digit' }).format(published) : '—' };
+    }).filter(Boolean);
+  }
+
+  async function fetchNewsFeed(feed) {
+    const target = `https://corsproxy.io/?url=${encodeURIComponent(feed.url)}`;
+    const response = await fetch(target, { signal: AbortSignal.timeout(14000), headers: { Accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml' } });
+    if (!response.ok) throw new Error(`${feed.name} svarede med HTTP ${response.status}.`);
+    return parseRss(await response.text(), feed.name);
+  }
+
+  async function refreshNews() {
+    newsStatus.className = 'editorial-note'; newsStatus.textContent = 'Henter aktuelle overskrifter …';
+    const results = await Promise.allSettled(NEWS_FEEDS.map(fetchNewsFeed));
+    const feeds = results.filter((result) => result.status === 'fulfilled').flatMap((result) => result.value);
+    const failures = results.filter((result) => result.status === 'rejected').length;
+    const cutoff = Date.now() - 36 * 60 * 60 * 1000;
+    NEWS = feeds.filter((item) => !item.published || item.published.getTime() >= cutoff)
+      .sort((a, b) => (b.published?.getTime() || 0) - (a.published?.getTime() || 0))
+      .filter((item, index, items) => items.findIndex((other) => other.title.toLocaleLowerCase('da-DK') === item.title.toLocaleLowerCase('da-DK')) === index)
+      .slice(0, 8);
+    renderNews();
+    if (results.every((result) => result.status === 'rejected')) {
+      newsStatus.className = 'editorial-note is-error'; newsStatus.textContent = 'Nyhedsfeedene kunne ikke hentes. Prøv at genindlæse siden senere.';
+    } else if (!NEWS.length) {
+      newsStatus.className = 'editorial-note'; newsStatus.textContent = 'Feedene svarer, men der er ingen overskrifter fra de seneste 36 timer.';
+    } else if (failures) {
+      newsStatus.className = 'editorial-note'; newsStatus.textContent = `${NEWS.length} aktuelle overskrifter hentet. En eller flere kilder svarer ikke.`;
+    } else {
+      newsStatus.className = 'editorial-note'; newsStatus.textContent = `${NEWS.length} overskrifter fra de seneste 36 timer · Opdateret ${new Intl.DateTimeFormat('da-DK', { hour: '2-digit', minute: '2-digit' }).format(new Date())}.`;
+    }
   }
 
   function setActiveFilter(selector, attribute, value) {
@@ -411,7 +474,7 @@
     const now = new Date();
     $('#today-label').textContent = new Intl.DateTimeFormat('da-DK', { weekday: 'long', day: 'numeric', month: 'long' }).format(now);
     $('.news-heading .eyebrow').textContent = `${new Intl.DateTimeFormat('da-DK', { weekday: 'long' }).format(now).toUpperCase()} · DAGSBRIEFING`;
-    renderNews(); renderMarket(); renderPortfolio(); bindEvents(); refreshQuotes();
+    renderNews(); renderMarket(); renderPortfolio(); bindEvents(); refreshQuotes(); refreshNews();
   }
 
   init();

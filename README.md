@@ -17,4 +17,4 @@ Aktuelle og historiske dagskurser samt instrumentsøgning hentes fra Yahoo Finan
 
 Portefølje og køb gemmes i browserens `localStorage` på den lokale enhed. Data sendes ikke til repositoryet. Beregninger foretages pr. instrument i dets handelsvaluta; beløb i forskellige valutaer lægges ikke sammen. Kurtage, skat og valutaomkostninger indgår ikke.
 
-Nyhedslisten er et redaktionelt temaoverblik med links til videre læsning, ikke en live nyhedsfeed.
+Nyhedslisten henter aktuelle overskrifter fra DR, TV 2 og Finans' RSS-feeds gennem den samme browserkompatible proxy. Den samler artikler fra de seneste 36 timer; kategorier tilordnes automatisk ud fra overskrift og resumé. RSS-kilder og proxy kan være utilgængelige; i så fald vises en fejl i nyhedskolonnen.
