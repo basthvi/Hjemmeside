@@ -51,32 +51,6 @@
         <span class="welcome-grain" aria-hidden="true"></span>
       </section>
 
-      <section id="mail-section" class="mail-section" aria-labelledby="mail-heading">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">DIN INDBAKKE</p>
-            <h2 id="mail-heading">Ulæste mails</h2>
-          </div>
-          <div class="mail-heading-actions">
-            <span id="mail-count" class="mail-count" aria-live="polite">— ulæste</span>
-            <button id="mail-connect" class="mail-connect" type="button">Forbind Gmail</button>
-          </div>
-        </div>
-        <p id="mail-status" class="news-status" role="status" aria-live="polite">Forbind Gmail for at se antallet og de nyeste ulæste mails i din indbakke.</p>
-        <div id="mail-list" class="mail-list"></div>
-        <details class="mail-setup" id="mail-setup">
-          <summary>Første gang? Klargør Gmail-adgang</summary>
-          <p>Opret et OAuth-klient-id til en webapp, aktivér Gmail API, og tilføj <code>https://basthvi.github.io</code> som godkendt JavaScript-oprindelse. Tilføj også den skrivebeskyttede tilladelse <code>gmail.metadata</code> i OAuth-samtykket. Indsæt klient-id'et her. Din Google-konto skal eventuelt være tilføjet som testbruger.</p>
-          <a href="https://console.cloud.google.com/auth/clients" target="_blank" rel="noopener noreferrer">Åbn Google Cloud Console ↗</a>
-          <form id="mail-client-form" class="mail-client-form">
-            <label for="mail-client-id">OAuth-klient-id</label>
-            <input id="mail-client-id" name="clientId" type="text" inputmode="url" autocomplete="off" placeholder="…apps.googleusercontent.com" required>
-            <button type="submit">Gem klient-id</button>
-          </form>
-          <p class="mail-privacy">Hjemmesiden henter kun ulæst antal og mailoverskrifter direkte til din browser. Mailindhold og adgangstoken gemmes ikke her.</p>
-        </details>
-      </section>
-
       <section id="ro" class="daily-note" aria-labelledby="greeting">
         <div class="daily-copy">
           <p class="eyebrow" id="date-label">DIT ØJEBLIK</p>
