@@ -60,31 +60,6 @@
         <time id="local-clock" class="clock" aria-label="Lokal tid i København">--:--</time>
       </section>
 
-      <section class="soundtrack-section" aria-labelledby="soundtrack-heading">
-        <div class="soundtrack-heading">
-          <div>
-            <p class="eyebrow">MUSIK TIL DIT ØJEBLIK</p>
-            <h2 id="soundtrack-heading">Dagens soundtrack</h2>
-          </div>
-          <span class="soundtrack-mark" aria-hidden="true">♫</span>
-        </div>
-        <div class="soundtrack-feature">
-          <div>
-            <p id="soundtrack-recommendation" class="soundtrack-recommendation">Rolig indie til en langsom morgen</p>
-            <p id="soundtrack-based-on" class="soundtrack-based-on">Baseret på Indie</p>
-          </div>
-          <div class="soundtrack-actions">
-            <a id="soundtrack-link" class="soundtrack-link" href="https://open.spotify.com/search/rolig%20indie%20morgen" target="_blank" rel="noopener noreferrer">Find på Spotify <span aria-hidden="true">↗</span></a>
-            <button id="soundtrack-new" class="soundtrack-new" type="button">Nyt forslag</button>
-          </div>
-        </div>
-        <fieldset class="soundtrack-preferences">
-          <legend>Vælg dine yndlingsgenrer</legend>
-          <div id="soundtrack-genres" class="soundtrack-genres"></div>
-        </fieldset>
-        <p id="soundtrack-status" class="soundtrack-status" role="status" aria-live="polite">Forslaget følger dine valgte genrer. Dine valg gemmes i denne browser.</p>
-      </section>
-
       <div class="content-grid">
         <section class="news-section" aria-labelledby="news-heading">
           <div class="section-heading">
@@ -136,6 +111,31 @@
           <p class="signal-empty">Sammenhænge vises, når dagens overskrifter er indlæst.</p>
         </div>
       </section>
+      <section class="mystery-section" aria-labelledby="mystery-heading">
+        <div class="mystery-heading">
+          <div>
+            <p class="eyebrow">ET MINUTS PAUSE</p>
+            <h2 id="mystery-heading">Dagens tekniske mysterium</h2>
+          </div>
+          <p>En lille gåde om flyvning og ingeniørkunst.</p>
+        </div>
+        <div class="mystery-layout">
+          <div id="mystery-illustration" class="mystery-illustration" role="img" aria-label="Illustration til dagens gåde"></div>
+          <div class="mystery-copy">
+            <p id="mystery-topic" class="mystery-topic">Flyvning</p>
+            <h3 id="mystery-question" class="mystery-question"></h3>
+            <div class="mystery-actions">
+              <button id="mystery-answer-button" class="mystery-answer-button" type="button" aria-expanded="false" aria-controls="mystery-answer">Vis svaret</button>
+              <button id="mystery-next" class="mystery-next" type="button">Ny gåde</button>
+            </div>
+            <div id="mystery-answer" class="mystery-answer" hidden>
+              <h4>Svaret</h4>
+              <p id="mystery-answer-text"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <footer class="footer"><span class="footer-brand">morgenbrief</span><span>Et roligt overblik. Ét skridt ad gangen.</span></footer>
     </main>
   </body>
