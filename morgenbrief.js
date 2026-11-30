@@ -7,7 +7,6 @@
   const themeIcon = document.querySelector('#theme-icon');
   const weatherSummary = document.querySelector('#weather-summary');
   const weatherArt = document.querySelector('#weather-art');
-  let forecastSpeech = 'Vejrudsigten for Kalundborg er ved at blive hentet.';
   const weatherTypes = ['is-clear', 'is-partly-cloudy', 'is-overcast', 'is-foggy', 'is-drizzly', 'is-rainy', 'is-snowy', 'is-stormy', 'is-windy', 'is-night', 'is-unavailable'];
   const weatherCodes = {
     0: { label: 'Skyfrit', type: 'is-clear' },
@@ -114,7 +113,6 @@
       current: 'temperature_2m,weather_code,cloud_cover,wind_speed_10m,is_day',
       temperature_unit: 'celsius',
       wind_speed_unit: 'kmh',
-      daily: 'weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_speed_10m_max',
       timezone: 'Europe/Copenhagen'
     });
     try {
@@ -131,22 +129,6 @@
       const weather = describeWeather(current.weather_code, Number(current.wind_speed_10m) || 0, Number(current.cloud_cover) || 0);
       const temperature = new Intl.NumberFormat('da-DK', { maximumFractionDigits: 0 }).format(current.temperature_2m);
       const summary = `Kalundborg · ${weather.label} · ${temperature} °C`;
-      const daily = data.daily;
-      if (daily && Number.isFinite(daily.weather_code?.[0])) {
-        const forecast = describeWeather(Number(daily.weather_code[0]), Number(daily.wind_speed_10m_max?.[0]) || 0, 0);
-        const low = daily.temperature_2m_min?.[0];
-        const high = daily.temperature_2m_max?.[0];
-        const rain = daily.precipitation_probability_max?.[0];
-        const parts = [`Vejrudsigten for i dag i Kalundborg: ${forecast.label.toLocaleLowerCase('da-DK')}.`];
-        if (Number.isFinite(low) && Number.isFinite(high)) {
-          const number = new Intl.NumberFormat('da-DK', { maximumFractionDigits: 0 });
-          parts.push(`Temperaturen bliver mellem ${number.format(low)} og ${number.format(high)} grader.`);
-        }
-        if (Number.isFinite(rain)) parts.push(`Der er op til ${Math.round(rain)} procents chance for nedbør.`);
-        forecastSpeech = parts.join(' ');
-      } else {
-        forecastSpeech = `Vejret i Kalundborg lige nu: ${weather.label.toLocaleLowerCase('da-DK')}, ${temperature} grader.`;
-      }
       weatherSummary.textContent = summary;
       weatherArt.classList.remove(...weatherTypes);
       weatherArt.classList.add(weather.type);
@@ -154,7 +136,6 @@
       if (Number(current.is_day) === 0) weatherArt.classList.add('is-night');
       weatherArt.setAttribute('aria-label', `Vejret i Kalundborg: ${weather.label}, ${temperature} grader`);
     } catch (error) {
-      forecastSpeech = 'Vejrudsigt for Kalundborg er midlertidigt utilgængelig.';
       weatherSummary.textContent = 'Kalundborg · Vejrdata er midlertidigt utilgængelige';
       weatherArt.classList.remove(...weatherTypes);
       weatherArt.classList.add('is-unavailable');
@@ -523,54 +504,137 @@
 
 
 
-  function stopBriefing() {
-    if (!('speechSynthesis' in window)) return;
-    window.speechSynthesis.cancel();
-    briefingPlay.hidden = false;
-    briefingStop.hidden = true;
+
+  const soundtrackStorageKey = 'morgenbrief.soundtrack.genres.v1';
+  const soundtrackGenreOptions = [
+    { id: 'indie', label: 'Indie', recommendations: [
+      { title: 'Rolig indie til en langsom morgen', query: 'rolig indie morgen' },
+      { title: 'Blød indie til en stille start', query: 'soft indie morning' },
+      { title: 'Indie med plads til at vågne', query: 'indie chill morning' }
+    ] },
+    { id: 'ambient', label: 'Ambient', recommendations: [
+      { title: 'Blød ambient til en stille morgen', query: 'calm ambient morning' },
+      { title: 'Luftige toner til en langsom start', query: 'peaceful ambient' },
+      { title: 'Ambient ro til dagens første timer', query: 'ambient relaxation morning' }
+    ] },
+    { id: 'jazz', label: 'Jazz', recommendations: [
+      { title: 'Dæmpet jazz til dagens første kop', query: 'soft jazz morning' },
+      { title: 'Rolig jazz uden hastværk', query: 'mellow jazz' },
+      { title: 'Blød jazz til en stille morgen', query: 'relaxing jazz morning' }
+    ] },
+    { id: 'acoustic', label: 'Akustisk', recommendations: [
+      { title: 'Akustiske toner til et roligt tempo', query: 'acoustic chill morning' },
+      { title: 'Blid guitar til dagens første skridt', query: 'soft acoustic guitar' },
+      { title: 'Akustisk ro til en langsom morgen', query: 'calm acoustic playlist' }
+    ] },
+    { id: 'lofi', label: 'Lo-fi', recommendations: [
+      { title: 'Lo-fi beats til en langsom start', query: 'lofi morning chill' },
+      { title: 'Rolige beats til dagens første timer', query: 'lofi calm morning' },
+      { title: 'Lo-fi ro til en stille stund', query: 'chill lofi beats' }
+    ] },
+    { id: 'classical', label: 'Klassisk', recommendations: [
+      { title: 'Klaverstykker til et klart sind', query: 'peaceful classical piano' },
+      { title: 'Klassisk ro til en ny dag', query: 'calm classical music' },
+      { title: 'Stille klassiske toner til morgenen', query: 'soft classical morning' }
+    ] },
+    { id: 'soul', label: 'Soul', recommendations: [
+      { title: 'Varm soul til en blød morgen', query: 'smooth soul morning' },
+      { title: 'Rolig soul til en stille start', query: 'relaxing soul music' },
+      { title: 'Blød soul til dagens første øjeblik', query: 'soft soul playlist' }
+    ] },
+    { id: 'electronic', label: 'Elektronisk', recommendations: [
+      { title: 'Melodisk elektronisk til en rolig rytme', query: 'melodic electronic chill' },
+      { title: 'Luftig elektronisk til en stille morgen', query: 'ambient electronic chill' },
+      { title: 'Rolige elektroniske toner til dagen', query: 'downtempo electronic' }
+    ] }
+  ];
+  let selectedSoundtrackGenres = loadSoundtrackGenres();
+  let lastSoundtrackRecommendation = '';
+
+  function loadSoundtrackGenres() {
+    const defaults = ['indie', 'ambient', 'acoustic'];
+    try {
+      const saved = JSON.parse(localStorage.getItem(soundtrackStorageKey) || 'null');
+      if (Array.isArray(saved)) return saved.filter((id) => soundtrackGenreOptions.some((genre) => genre.id === id));
+    } catch (error) {
+      console.warn('Dine musikgenrer kunne ikke indlæses.', error);
+    }
+    return defaults;
   }
 
-  function playBriefing() {
-    if (!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) {
-      briefingPlay.textContent = 'Tale understøttes ikke her';
-      briefingPlay.disabled = true;
+  function saveSoundtrackGenres() {
+    try {
+      localStorage.setItem(soundtrackStorageKey, JSON.stringify(selectedSoundtrackGenres));
+      return true;
+    } catch (error) {
+      document.querySelector('#soundtrack-status').textContent = 'Valgene kunne ikke gemmes i denne browser.';
+      return false;
+    }
+  }
+
+  function renderSoundtrackGenres() {
+    const container = document.querySelector('#soundtrack-genres');
+    container.replaceChildren();
+    soundtrackGenreOptions.forEach((genre) => {
+      const label = document.createElement('label');
+      label.className = 'soundtrack-genre';
+      const input = document.createElement('input');
+      input.type = 'checkbox';
+      input.name = 'soundtrack-genre';
+      input.value = genre.id;
+      input.checked = selectedSoundtrackGenres.includes(genre.id);
+      input.addEventListener('change', () => {
+        selectedSoundtrackGenres = [...container.querySelectorAll('input:checked')].map((item) => item.value);
+        saveSoundtrackGenres();
+        renderSoundtrack(true);
+      });
+      const text = document.createElement('span');
+      text.textContent = genre.label;
+      label.append(input, text);
+      container.append(label);
+    });
+  }
+
+  function renderSoundtrack(chooseNew = false) {
+    const recommendation = document.querySelector('#soundtrack-recommendation');
+    const basedOn = document.querySelector('#soundtrack-based-on');
+    const link = document.querySelector('#soundtrack-link');
+    const status = document.querySelector('#soundtrack-status');
+    const newButton = document.querySelector('#soundtrack-new');
+    const selected = soundtrackGenreOptions.filter((genre) => selectedSoundtrackGenres.includes(genre.id));
+    if (!selected.length) {
+      recommendation.textContent = 'Vælg mindst én genre for at få et forslag.';
+      basedOn.textContent = '';
+      link.hidden = true;
+      newButton.disabled = true;
+      status.textContent = 'Vælg dine yndlingsgenrer ovenfor. Valgene gemmes i denne browser.';
       return;
     }
-    window.speechSynthesis.cancel();
-    const greeting = document.querySelector('#greeting').textContent.trim();
-    const date = new Intl.DateTimeFormat('da-DK', {
-      timeZone: 'Europe/Copenhagen',
-      weekday: 'long',
-      day: 'numeric',
-      month: 'long',
-      year: 'numeric'
-    }).format(new Date());
-    const utterance = new SpeechSynthesisUtterance(`${greeting} Det er ${date}. ${forecastSpeech}`);
-    utterance.lang = 'da-DK';
-    utterance.rate = 0.94;
-    utterance.pitch = 1;
-    utterance.volume = 0.9;
-    const danishVoice = window.speechSynthesis.getVoices().find((voice) => voice.lang.toLocaleLowerCase('da-DK').startsWith('da'));
-    if (danishVoice) utterance.voice = danishVoice;
-    utterance.onstart = () => {
-      briefingPlay.hidden = true;
-      briefingStop.hidden = false;
-    };
-    utterance.onend = () => {
-      briefingPlay.hidden = false;
-      briefingStop.hidden = true;
-    };
-    utterance.onerror = () => {
-      briefingPlay.hidden = false;
-      briefingStop.hidden = true;
-    };
-    window.speechSynthesis.speak(utterance);
+    link.hidden = false;
+    newButton.disabled = false;
+    const pool = selected.flatMap((genre) => genre.recommendations.map((item) => ({
+      ...item,
+      genreId: genre.id,
+      genreLabel: genre.label,
+      key: `${genre.id}:${item.query}`
+    })));
+    let choices = chooseNew ? pool.filter((item) => item.key !== lastSoundtrackRecommendation) : pool;
+    if (!choices.length) choices = pool;
+    const choice = choices[Math.floor(Math.random() * choices.length)];
+    lastSoundtrackRecommendation = choice.key;
+    recommendation.textContent = choice.title;
+    basedOn.textContent = `Baseret på ${choice.genreLabel}`;
+    link.href = `https://open.spotify.com/search/${encodeURIComponent(choice.query)}`;
+    status.textContent = `Forslaget er valgt fra dine genrer: ${selected.map((genre) => genre.label).join(', ')}. Valgene gemmes i denne browser.`;
   }
 
-  const briefingPlay = document.querySelector('#briefing-play');
-  const briefingStop = document.querySelector('#briefing-stop');
-  briefingPlay.addEventListener('click', playBriefing);
-  briefingStop.addEventListener('click', stopBriefing);
+  function initSoundtrack() {
+    renderSoundtrackGenres();
+    renderSoundtrack();
+    document.querySelector('#soundtrack-new').addEventListener('click', () => renderSoundtrack(true));
+  }
+
+  initSoundtrack();
 
   updateClock();
   window.setInterval(updateClock, 30_000);
