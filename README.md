@@ -4,6 +4,8 @@ Den statiske udgave bruger kun almindelig HTML, CSS og JavaScript. Alle links ti
 
 Temaknappen i topbjælken skifter mellem lyst og mørkt tema. Valget gemmes lokalt i browseren.
 
+Velkomstillustrationen viser aktuelle vejrforhold for Kalundborg via Open-Meteo. Den opdateres hvert kvarter, og vejrkilden er angivet i siden.
+
 ## GitHub Pages
 
 I repositoryets **Settings → Pages** vælges **Deploy from a branch**, branch **`main`** og mappe **`/(root)`**. Der er ikke et build-trin. Siden ligger i `index.html` i roden.
