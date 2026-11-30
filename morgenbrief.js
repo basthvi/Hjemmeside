@@ -2,6 +2,23 @@
   'use strict';
 
   const categories = ['økonomi', 'ledelse', 'teknik', 'samfund'];
+  const themeKey = 'morgenbrief.theme.v1';
+  const themeToggle = document.querySelector('#theme-toggle');
+  const themeIcon = document.querySelector('#theme-icon');
+
+  function applyTheme(isDark, save = false) {
+    document.documentElement.dataset.theme = isDark ? 'dark' : 'light';
+    themeToggle.setAttribute('aria-pressed', String(isDark));
+    const nextLabel = isDark ? 'Skift til lyst tema' : 'Skift til mørkt tema';
+    themeToggle.setAttribute('aria-label', nextLabel);
+    themeToggle.title = nextLabel;
+    themeIcon.textContent = isDark ? '☼' : '☾';
+    document.querySelector('meta[name="theme-color"]').content = isDark ? '#17211b' : '#f5f3ec';
+    if (save) {
+      try { localStorage.setItem(themeKey, isDark ? 'dark' : 'light'); }
+      catch (error) { console.warn('Temaindstillingen kunne ikke gemmes i denne browser.', error); }
+    }
+  }
   const stockThemes = [
     { company: 'Novo Nordisk', ticker: 'NOVO B', exchange: 'Nasdaq Copenhagen', terms: ['novo nordisk', 'wegovy', 'ozempic', 'semaglutid'], reason: 'Sundhed, lægemidler eller Novo Nordisks produkter omtales.' },
     { company: 'DSV', ticker: 'DSV', exchange: 'Nasdaq Copenhagen', terms: ['dsv', 'schengen', 'fragtmarked', 'spedition'], reason: 'Transport, logistik eller fragt kan være relevant for DSV.' },
@@ -362,6 +379,11 @@
       event.preventDefault();
       setActiveTab(tabs[next], true);
     });
+  });
+
+  applyTheme(document.documentElement.dataset.theme === 'dark');
+  themeToggle.addEventListener('click', () => {
+    applyTheme(document.documentElement.dataset.theme !== 'dark', true);
   });
 
   document.querySelector('#watchlist-search').addEventListener('submit', (event) => {
