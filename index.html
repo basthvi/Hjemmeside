@@ -45,25 +45,45 @@
         <time id="local-clock" class="clock" aria-label="Lokal tid i København">--:--</time>
       </section>
 
-      <section class="news-section" aria-labelledby="news-heading">
-        <div class="section-heading">
-          <div><p class="eyebrow">UDVALGT TIL DIG</p><h2 id="news-heading">Dagens nyheder</h2></div>
-          <span class="edition-note"><span class="status-dot" aria-hidden="true"></span>Opdateres hver fjerde time</span>
-        </div>
+      <div class="content-grid">
+        <section class="news-section" aria-labelledby="news-heading">
+          <div class="section-heading">
+            <div><p class="eyebrow">UDVALGT TIL DIG</p><h2 id="news-heading">Dagens nyheder</h2></div>
+            <span class="edition-note"><span class="status-dot" aria-hidden="true"></span>Opdateres hver fjerde time</span>
+          </div>
 
-        <div class="tabs" role="tablist" aria-label="Nyhedskategorier">
-          <button class="tab is-active" id="tab-oekonomi" type="button" role="tab" aria-selected="true" aria-controls="news-panel" tabindex="0" data-category="økonomi">Økonomi</button>
-          <button class="tab" id="tab-ledelse" type="button" role="tab" aria-selected="false" aria-controls="news-panel" tabindex="-1" data-category="ledelse">Ledelse</button>
-          <button class="tab" id="tab-teknik" type="button" role="tab" aria-selected="false" aria-controls="news-panel" tabindex="-1" data-category="teknik">Teknik</button>
-          <button class="tab" id="tab-samfund" type="button" role="tab" aria-selected="false" aria-controls="news-panel" tabindex="-1" data-category="samfund">Samfund</button>
-        </div>
-        <div id="news-panel" class="news-panel" role="tabpanel" aria-labelledby="tab-oekonomi" tabindex="0">
-          <p id="news-status" class="news-status" role="status" aria-live="polite">Henter dagens overskrifter …</p>
-          <div id="news-list" class="news-list"></div>
-        </div>
-        <p class="market-disclaimer">Aktiekoblinger er mulige temaer, ikke en kursprognose.</p>
-        <p class="source-line">Overskrifter fra DR, Børsen og Version2. Læs hele historien hos kilden.</p>
-      </section>
+          <div class="tabs" role="tablist" aria-label="Nyhedskategorier">
+            <button class="tab is-active" id="tab-oekonomi" type="button" role="tab" aria-selected="true" aria-controls="news-panel" tabindex="0" data-category="økonomi">Økonomi</button>
+            <button class="tab" id="tab-ledelse" type="button" role="tab" aria-selected="false" aria-controls="news-panel" tabindex="-1" data-category="ledelse">Ledelse</button>
+            <button class="tab" id="tab-teknik" type="button" role="tab" aria-selected="false" aria-controls="news-panel" tabindex="-1" data-category="teknik">Teknik</button>
+            <button class="tab" id="tab-samfund" type="button" role="tab" aria-selected="false" aria-controls="news-panel" tabindex="-1" data-category="samfund">Samfund</button>
+          </div>
+          <div id="news-panel" class="news-panel" role="tabpanel" aria-labelledby="tab-oekonomi" tabindex="0">
+            <p id="news-status" class="news-status" role="status" aria-live="polite">Henter dagens overskrifter …</p>
+            <div id="news-list" class="news-list"></div>
+          </div>
+          <p class="market-disclaimer">Aktiekoblinger er mulige temaer, ikke en kursprognose.</p>
+          <p class="source-line">Overskrifter fra DR, Børsen og Version2. Læs hele historien hos kilden.</p>
+        </section>
+
+        <aside class="watchlist-panel" aria-labelledby="watchlist-heading">
+          <div class="watchlist-heading">
+            <p class="eyebrow">DIT PERSONLIGE OVERBLIK</p>
+            <h2 id="watchlist-heading">Aktier at følge</h2>
+            <p class="watchlist-intro">Søg og gem de selskaber, du vil holde øje med.</p>
+          </div>
+          <form id="watchlist-search" class="watchlist-search" role="search">
+            <label class="visually-hidden" for="stock-query">Søg efter en aktie</label>
+            <input id="stock-query" name="q" type="search" placeholder="Fx Novo Nordisk" autocomplete="off">
+            <button type="submit">Søg</button>
+          </form>
+          <p id="watchlist-status" class="watchlist-status" role="status" aria-live="polite"></p>
+          <div id="watchlist-results" class="watchlist-results"></div>
+          <ul id="watchlist-list" class="watchlist-list" aria-label="Aktier på din liste"></ul>
+          <a id="tradingview-search-link" class="tradingview-link" href="https://www.tradingview.com/" target="_blank" rel="noopener noreferrer">Søg bredere på TradingView <span aria-hidden="true">↗</span></a>
+          <p class="watchlist-note">Listen gemmes kun i denne browser. TradingView åbner i en ny fane.</p>
+        </aside>
+      </div>
       <footer class="footer"><span class="footer-brand">morgenbrief</span><span>Et roligt overblik. Ét skridt ad gangen.</span></footer>
     </main>
   </body>
