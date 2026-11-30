@@ -128,11 +128,11 @@
     const tradingviewLink = document.querySelector('#tradingview-search-link');
     tradingviewLink.href = `https://www.tradingview.com/chart/?symbol=${encodeURIComponent(query.trim())}`;
     tradingviewLink.textContent = `Søg “${query.trim()}” på TradingView ↗`;
-    const matches = watchlistStocks.filter((stock) =>
+    const allMatches = watchlistStocks.filter((stock) =>
       `${stock.company} ${stock.ticker} ${stock.exchange}`.toLocaleLowerCase('da-DK').includes(normalized)
-      && !watchlist.some((item) => item.id === stock.id)
     );
-    matches.forEach((stock) => {
+    const matches = allMatches.filter((stock) => !watchlist.some((item) => item.id === stock.id));
+    allMatches.forEach((stock) => {
       const result = document.createElement('div');
       result.className = 'stock-result';
       const copy = document.createElement('div');
@@ -142,23 +142,30 @@
       const details = document.createElement('span');
       details.textContent = `${stock.ticker} · ${stock.exchange}`;
       copy.append(name, details);
-      const add = document.createElement('button');
-      add.className = 'stock-add';
-      add.type = 'button';
-      add.textContent = 'Tilføj';
-      add.addEventListener('click', () => {
-        watchlist.push(stock);
-        saveWatchlist();
-        document.querySelector('#stock-query').value = '';
-        results.replaceChildren();
-        resultStatus.textContent = `${stock.company} er tilføjet.`;
-        renderWatchlist();
-      });
-      result.append(copy, add);
+      if (watchlist.some((item) => item.id === stock.id)) {
+        const saved = document.createElement('span');
+        saved.className = 'stock-row-copy';
+        saved.textContent = 'På din liste';
+        result.append(copy, saved);
+      } else {
+        const add = document.createElement('button');
+        add.className = 'stock-add';
+        add.type = 'button';
+        add.textContent = 'Tilføj';
+        add.addEventListener('click', () => {
+          watchlist.push(stock);
+          saveWatchlist();
+          document.querySelector('#stock-query').value = '';
+          results.replaceChildren();
+          resultStatus.textContent = `${stock.company} er tilføjet.`;
+          renderWatchlist();
+        });
+        result.append(copy, add);
+      }
       results.append(result);
     });
-    if (matches.length) {
-      resultStatus.textContent = `${matches.length} forslag.`;
+    if (allMatches.length) {
+      resultStatus.textContent = matches.length ? `${matches.length} forslag.` : 'Aktien er allerede på din liste.';
       return;
     }
     const trimmed = query.trim();
