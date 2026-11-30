@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:45:42Z",
+  "generated_at": "2026-11-30T18:47:44Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -29,7 +29,7 @@
       "source": "DR",
       "published_at": "2026-11-30T18:19:17Z",
       "summary": "",
-      "category": "økonomi"
+      "category": "samfund"
     },
     {
       "title": "Cyberaktier løftes efter Anthropics og Amodeis advarsel",
@@ -37,7 +37,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T18:16:08Z",
       "summary": "Endnu en sikkerhedsadvarsel fra Anthropic og topchef Dario Amodei sender mandag aktierne inden for cybersikkerhed i vejret.",
-      "category": "økonomi"
+      "category": "ledelse"
     },
     {
       "title": "Estland har lukket sine grænser mod Rusland",
@@ -77,7 +77,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T17:40:33Z",
       "summary": "De amerikanske aktier har startet mandag med pæne stigninger. Forud er gået et par uger i rutsjebanen med et plus i sidste uge på 5,6 pct. og et minus på 8,6 pct. de fem handelsdage før det.",
-      "category": "økonomi"
+      "category": "teknik"
     },
     {
       "title": "Boozt slår egen rekord for Black Friday og opjusterer forventningerne - NY",
@@ -101,7 +101,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T17:13:59Z",
       "summary": "Smykkekoncernen Pandora har fået løftet sit kursmål hos Bernstein til 700 kr. fra 440 kr. I samme ombæring fastholdes anbefalingen \"underperform\", viser data fra Bloomberg News. Pandora-aktien faldt mandag 3,1 pct. til 926 kr.",
-      "category": "økonomi"
+      "category": "samfund"
     },
     {
       "title": "To høringer af Jensen Huang er på ugens program i Kongressen",
@@ -117,7 +117,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T16:17:32Z",
       "summary": "Kursfald på 5 pct. ramte pludselig Vestas fem minutter før børsluk. C25-indekset lukkede med kursfald på 0,31 pct.",
-      "category": "økonomi"
+      "category": "samfund"
     },
     {
       "title": "EU er bekymret for USA's krav om eksportkontrol over for Kina",
@@ -125,7 +125,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T16:10:13Z",
       "summary": "USA er åben for dialog, men told på stål og aluminium og USA's krav om eksportrestriktioner vækker bekymring",
-      "category": "økonomi"
+      "category": "samfund"
     },
     {
       "title": "Anthropic udskyder udviklingen af sin næste AI-model",
@@ -157,7 +157,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T15:31:20Z",
       "summary": "Han arbejdede som kok i Brooklyn og var 41 år, da han slog igennem som jazzsanger. Forud for to julekoncerter i Tivoli fortæller 55-årige Gregory Porter om det råd, hans mor gav ham på sit dødsleje",
-      "category": "økonomi"
+      "category": "samfund"
     },
     {
       "title": "ECB's Lagarde: Afbalanceret politisk reaktion er fortsat den rigtige",
@@ -165,7 +165,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T15:21:28Z",
       "summary": "Risikoen for inflationsudviklingen er fortsat skæv og i opadgående retning, men økonomien har klaret sig godt trods de højere energiomkostninger og pengepolitiske stramninger fra Den Europæiske Centralbank, ECB.",
-      "category": "økonomi"
+      "category": "samfund"
     },
     {
       "title": "To mænd erkender indbrud i prins Williams landejendom",
@@ -189,7 +189,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T14:51:54Z",
       "summary": "AI-aktierne holder sig forrest i køen i de første handler mandag efter den forkortede Thanksgiving-uge. Det er dog fortsat chipgiganten Nvidia, det drejer sig om, da den tilbagevendte topchef, Jensen Huang, i denne uge skal stå ret for de amerikanske lovgivere i Kongressen.",
-      "category": "økonomi"
+      "category": "ledelse"
     },
     {
       "title": "Dømt til anbringelse for herbergsdrab",
@@ -205,7 +205,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T14:48:54Z",
       "summary": "Apple kan ende som kongen over andre teknologiaktier, lyder det fra investeringsstrateg",
-      "category": "teknik"
+      "category": "samfund"
     },
     {
       "title": "Batteridirektør klar til at se mod Tyskland efter besked fra Energinet",
@@ -213,7 +213,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T14:32:42Z",
       "summary": "Den danske batteriproducent Battman Energy har 25 projekter, der venter på at blive realiseret, men som ikke foreløbig har udsigt til at blive koblet på nettet. Nu vil direktøren i højere grad se mod udlandet",
-      "category": "ledelse"
+      "category": "samfund"
     },
     {
       "title": "Filippinsk ekspræsident nægter sig skyldig i forbrydelser mod menneskeheden",
@@ -269,7 +269,7 @@
       "source": "DR",
       "published_at": "2026-11-30T13:32:49Z",
       "summary": "Appeldomstolen finder Sarkozy skyldig i sag om ulovlig finansiering af præsidentkampagne.",
-      "category": "teknik"
+      "category": "samfund"
     },
     {
       "title": "Kim Jong-un har afvist Trump – nu besøger han Kina",
@@ -309,7 +309,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T13:01:36Z",
       "summary": "Børsen udnævner Kasper Kildegaard, som har været redaktør for Perspektiv-redaktionen siden september 2024, til ny chefredaktør med direkte reference til ansvarshavende chefredaktør Nikolaj Sommer. Det er netop udmeldt i en pressemeddelelse.",
-      "category": "ledelse"
+      "category": "samfund"
     },
     {
       "title": "Ny finanslov rykker på din privatøkonomi: Tjek, om du får mere eller mindre",
@@ -317,7 +317,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T12:54:12Z",
       "summary": "Med både finansloven og skatteaftalen i hus tegner der sig et billede af, hvem der får flere – eller færre – penge mellem hænderne i løbet af de næste tre år",
-      "category": "økonomi"
+      "category": "samfund"
     },
     {
       "title": "Isbjørneunge født i Zoologisk Have",
@@ -333,7 +333,7 @@
       "source": "DR",
       "published_at": "2026-11-30T12:22:05Z",
       "summary": "",
-      "category": "teknik"
+      "category": "samfund"
     },
     {
       "title": "Denne kylling har god plads og god smag",
@@ -357,7 +357,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T11:11:23Z",
       "summary": "Pumpeproducenten Desmi kan se frem til at få nye udenlandske ejere. Den nuværende ejer, den amerikanske kapitalfond One Equity Partners, som købte Desmi i 2022, har solgt virksomheden til den schweiziske industrikoncern Accelleron.",
-      "category": "økonomi"
+      "category": "samfund"
     },
     {
       "title": "Energinet afviser alle datacentre og batterier",
@@ -365,7 +365,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T11:09:04Z",
       "summary": "Der er ikke plads i elnettet til nye datacentre og batteriparker, oplyser Energinet. Det er et de facto stop for nye projekter, siger direktør for industriens interesseorganisation",
-      "category": "teknik"
+      "category": "ledelse"
     },
     {
       "title": "Analyse: Le Pen kalder det “patriotisk bølge” – nu svinger Spanien til højre",
@@ -381,7 +381,7 @@
       "source": "Version2",
       "published_at": "2026-11-30T11:00:00Z",
       "summary": "Patrick Cakirli er havnet på en kontroversiel hjemmeside og ønsker nu at råbe op om den magtesløshed, som han oplever i den digitale sfære.",
-      "category": "teknik"
+      "category": "samfund"
     },
     {
       "title": "Danmark har fået en ny luftalarm: Her kan du høre den",
@@ -437,7 +437,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T09:29:14Z",
       "summary": "Vækstøkonomierne vil tegne sig for mere end halvdelen af den globale produktion inden for det næste årti, viser nye langsigtede prognoser. Det skriver Reuters. Prognoserne er offentliggjort af tænketanken Brics+ Thinking, der forudser en betydelig fremgang i de såkaldte Briks+-lande.",
-      "category": "økonomi"
+      "category": "samfund"
     },
     {
       "title": "Topskat på boliger eksploderer næste år",
@@ -445,7 +445,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T09:26:39Z",
       "summary": "Antallet af boligejere, der skal betale tredobbelt ejendomsværdiskat, stiger med næsten 60 pct. i 2027, viser nye tal",
-      "category": "økonomi"
+      "category": "samfund"
     },
     {
       "title": "Roskilde Festival løfter sløret for flere af næste års kunstnere",
@@ -461,7 +461,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T08:56:00Z",
       "summary": "Er din løn med til at gøre dig rigere? Eller mister du købekraft, fordi inflationen stiger hurtigere? Det kaster nye tal fra Danmarks Statistik lys over. Måske en form for hyggelig julebelysning.",
-      "category": "økonomi"
+      "category": "samfund"
     },
     {
       "title": "Boligejere i forsikringsklemme: Nu sætter minister tid på redningsplan",
@@ -469,7 +469,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T08:37:55Z",
       "summary": "Tusindvis af boligejere vil på sigt stå uden erstatning, når havet går over sine bredder. Nu sætter erhvervsministeren tidshorisont på regeringens udspil til en ny stormflodsordning",
-      "category": "økonomi"
+      "category": "samfund"
     },
     {
       "title": "Storbanker skruer ned for to C25-aktier: Her er aktierne i fokus",
@@ -477,7 +477,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T08:14:39Z",
       "summary": "Der er blevet taget hul på mandagens handel, hvor C25-indekset lægger ud med at stige 0,56 pct. Dermed fortsætter den positive tendens, der også dominerede i slutningen af den forgangne uge, hvor C25-indekset torsdag og fredag steg i alt 2,45 pct.",
-      "category": "økonomi"
+      "category": "samfund"
     },
     {
       "title": "OVERBLIK Flere ændringer og færre tog i den kommende tid",
@@ -493,7 +493,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T08:01:40Z",
       "summary": "To direktører i Bavarian Nordic snupper begge en mindre gevinst ved at udnytte deres aktieoptioner og sælge i samme hug. De har begge tegnet nye aktier via tegningsoptioner og efterfølgende solgt aktierne i markedet. Det fremgår af en børsmeddelelse fra Bavarian Nordic .",
-      "category": "økonomi"
+      "category": "samfund"
     },
     {
       "title": "Første udlænding fuldfører besøg på kinesisk rumstation",
@@ -509,7 +509,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T07:40:34Z",
       "summary": "Over 50 opstartsvirksomheder får ekstra penge til at modnes, efter at Eifo har indgået partnerskab med inkubatoren Bio Innovation Institute",
-      "category": "økonomi"
+      "category": "samfund"
     },
     {
       "title": "“Danmark åbner døren for indiske og britiske fagfolk, men kun på klem”",
@@ -517,7 +517,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T07:31:20Z",
       "summary": "Fra 1. januar 2027 kan danske virksomheder ansætte fagfolk fra 16 lande uden for EU til en løn på 322.000 kr. om året. Det er langt under de 552.000 kr., som beløbsordningen kræver i 2026. Indien og Storbritannien er begge på listen.",
-      "category": "økonomi"
+      "category": "samfund"
     },
     {
       "title": "Franske ultraløbere anholdt for at krydse geoglyf i Chile",
@@ -533,7 +533,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T07:07:52Z",
       "summary": "Her kan du hver dag følge med i aktieanalytikernes anbefalinger og kursmål på 35 af de største danske aktier",
-      "category": "økonomi"
+      "category": "samfund"
     },
     {
       "title": "Ærter fra frost tilbagekaldes",
@@ -549,7 +549,7 @@
       "source": "Børsen",
       "published_at": "2026-11-30T06:54:45Z",
       "summary": "For tredje handelsdag i træk er der kursstigninger i sigte, når de europæiske børsmarkeder tager hul på mandagens handel.",
-      "category": "økonomi"
+      "category": "samfund"
     },
     {
       "title": "Tøjarbejdere i Bangladesh er tilbage på job efter ugers protest",
@@ -589,7 +589,7 @@
       "source": "Version2",
       "published_at": "2026-11-30T04:00:00Z",
       "summary": "Kommunerne siger i blinde »ja« til datacentre med hemmelige ejere og ukendte formål. Samtidig placerer IEA Danmark på en global fjerdeplads over de mest pressede elnet. Nu skal regeringen finde en model, der skiller skidt fra kanel – uden at bremse den grønne omstilling.",
-      "category": "samfund"
+      "category": "teknik"
     },
     {
       "title": "Så meget strøm kræver Danmarks nye datacentre: Men én tech-gigant klapper i",
@@ -605,7 +605,7 @@
       "source": "Version2",
       "published_at": "2026-11-28T04:00:00Z",
       "summary": "Nvidias topchef er tilbage på tronen, men under overfladen knager det i den amerikanske AI-økonomi. Gæld, tvivlsomme investeringer og datacentre med udsigt til milliardtab minder om optakten til finanskrisen i 2008.",
-      "category": "økonomi"
+      "category": "teknik"
     },
     {
       "title": "Jensen Huang er tilbage: Men måske er særbehandling præcis det, som techselskaberne ikke har brug for",
@@ -621,7 +621,7 @@
       "source": "Version2",
       "published_at": "2026-11-28T04:00:00Z",
       "summary": "Der skal efteruddannelse til lærerne med i posen, hvis missionen skal lykkes, mener fagfolk.",
-      "category": "samfund"
+      "category": "teknik"
     },
     {
       "title": "Blogindlæg: Meshcore #2",
