@@ -7,7 +7,7 @@
   const themeIcon = document.querySelector('#theme-icon');
   const weatherSummary = document.querySelector('#weather-summary');
   const weatherArt = document.querySelector('#weather-art');
-  const weatherTypes = ['is-clear', 'is-partly-cloudy', 'is-overcast', 'is-foggy', 'is-drizzly', 'is-rainy', 'is-snowy', 'is-stormy', 'is-windy', 'is-night'];
+  const weatherTypes = ['is-clear', 'is-partly-cloudy', 'is-overcast', 'is-foggy', 'is-drizzly', 'is-rainy', 'is-snowy', 'is-stormy', 'is-windy', 'is-night', 'is-unavailable'];
   const weatherCodes = {
     0: { label: 'Skyfrit', type: 'is-clear' },
     1: { label: 'Mest skyfrit', type: 'is-clear' },
@@ -137,6 +137,8 @@
       weatherArt.setAttribute('aria-label', `Vejret i Kalundborg: ${weather.label}, ${temperature} grader`);
     } catch (error) {
       weatherSummary.textContent = 'Kalundborg · Vejrdata er midlertidigt utilgængelige';
+      weatherArt.classList.remove(...weatherTypes);
+      weatherArt.classList.add('is-unavailable');
       weatherArt.setAttribute('aria-label', 'Vejrdata for Kalundborg er midlertidigt utilgængelige');
       console.warn('Vejret i Kalundborg kunne ikke hentes.', error);
     }
