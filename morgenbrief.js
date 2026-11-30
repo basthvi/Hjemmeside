@@ -76,7 +76,7 @@
   const list = document.querySelector('#news-list');
   const status = document.querySelector('#news-status');
   const panel = document.querySelector('#news-panel');
-  const tabs = [...document.querySelectorAll('[role="tab"]')];
+  const tabs = [...document.querySelectorAll('.tabs [role="tab"]')];
   let stories = [];
   let activeCategory = categories[0];
   let watchlist = loadWatchlist();
@@ -605,6 +605,169 @@
     renderMystery(mysteryIndex);
   });
   renderMystery(mysteryIndex);
+
+
+  const viewTabs = [...document.querySelectorAll('.page-tabs [role="tab"]')];
+  const viewPanels = [...document.querySelectorAll('.view-panel')];
+  function activateView(tab, moveFocus = false) {
+    const view = tab.dataset.view;
+    viewTabs.forEach((item) => {
+      const active = item === tab;
+      item.classList.toggle('is-active', active);
+      item.setAttribute('aria-selected', String(active));
+      item.tabIndex = active ? 0 : -1;
+    });
+    viewPanels.forEach((panel) => { panel.hidden = panel.id !== 'panel-' + view; });
+    if (moveFocus) tab.focus();
+  }
+  viewTabs.forEach((tab) => {
+    tab.addEventListener('click', () => activateView(tab));
+    tab.addEventListener('keydown', (event) => {
+      const i = viewTabs.indexOf(tab);
+      const next = event.key === 'ArrowRight' ? (i + 1) % viewTabs.length
+        : event.key === 'ArrowLeft' ? (i - 1 + viewTabs.length) % viewTabs.length
+        : event.key === 'Home' ? 0 : event.key === 'End' ? viewTabs.length - 1 : -1;
+      if (next < 0) return;
+      event.preventDefault();
+      activateView(viewTabs[next], true);
+    });
+  });
+  document.querySelectorAll('[data-open-view]').forEach((button) => {
+    button.addEventListener('click', () => {
+      const tab = viewTabs.find((item) => item.dataset.view === button.dataset.openView);
+      if (!tab) return;
+      activateView(tab);
+      tab.focus();
+      window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+    });
+  });
+
+  const logbookKey = 'morgenbrief.logbook.v1';
+  const logbookForm = document.querySelector('#logbook-form');
+  const logbookList = document.querySelector('#logbook-list');
+  const logbookStatus = document.querySelector('#logbook-status');
+  function readLogbook() {
+    try {
+      const entries = JSON.parse(localStorage.getItem(logbookKey) || '[]');
+      return Array.isArray(entries) ? entries.filter((entry) => entry && typeof entry.text === 'string' && typeof entry.createdAt === 'string') : [];
+    } catch { return []; }
+  }
+  function saveLogbook(entries) {
+    try { localStorage.setItem(logbookKey, JSON.stringify(entries)); return true; }
+    catch { logbookStatus.textContent = 'Noten kunne ikke gemmes i browseren.'; return false; }
+  }
+  function renderLogbook() {
+    const entries = readLogbook();
+    logbookList.replaceChildren();
+    if (!entries.length) {
+      const empty = document.createElement('li');
+      empty.className = 'logbook-empty';
+      empty.textContent = 'Din logbog er tom. Gem en note, når du har lyst.';
+      logbookList.append(empty);
+      return;
+    }
+    entries.forEach((entry, index) => {
+      const item = document.createElement('li');
+      item.className = 'logbook-entry';
+      const note = document.createElement('p');
+      note.textContent = entry.text;
+      const date = document.createElement('time');
+      date.dateTime = entry.createdAt;
+      date.textContent = new Intl.DateTimeFormat('da-DK', { dateStyle: 'medium', timeStyle: 'short' }).format(new Date(entry.createdAt));
+      const remove = document.createElement('button');
+      remove.type = 'button';
+      remove.className = 'logbook-remove';
+      remove.textContent = 'Slet';
+      remove.setAttribute('aria-label', 'Slet note: ' + entry.text.slice(0, 60));
+      remove.addEventListener('click', () => {
+        const updated = readLogbook();
+        updated.splice(index, 1);
+        if (saveLogbook(updated)) { logbookStatus.textContent = 'Noten er slettet.'; renderLogbook(); }
+      });
+      item.append(note, date, remove);
+      logbookList.append(item);
+    });
+  }
+  logbookForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const input = document.querySelector('#logbook-note');
+    const text = input.value.trim();
+    if (!text) return;
+    const entries = readLogbook();
+    entries.unshift({ text, createdAt: new Date().toISOString() });
+    if (saveLogbook(entries.slice(0, 100))) {
+      input.value = '';
+      logbookStatus.textContent = 'Noten er gemt på denne enhed.';
+      renderLogbook();
+    }
+  });
+  renderLogbook();
+
+  function bindConverter(formId, inputId, outputId, factor, unit) {
+    const form = document.querySelector(formId);
+    const input = document.querySelector(inputId);
+    const output = document.querySelector(outputId);
+    form.addEventListener('submit', (event) => event.preventDefault());
+    input.addEventListener('input', () => {
+      const value = Number(input.value);
+      output.textContent = input.value !== '' && Number.isFinite(value) && value >= 0
+        ? (value * factor).toLocaleString('da-DK', { maximumFractionDigits: 2 }) + ' ' + unit
+        : '— ' + unit;
+    });
+  }
+  bindConverter('#speed-converter', '#speed-input', '#speed-output', 1 / 3.6, 'm/s');
+  bindConverter('#power-converter', '#power-input', '#power-output', 1.35962, 'hk');
+
+  const machines = [
+    { name: 'Turbofanmotoren', fact: 'En stor blæser foran motoren flytter meget luft bagud. En del går gennem motorens kerne, mens resten bidrager direkte til fremdriften.', label: 'Forenklet turbofan med luftstrøm.', art: '<svg viewBox="0 0 360 200" role="presentation" aria-hidden="true"><rect width="360" height="200" rx="8" fill="#f2f1e9"/><circle cx="92" cy="100" r="44" fill="#d6b56e"/><circle cx="92" cy="100" r="31" fill="#64836a"/><circle cx="92" cy="100" r="8" fill="#f2f1e9"/><path d="M92 70v22m26-7-20 12m14 23-19-14m-1 35v-23m-27 8 20-12m-13-24 18 14" stroke="#f2f1e9" stroke-width="4" stroke-linecap="round"/><path d="M129 73h170l28 27-28 27H129z" fill="#41694e"/><path d="M151 86h146m-146 14h157m-157 14h146" stroke="#d7e1d3" stroke-width="3"/><path d="M28 52h49m-8-7 9 7-9 7m211 91h42m-8-7 9 7-9 7" fill="none" stroke="#c9a35f" stroke-width="2.5"/><text x="138" y="171" fill="#718077" font-family="Arial" font-size="11">luft ind → fremdrift</text></svg>' },
+    { name: 'Firetaktsmotoren', fact: 'En stempelmotor gentager fire trin: indsugning, kompression, forbrænding og udstødning. Krumtapakslen omsætter stemplets bevægelse til rotation.', label: 'Stempel og krumtap i en motor.', art: '<svg viewBox="0 0 360 200" role="presentation" aria-hidden="true"><rect width="360" height="200" rx="8" fill="#f2f1e9"/><rect x="112" y="35" width="100" height="112" rx="8" fill="#e1e6dc" stroke="#64836a" stroke-width="5"/><rect x="122" y="86" width="80" height="19" rx="4" fill="#c9a35f"/><path d="M162 105v38l48 26" fill="none" stroke="#294b39" stroke-width="8" stroke-linecap="round"/><circle cx="214" cy="168" r="15" fill="#64836a"/><circle cx="214" cy="168" r="5" fill="#f2f1e9"/><path d="M162 67v13m-8-8 8 9 8-9m66-1h43m-8-7 9 7-9 7" fill="none" stroke="#c9a35f" stroke-width="3"/><text x="75" y="188" fill="#718077" font-family="Arial" font-size="11">bevægelse bliver til rotation</text></svg>' },
+    { name: 'Regenerativ bremsning', fact: 'Når en elbil sænker farten, kan elmotoren arbejde som generator. Noget af bevægelsesenergien bliver til strøm, som sendes tilbage til batteriet.', label: 'Energi fra et hjul sendes til batteriet.', art: '<svg viewBox="0 0 360 200" role="presentation" aria-hidden="true"><rect width="360" height="200" rx="8" fill="#f2f1e9"/><circle cx="99" cy="105" r="39" fill="#41694e"/><circle cx="99" cy="105" r="16" fill="#d6b56e"/><path d="M99 77v18m18 10h-18m-1 1-13 13m-2-29 13 13m-13 1h18" stroke="#f2f1e9" stroke-width="4"/><rect x="240" y="67" width="62" height="76" rx="8" fill="#e1e6dc" stroke="#64836a" stroke-width="4"/><path d="M257 57v10m28-10v10M256 105h31m-16-16v32" stroke="#64836a" stroke-width="4"/><path d="M150 91c26-20 49-20 71 0m-9-10 10 11-14 3" fill="none" stroke="#c9a35f" stroke-width="3"/><text x="149" y="157" fill="#718077" font-family="Arial" font-size="11">bevægelse → elektricitet</text></svg>' }
+  ];
+  let machineIndex = new Date().getDate() % machines.length;
+  function renderMachine() {
+    const machine = machines[machineIndex];
+    document.querySelector('#machine-name').textContent = machine.name;
+    document.querySelector('#machine-fact').textContent = machine.fact;
+    const art = document.querySelector('#machine-art');
+    art.setAttribute('aria-label', machine.label);
+    art.innerHTML = machine.art;
+  }
+  document.querySelector('#machine-next').addEventListener('click', () => { machineIndex = (machineIndex + 1) % machines.length; renderMachine(); });
+  renderMachine();
+
+  const techTopics = [
+    { topic: 'Flyvning · Vingen og løftet', question: 'Hvordan hjælper en vinge et fly med at blive i luften?', answer: 'Vingens form og vinkel påvirker luften omkring den. Når vingen bevæger sig gennem luften, opstår en kraft opad. Den samlede luftstrøm omkring vingen er vigtig for løftet.', label: 'Vinge med luftstrøm og pil for løft.', art: '<svg viewBox="0 0 360 200" role="presentation" aria-hidden="true"><rect width="360" height="200" rx="8" fill="#f2f1e9"/><path d="M43 69c56-30 118-29 206-1m-206 63c56 30 118 29 206 1" fill="none" stroke="#aab5a8" stroke-width="3"/><path d="M73 80h83m-10-9 11 9-11 9m-73 26h83m-10-9 11 9-11 9" fill="none" stroke="#c9a35f" stroke-width="2.5"/><path d="M112 108c40-10 88-10 136 0-48 10-96 10-136 0z" fill="#41694e"/><path d="M227 104V53m-8 10 8-11 8 11" fill="none" stroke="#64836a" stroke-width="3"/><text x="240" y="62" fill="#718077" font-family="Arial" font-size="11">løft</text><text x="94" y="163" fill="#718077" font-family="Arial" font-size="11">luft omkring vingen</text></svg>' },
+    { topic: 'Motorer · Jetmotoren', question: 'Hvad får en jetmotor til at skubbe et fly frem?', answer: 'Motoren suger luft ind og komprimerer den. Brændstof brænder i kernen, og varme gasser strømmer bagud. Reaktionen giver et skub fremad. En turbofan flytter også meget luft med blæseren foran.', label: 'Jetmotor med luft ind foran og ud bagtil.', art: '<svg viewBox="0 0 360 200" role="presentation" aria-hidden="true"><rect width="360" height="200" rx="8" fill="#f2f1e9"/><path d="M85 62h177l50 38-50 38H85z" fill="#41694e"/><circle cx="104" cy="100" r="37" fill="#d6b56e"/><circle cx="104" cy="100" r="25" fill="#64836a"/><path d="M104 79v42m-20-21h40m-34-15 28 30m0-30-28 30" stroke="#f2f1e9" stroke-width="3"/><path d="M30 100h34m235 0h39m-9-8 10 8-10 8" fill="none" stroke="#c9a35f" stroke-width="3"/><text x="102" y="170" fill="#718077" font-family="Arial" font-size="11">luft ind · motor · udstrømning</text></svg>' },
+    { topic: 'Motorsport · DRS', question: 'Hvorfor åbner en Formel 1-bils bagvinge sig på en lige strækning?', answer: 'Når klappen åbner, bliver bagvingens vinkel mindre. Det mindsker luftmodstanden, så bilen kan skære lettere gennem luften på langsider. Samtidig får bilen mindre aerodynamisk greb, så effekten bruges kun i bestemte situationer på banen.', label: 'Bagvinge med åben klap og luftstrøm.', art: '<svg viewBox="0 0 360 200" role="presentation" aria-hidden="true"><rect width="360" height="200" rx="8" fill="#f2f1e9"/><path d="M38 80h96m-11-8 12 8-12 8M38 120h96m-11-8 12 8-12 8" fill="none" stroke="#c9a35f" stroke-width="2.5"/><path d="M151 127h145v-14h-97l-16-21h-22l-16 21h-16z" fill="#41694e"/><circle cx="183" cy="132" r="12" fill="#294b39"/><circle cx="273" cy="132" r="12" fill="#294b39"/><path d="M265 89h62m-10-8 11 8-11 8M272 89v24m0-24 36-8" fill="none" stroke="#64836a" stroke-width="4"/><text x="174" y="171" fill="#718077" font-family="Arial" font-size="11">mindre vinkel · mindre modstand</text></svg>' },
+    { topic: 'Ingeniørkunst · Trekanter', question: 'Hvorfor gør en diagonal en firkantet ramme mere stabil?', answer: 'Diagonalen deler rammen i to trekanter. En trekant holder lettere formen, fordi dens sider låser vinklerne fast. Derfor bruges trekantede afstivninger i broer, kraner og tagkonstruktioner.', label: 'Firkantet ramme med diagonal afstivning.', art: '<svg viewBox="0 0 360 200" role="presentation" aria-hidden="true"><rect width="360" height="200" rx="8" fill="#f2f1e9"/><path d="M91 43h178v115H91z" fill="none" stroke="#aab5a8" stroke-width="8"/><path d="M92 157 268 44" stroke="#64836a" stroke-width="9" stroke-linecap="round"/><circle cx="92" cy="43" r="7" fill="#d6b56e"/><circle cx="269" cy="43" r="7" fill="#d6b56e"/><circle cx="92" cy="158" r="7" fill="#d6b56e"/><circle cx="269" cy="158" r="7" fill="#d6b56e"/><text x="100" y="184" fill="#718077" font-family="Arial" font-size="11">diagonalen danner to trekanter</text></svg>' }
+  ];
+  const dayNumber = Math.floor((Date.now() - new Date(new Date().getFullYear(), 0, 0).getTime()) / 86400000);
+  let techIndex = dayNumber % techTopics.length;
+  function renderDailyTech() {
+    const topic = techTopics[techIndex];
+    document.querySelector('#daily-tech-topic').textContent = topic.topic;
+    document.querySelector('#daily-tech-question').textContent = topic.question;
+    document.querySelector('#daily-tech-answer-text').textContent = topic.answer;
+    const art = document.querySelector('#daily-tech-art');
+    art.setAttribute('aria-label', topic.label);
+    art.innerHTML = topic.art;
+    const answer = document.querySelector('#daily-tech-answer');
+    answer.hidden = true;
+    const button = document.querySelector('#daily-tech-answer-button');
+    button.setAttribute('aria-expanded', 'false');
+    button.textContent = 'Vis forklaringen';
+  }
+  document.querySelector('#daily-tech-answer-button').addEventListener('click', () => {
+    const answer = document.querySelector('#daily-tech-answer');
+    const show = answer.hidden;
+    answer.hidden = !show;
+    const button = document.querySelector('#daily-tech-answer-button');
+    button.setAttribute('aria-expanded', String(show));
+    button.textContent = show ? 'Skjul forklaringen' : 'Vis forklaringen';
+  });
+  document.querySelector('#daily-tech-next').addEventListener('click', () => { techIndex = (techIndex + 1) % techTopics.length; renderDailyTech(); });
+  renderDailyTech();
+
 
   updateClock();
   window.setInterval(updateClock, 30_000);
