@@ -12,6 +12,8 @@ Scriptet `scripts/update_news.py` bruger kun Python-standardbiblioteket. Hver RS
 
 På højre side ligger en personlig aktieliste med de syv selskaber fra briefet. Søg efter selskab eller ticker, tilføj/fjern aktier, eller indtast en anden ticker. Listen gemmes lokalt i browseren. Hvert selskab kan åbnes i TradingViews diagramvisning; siden henter ikke kurser.
 
+Under nyhederne og aktielisten samler et lille nyhedsbaseret segment op til tre unikke selskaber fra de nyeste overskrifter og viser overskrift, kilde og den mulige tematiske forbindelse.
+
 ## Manuel opdatering
 
 Kør `python scripts/update_news.py` fra repository-roden. JSON-filen er tom fra start og fyldes, når scriptet eller workflowet har kørt med mindst én tilgængelig feedkilde.
