@@ -275,6 +275,60 @@
     }
   }
 
+  function renderNewsWatch() {
+    const target = document.querySelector('#news-stock-watch');
+    target.replaceChildren();
+    const picks = [];
+    const seenCompanies = new Set();
+    for (const story of stories) {
+      for (const stock of findStockLinks(story)) {
+        if (seenCompanies.has(stock.company)) continue;
+        seenCompanies.add(stock.company);
+        picks.push({ stock, story });
+        if (picks.length === 3) break;
+      }
+      if (picks.length === 3) break;
+    }
+    if (!picks.length) {
+      const empty = document.createElement('p');
+      empty.className = 'signal-empty';
+      empty.textContent = stories.length
+        ? 'Ingen tydelige aktietemaer i de nyeste overskrifter lige nu.'
+        : 'Sammenhænge vises, når dagens overskrifter er indlæst.';
+      target.append(empty);
+      return;
+    }
+    picks.forEach(({ stock, story }) => {
+      const card = document.createElement('article');
+      card.className = 'news-stock-card';
+      const heading = document.createElement('div');
+      heading.className = 'signal-stock-head';
+      const company = document.createElement('strong');
+      company.textContent = stock.company;
+      const ticker = document.createElement('span');
+      ticker.className = 'signal-ticker';
+      ticker.textContent = stock.ticker;
+      const exchange = document.createElement('span');
+      exchange.className = 'signal-exchange';
+      exchange.textContent = stock.exchange;
+      heading.append(company, ticker, exchange);
+      const reason = document.createElement('p');
+      reason.className = 'signal-reason';
+      reason.textContent = stock.reason;
+      const headline = document.createElement('a');
+      headline.className = 'signal-story';
+      headline.href = story.url;
+      headline.target = '_blank';
+      headline.rel = 'noopener noreferrer';
+      headline.textContent = story.title;
+      const meta = document.createElement('p');
+      meta.className = 'signal-meta';
+      meta.textContent = `${story.source} · ${formatDate(story.published_at)}`;
+      card.append(heading, reason, headline, meta);
+      target.append(card);
+    });
+  }
+
   function formatDate(value) {
     if (!value) return 'Dato ukendt';
     const date = new Date(value);
@@ -334,6 +388,7 @@
       status.textContent = 'Nyhederne kunne ikke indlæses lige nu. Prøv igen lidt senere.';
     }
     render();
+    renderNewsWatch();
   }
 
   function safeUrl(value) {
