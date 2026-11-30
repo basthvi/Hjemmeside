@@ -11,6 +11,16 @@
     { company: 'Danske Bank', ticker: 'DANSKE', exchange: 'Nasdaq Copenhagen', terms: ['danske bank', 'boligrente', 'banksektor', 'bankernes', 'realkredit'], reason: 'Bankforretning, renter eller dansk realkredit omtales.' },
     { company: 'NVIDIA', ticker: 'NVDA', exchange: 'Nasdaq', terms: ['nvidia', 'gpu', 'grafikprocessor', 'ai-chip', 'ai-chip', 'datacenterchip'], reason: 'AI-chips, grafikprocessorer eller datacenterteknologi omtales.' }
   ];
+  const watchlistKey = 'morgenbrief.watchlist.v1';
+  const watchlistStocks = [
+    { id: 'novo', company: 'Novo Nordisk', ticker: 'NOVO B', exchange: 'Nasdaq Copenhagen', tvSymbol: 'OMXCOP:NOVO_B' },
+    { id: 'dsv', company: 'DSV', ticker: 'DSV', exchange: 'Nasdaq Copenhagen', tvSymbol: 'OMXCOP:DSV' },
+    { id: 'maersk', company: 'A.P. Møller–Mærsk', ticker: 'MAERSK B', exchange: 'Nasdaq Copenhagen', tvSymbol: 'OMXCOP:MAERSK_B' },
+    { id: 'vestas', company: 'Vestas', ticker: 'VWS', exchange: 'Nasdaq Copenhagen', tvSymbol: 'OMXCOP:VWS' },
+    { id: 'orsted', company: 'Ørsted', ticker: 'ORSTED', exchange: 'Nasdaq Copenhagen', tvSymbol: 'OMXCOP:ORSTED' },
+    { id: 'danske', company: 'Danske Bank', ticker: 'DANSKE', exchange: 'Nasdaq Copenhagen', tvSymbol: 'OMXCOP:DANSKE' },
+    { id: 'nvidia', company: 'NVIDIA', ticker: 'NVDA', exchange: 'Nasdaq', tvSymbol: 'NASDAQ:NVDA' }
+  ];
 
   const list = document.querySelector('#news-list');
   const status = document.querySelector('#news-status');
@@ -18,6 +28,7 @@
   const tabs = [...document.querySelectorAll('[role="tab"]')];
   let stories = [];
   let activeCategory = categories[0];
+  let watchlist = loadWatchlist();
 
   function updateClock() {
     const now = new Date();
@@ -30,6 +41,157 @@
     const clock = document.querySelector('#local-clock');
     clock.textContent = time;
     clock.dateTime = now.toISOString();
+  }
+
+  function loadWatchlist() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(watchlistKey) || 'null');
+      if (Array.isArray(saved)) {
+        return saved.filter((item) => item && typeof item.id === 'string' && typeof item.ticker === 'string' && typeof item.company === 'string');
+      }
+    } catch (error) {
+      console.warn('Aktielisten kunne ikke læses fra browserens lokale lager.', error);
+    }
+    return watchlistStocks.slice();
+  }
+
+  function saveWatchlist() {
+    try {
+      localStorage.setItem(watchlistKey, JSON.stringify(watchlist));
+      return true;
+    } catch (error) {
+      document.querySelector('#watchlist-status').textContent = 'Listen kunne ikke gemmes i denne browser.';
+      return false;
+    }
+  }
+
+  function tradingViewUrl(stock) {
+    const symbol = stock.tvSymbol || stock.ticker;
+    return `https://www.tradingview.com/chart/?symbol=${encodeURIComponent(symbol)}`;
+  }
+
+  function renderWatchlist() {
+    const target = document.querySelector('#watchlist-list');
+    target.replaceChildren();
+    if (!watchlist.length) {
+      const empty = document.createElement('li');
+      empty.className = 'watchlist-empty';
+      empty.textContent = 'Din liste er tom. Søg efter en aktie for at tilføje den.';
+      target.append(empty);
+      return;
+    }
+    watchlist.forEach((stock) => {
+      const row = document.createElement('li');
+      row.className = 'watchlist-row';
+      const copy = document.createElement('div');
+      copy.className = 'stock-row-copy';
+      const name = document.createElement('strong');
+      name.textContent = stock.company;
+      const details = document.createElement('span');
+      details.textContent = `${stock.ticker} · ${stock.exchange}`;
+      const links = document.createElement('div');
+      links.className = 'stock-row-links';
+      const chart = document.createElement('a');
+      chart.href = tradingViewUrl(stock);
+      chart.target = '_blank';
+      chart.rel = 'noopener noreferrer';
+      chart.textContent = 'Åbn hos TradingView ↗';
+      links.append(chart);
+      copy.append(name, details, links);
+      const remove = document.createElement('button');
+      remove.className = 'stock-remove';
+      remove.type = 'button';
+      remove.textContent = '×';
+      remove.setAttribute('aria-label', `Fjern ${stock.company} fra aktielisten`);
+      remove.addEventListener('click', () => {
+        watchlist = watchlist.filter((item) => item.id !== stock.id);
+        saveWatchlist();
+        renderWatchlist();
+      });
+      row.append(copy, remove);
+      target.append(row);
+    });
+  }
+
+  function renderWatchlistResults(query) {
+    const results = document.querySelector('#watchlist-results');
+    const resultStatus = document.querySelector('#watchlist-status');
+    results.replaceChildren();
+    const normalized = query.trim().toLocaleLowerCase('da-DK');
+    if (!normalized) {
+      resultStatus.textContent = '';
+      const tradingviewLink = document.querySelector('#tradingview-search-link');
+      tradingviewLink.href = 'https://www.tradingview.com/';
+      tradingviewLink.textContent = 'Søg bredere på TradingView ↗';
+      return;
+    }
+    const tradingviewLink = document.querySelector('#tradingview-search-link');
+    tradingviewLink.href = `https://www.tradingview.com/chart/?symbol=${encodeURIComponent(query.trim())}`;
+    tradingviewLink.textContent = `Søg “${query.trim()}” på TradingView ↗`;
+    const matches = watchlistStocks.filter((stock) =>
+      `${stock.company} ${stock.ticker} ${stock.exchange}`.toLocaleLowerCase('da-DK').includes(normalized)
+      && !watchlist.some((item) => item.id === stock.id)
+    );
+    matches.forEach((stock) => {
+      const result = document.createElement('div');
+      result.className = 'stock-result';
+      const copy = document.createElement('div');
+      copy.className = 'stock-result-copy';
+      const name = document.createElement('strong');
+      name.textContent = stock.company;
+      const details = document.createElement('span');
+      details.textContent = `${stock.ticker} · ${stock.exchange}`;
+      copy.append(name, details);
+      const add = document.createElement('button');
+      add.className = 'stock-add';
+      add.type = 'button';
+      add.textContent = 'Tilføj';
+      add.addEventListener('click', () => {
+        watchlist.push(stock);
+        saveWatchlist();
+        document.querySelector('#stock-query').value = '';
+        results.replaceChildren();
+        resultStatus.textContent = `${stock.company} er tilføjet.`;
+        renderWatchlist();
+      });
+      result.append(copy, add);
+      results.append(result);
+    });
+    if (matches.length) {
+      resultStatus.textContent = `${matches.length} forslag.`;
+      return;
+    }
+    const trimmed = query.trim();
+    if (/^[\p{L}\p{N} .:_-]{1,30}$/u.test(trimmed)) {
+      const result = document.createElement('div');
+      result.className = 'stock-result';
+      const copy = document.createElement('div');
+      copy.className = 'stock-result-copy';
+      const name = document.createElement('strong');
+      name.textContent = trimmed.toUpperCase();
+      const details = document.createElement('span');
+      details.textContent = 'Brugerdefineret ticker';
+      copy.append(name, details);
+      const add = document.createElement('button');
+      add.className = 'stock-add';
+      add.type = 'button';
+      add.textContent = 'Tilføj';
+      add.addEventListener('click', () => {
+        const ticker = trimmed.toUpperCase();
+        const custom = { id: `custom:${ticker}`, company: ticker, ticker, exchange: 'Tilføjet manuelt' };
+        if (!watchlist.some((item) => item.id === custom.id)) watchlist.push(custom);
+        saveWatchlist();
+        document.querySelector('#stock-query').value = '';
+        results.replaceChildren();
+        resultStatus.textContent = `${ticker} er tilføjet. Find den præcise børs på TradingView.`;
+        renderWatchlist();
+      });
+      result.append(copy, add);
+      results.append(result);
+      resultStatus.textContent = 'Intet kendt forslag. Du kan tilføje tickeren manuelt.';
+      return;
+    }
+    resultStatus.textContent = 'Søg på navn eller ticker.';
   }
 
   function findStockLinks(story) {
@@ -141,6 +303,14 @@
     });
   });
 
+  document.querySelector('#watchlist-search').addEventListener('submit', (event) => {
+    event.preventDefault();
+    renderWatchlistResults(document.querySelector('#stock-query').value);
+  });
+  document.querySelector('#stock-query').addEventListener('input', (event) => {
+    renderWatchlistResults(event.currentTarget.value);
+  });
+
   async function loadNews() {
     try {
       const response = await fetch('./data/nyheder.json', { cache: 'no-store' });
@@ -165,5 +335,6 @@
 
   updateClock();
   window.setInterval(updateClock, 30_000);
+  renderWatchlist();
   loadNews();
 })();
