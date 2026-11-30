@@ -6,6 +6,11 @@
     <meta name="theme-color" content="#f5f3ec">
     <meta name="description" content="Et roligt, personligt overblik over dagens nyheder fra Danmark.">
     <title>Morgenbrief — et roligt overblik</title>
+    <script>
+      try {
+        if (localStorage.getItem('morgenbrief.theme.v1') === 'dark') document.documentElement.dataset.theme = 'dark';
+      } catch (_) {}
+    </script>
     <link rel="stylesheet" href="./morgenbrief.css">
     <script src="./morgenbrief.js" defer></script>
   </head>
@@ -18,6 +23,9 @@
           <span>morgenbrief</span>
         </a>
         <p class="topbar-note"><span class="status-dot" aria-hidden="true"></span>Dit rolige hjørne af dagen</p>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Skift til mørkt tema" title="Skift til mørkt tema" aria-pressed="false">
+          <span id="theme-icon" aria-hidden="true">☾</span>
+        </button>
       </div>
     </header>
 
