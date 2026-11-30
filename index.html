@@ -35,10 +35,17 @@
           <p class="eyebrow">ET ØJEBLIK TIL DIG</p>
           <h1 id="welcome-title">En rolig start<br>på dagen.</h1>
           <p class="welcome-text">Verden kan godt vente et øjeblik. Træk vejret, land i nuet, og begynd dagen i dit eget tempo.</p>
+          <div class="weather-caption">
+            <p id="weather-summary" class="weather-summary" role="status" aria-live="polite">Kalundborg · Henter vejret …</p>
+            <a class="weather-attribution" href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Vejrdata fra Open-Meteo ↗</a>
+          </div>
           <a class="calm-link" href="#ro">Find roen <span aria-hidden="true">↘</span></a>
         </div>
-        <div class="sunrise" role="img" aria-label="En gylden sol står op over grønne bakker">
-          <span class="sun"></span><span class="hill hill-back"></span><span class="hill hill-front"></span>
+        <div id="weather-art" class="sunrise weather-art is-clear" role="img" aria-label="Vejret i Kalundborg">
+          <span class="sun"></span><span class="weather-cloud cloud-one"></span><span class="weather-cloud cloud-two"></span>
+          <span class="weather-fog" aria-hidden="true"></span><span class="weather-precipitation" aria-hidden="true"></span>
+          <span class="weather-wind" aria-hidden="true"></span><span class="weather-lightning" aria-hidden="true"></span>
+          <span class="hill hill-back"></span><span class="hill hill-front"></span>
           <span class="sunrise-line line-one"></span><span class="sunrise-line line-two"></span>
         </div>
         <span class="welcome-grain" aria-hidden="true"></span>
