@@ -52,3 +52,17 @@ a:focus-visible,button:focus-visible,[tabindex="0"]:focus-visible{outline:3px so
 .is-unavailable .sun{opacity:.15}.is-unavailable .weather-cloud{opacity:.28;background:#c5cec2}
 
 
+
+/* Spoken daily briefing */
+.daily-controls{display:flex;align-items:center;justify-content:flex-end;gap:12px}
+.briefing-play,.briefing-stop{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:36px;padding:0 12px;border:1px solid #dfe4da;border-radius:4px;background:var(--surface);color:#4d6952;font:inherit;font-size:11px;font-weight:600;cursor:pointer;transition:background .18s ease,border-color .18s ease}
+.briefing-play:hover,.briefing-stop:hover{border-color:#9caf96;background:#edf1e9}
+.briefing-play span{color:#c1a05f;font-size:9px}
+.briefing-stop{border-color:#d6d7ce;color:#7e877e}
+.briefing-play:disabled{opacity:.55;cursor:not-allowed}
+:root[data-theme="dark"] .briefing-play,:root[data-theme="dark"] .briefing-stop{border-color:#46564a;background:#202d24;color:#c1d4bf}
+:root[data-theme="dark"] .briefing-play:hover,:root[data-theme="dark"] .briefing-stop:hover{background:#314437}
+@media(max-width:680px){
+  .daily-controls{gap:7px;flex-wrap:wrap}
+  .briefing-play,.briefing-stop{min-height:33px;padding:0 9px;font-size:9px}
+}
