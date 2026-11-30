@@ -51,62 +51,41 @@ a:focus-visible,button:focus-visible,[tabindex="0"]:focus-visible{outline:3px so
 @media(max-width:680px){.weather-caption{margin:12px 0 16px}.weather-summary{font-size:11px}.weather-attribution{font-size:8px}.weather-cloud{transform:scale(.8)}.cloud-one{top:27%;right:17%}.cloud-two{top:41%;right:-11%}.is-windy .weather-wind{right:-2%;width:57%}}
 .is-unavailable .sun{opacity:.15}.is-unavailable .weather-cloud{opacity:.28;background:#c5cec2}
 
-/* Private reminders and Google Calendar */
-.calendar-section{margin-top:30px;padding:24px 0 0;border-top:1px solid var(--line)}
-.calendar-section-heading{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:16px}
-.calendar-section-heading .eyebrow{margin-bottom:6px}
-.calendar-section-heading h2{margin:0;font-family:var(--serif);font-size:25px;font-weight:500;letter-spacing:-.4px}
-.calendar-section-heading>p{max-width:350px;margin:0 0 2px;color:#8b9187;font-size:11px;line-height:1.55;text-align:right}
-.calendar-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.calendar-card{min-width:0;padding:19px;border:1px solid #e6e5dd;border-radius:6px;background:rgba(251,250,246,.72)}
-.calendar-card-heading{display:flex;align-items:center;gap:11px;margin-bottom:15px}
-.calendar-icon{display:grid;place-items:center;width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#e8eee5;color:#54715b;font-size:17px}
-.calendar-icon-gold{background:#f1eadb;color:#9b7a3f}
-.calendar-card-heading h3{margin:0;font-family:var(--serif);font-size:19px;font-weight:500}
-.calendar-card-heading p{margin:4px 0 0;color:#858d83;font-size:10px;line-height:1.4}
-.reminder-form{display:grid;gap:7px}
-.reminder-form label,.calendar-client-form label{margin-top:3px;color:#67766a;font-size:10px;font-weight:600}
-.reminder-form input,.calendar-client-form input{width:100%;min-width:0;height:36px;padding:0 10px;border:1px solid #e2e4dc;border-radius:4px;background:#fff;color:var(--ink);font:inherit;font-size:11px}
-.reminder-form-row{display:flex;gap:8px;align-items:center}
-.reminder-form-row input{flex:1}
-.reminder-form-row button,.calendar-button,.calendar-client-form button{min-height:36px;padding:0 13px;border:1px solid #45684d;border-radius:4px;background:#45684d;color:#fff;font-size:10px;font-weight:600;cursor:pointer}
-.reminder-form-row button:hover,.calendar-button:hover,.calendar-client-form button:hover{background:#34563e}
-.calendar-status{margin:11px 0 0;color:#828b81;font-size:10px;line-height:1.55}
-.reminder-list,.calendar-events{display:grid;gap:0;margin:6px 0 0;padding:0;list-style:none}
-.reminder-item,.calendar-event{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:11px 0;border-top:1px solid var(--line)}
-.reminder-copy,.calendar-event-copy{min-width:0}
-.reminder-copy strong,.calendar-event-copy strong{display:block;overflow-wrap:anywhere;color:#405448;font-size:11px;font-weight:600;line-height:1.45}
-.reminder-copy time,.calendar-event-copy time{display:block;margin-top:3px;color:#858e83;font-size:9px}
-.reminder-remove{padding:5px;border:0;background:transparent;color:#899187;font-size:10px;cursor:pointer}
-.reminder-remove:hover{color:#8c5f50}
-.calendar-event{grid-template-columns:55px minmax(0,1fr)}
-.calendar-event-date{color:#748276;font-size:9px;line-height:1.4}
-.calendar-actions{display:flex;align-items:center;gap:12px;margin-top:12px}
-.calendar-text-button{padding:5px;border:0;background:transparent;color:#718176;font-size:10px;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
-.calendar-setup{margin-top:14px;padding-top:11px;border-top:1px solid var(--line)}
-.calendar-setup summary{color:#66776a;font-size:10px;font-weight:600;cursor:pointer}
-.calendar-setup p,.calendar-privacy{color:#8b9388;font-size:9px;line-height:1.6}
-.calendar-setup a{color:#58725c;font-size:10px;text-decoration:underline;text-underline-offset:2px}
-.calendar-setup code{overflow-wrap:anywhere;font-size:9px}
-.calendar-client-form{display:grid;grid-template-columns:1fr auto;gap:7px;margin-top:10px;align-items:end}
-.calendar-client-form label{grid-column:1/-1}
-.calendar-client-form button{font-size:9px}
-.calendar-privacy{margin:12px 0 0}
-:root[data-theme="dark"] .calendar-section-heading h2,:root[data-theme="dark"] .calendar-card-heading h3{color:var(--ink)}
-:root[data-theme="dark"] .calendar-section-heading>p,:root[data-theme="dark"] .calendar-card-heading p,:root[data-theme="dark"] .calendar-status,:root[data-theme="dark"] .reminder-copy time,:root[data-theme="dark"] .calendar-event-copy time,:root[data-theme="dark"] .calendar-event-date,:root[data-theme="dark"] .calendar-privacy{color:#aab5aa}
-:root[data-theme="dark"] .calendar-card{background:#202d24;border-color:#3a4a3e}
-:root[data-theme="dark"] .calendar-icon{background:#314437;color:#c1d4bf}
-:root[data-theme="dark"] .calendar-icon-gold{background:#433e2e;color:#ead69c}
-:root[data-theme="dark"] .reminder-form label,:root[data-theme="dark"] .calendar-client-form label,:root[data-theme="dark"] .calendar-setup summary{color:#c2cec1}
-:root[data-theme="dark"] .reminder-form input,:root[data-theme="dark"] .calendar-client-form input{background:#18231c;border-color:#46564a;color:var(--ink)}
-:root[data-theme="dark"] .reminder-copy strong,:root[data-theme="dark"] .calendar-event-copy strong{color:#e1e9df}
-:root[data-theme="dark"] .calendar-setup p{color:#aab5aa}
-:root[data-theme="dark"] .calendar-setup a{color:#bfd2bd}
+
+/* Private Gmail inbox preview */
+.mail-section{margin-top:30px;padding:24px 0 0;border-top:1px solid var(--line)}
+.mail-heading-actions{display:flex;align-items:center;gap:11px;padding-bottom:3px}
+.mail-count{display:inline-flex;align-items:center;min-height:27px;padding:0 10px;border:1px solid #dfe5dc;border-radius:20px;background:#edf1e9;color:#526c56;font-size:10px;font-weight:600;white-space:nowrap}
+.mail-connect{min-height:32px;padding:0 11px;border:1px solid #45684d;border-radius:4px;background:#45684d;color:#fff;font-size:10px;font-weight:600;cursor:pointer}
+.mail-connect:hover{background:#34563e}
+.mail-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
+.mail-card{min-width:0}
+.mail-sender{overflow:hidden;color:#71846f;font-size:10px;font-weight:700;letter-spacing:.25px;text-overflow:ellipsis;white-space:nowrap}
+.mail-subject{margin:0;font-family:var(--serif);font-size:17px;font-weight:500;line-height:1.45}
+.mail-subject a{text-decoration:none;text-decoration-color:#a9b5a7;text-underline-offset:3px}
+.mail-subject a:hover{text-decoration:underline}
+.mail-setup{margin-top:14px;padding-top:11px;border-top:1px solid var(--line)}
+.mail-setup summary{color:#66776a;font-size:10px;font-weight:600;cursor:pointer}
+.mail-setup p{max-width:760px;color:#8b9388;font-size:9px;line-height:1.6}
+.mail-setup a{color:#58725c;font-size:10px;text-decoration:underline;text-underline-offset:2px}
+.mail-setup code{overflow-wrap:anywhere;font-size:9px}
+.mail-client-form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px;max-width:560px;margin-top:10px;align-items:end}
+.mail-client-form label{grid-column:1/-1;color:#67766a;font-size:10px;font-weight:600}
+.mail-client-form input{width:100%;min-width:0;height:36px;padding:0 10px;border:1px solid #e2e4dc;border-radius:4px;background:#fff;color:var(--ink);font:inherit;font-size:11px}
+.mail-client-form button{min-height:36px;padding:0 13px;border:1px solid #45684d;border-radius:4px;background:#45684d;color:#fff;font-size:10px;font-weight:600;cursor:pointer}
+.mail-client-form button:hover{background:#34563e}
+.mail-privacy{margin:10px 0 0}
+:root[data-theme="dark"] .mail-count{border-color:#46564a;background:#314437;color:#c1d4bf}
+:root[data-theme="dark"] .mail-sender{color:#bfd2bd}
+:root[data-theme="dark"] .mail-subject,:root[data-theme="dark"] .mail-subject a{color:var(--ink)}
+:root[data-theme="dark"] .mail-setup summary,:root[data-theme="dark"] .mail-client-form label{color:#c2cec1}
+:root[data-theme="dark"] .mail-setup p,:root[data-theme="dark"] .mail-privacy{color:#aab5aa}
+:root[data-theme="dark"] .mail-setup a{color:#bfd2bd}
+:root[data-theme="dark"] .mail-client-form input{border-color:#46564a;background:#18231c;color:var(--ink)}
 @media(max-width:680px){
-  .calendar-section{margin-top:24px;padding-top:20px}
-  .calendar-section-heading{align-items:start;flex-direction:column;gap:6px}
-  .calendar-section-heading>p{text-align:left}
-  .calendar-grid{grid-template-columns:1fr;gap:12px}
-  .calendar-card{padding:17px}
-  .calendar-section-heading h2{font-size:23px}
+  .mail-section{margin-top:24px;padding-top:20px}
+  .mail-heading-actions{gap:7px}
+  .mail-count{font-size:9px}
+  .mail-list{grid-template-columns:1fr}
+  .mail-card .news-title{font-size:16px}
 }
