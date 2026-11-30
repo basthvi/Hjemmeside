@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f5f1">
+    <meta name="description" content="Morgenbrief samler et roligt overblik over dagens økonomi, ledelse, teknik og samfund samt din egen portefølje.">
+    <title>Morgenbrief — overblik før dagen begynder</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Gå til indhold</a>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <a class="brand" href="./" aria-label="Morgenbrief, forsiden">
+          <span class="brand-mark" aria-hidden="true">M</span>
+          <span>Morgenbrief</span>
+        </a>
+        <div class="masthead-date"><span class="live-dot" aria-hidden="true"></span><span id="today-label">Dit morgenoverblik</span></div>
+        <a class="masthead-link" href="#portfolio">Mit overblik <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main id="main" class="page-shell">
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">MANDAG–FREDAG <span>·</span> DIT DAGLIGE OVERBLIK</p>
+        <h1 id="page-title">Godmorgen<span class="title-period">.</span></h1>
+        <p class="intro-copy">De vigtigste perspektiver og et roligt blik på dine investeringer.</p>
+      </section>
+
+      <div class="dashboard-grid">
+        <section class="news-panel panel" aria-labelledby="news-heading">
+          <div class="panel-heading news-heading">
+            <div>
+              <p class="eyebrow">MANDAGENS BRIEFING</p>
+              <h2 id="news-heading">Dagens nyheder</h2>
+            </div>
+            <span class="edition-pill"><span class="live-dot" aria-hidden="true"></span> MORGENBRIEF</span>
+          </div>
+          <div class="filter-row" role="group" aria-label="Filtrér nyheder">
+            <button class="filter-button is-active" type="button" data-news-filter="alle" aria-pressed="true">Alle</button>
+            <button class="filter-button" type="button" data-news-filter="økonomi" aria-pressed="false">Økonomi</button>
+            <button class="filter-button" type="button" data-news-filter="ledelse" aria-pressed="false">Ledelse</button>
+            <button class="filter-button" type="button" data-news-filter="teknik" aria-pressed="false">Teknik</button>
+            <button class="filter-button" type="button" data-news-filter="samfund" aria-pressed="false">Samfund</button>
+          </div>
+          <div id="news-list" class="news-list" aria-live="polite"></div>
+          <p class="editorial-note">Briefingen samler redaktionelle temaer til videre læsning. Følg kilderne for seneste nyt.</p>
+        </section>
+
+        <aside id="portfolio" class="portfolio-panel panel" aria-labelledby="market-heading">
+          <div class="panel-heading market-heading">
+            <div>
+              <p class="eyebrow">MARKED &amp; INVESTERING</p>
+              <h2 id="market-heading">Aktieoverblik</h2>
+            </div>
+            <button id="refresh-quotes" class="icon-button" type="button" aria-label="Opdatér kurser" title="Opdatér kurser"><span aria-hidden="true">↻</span></button>
+          </div>
+          <div class="filter-row market-filters" role="group" aria-label="Filtrér aktieoverblik">
+            <button class="filter-button market-filter is-active" type="button" data-market-filter="teknologi" aria-pressed="true">Teknologi</button>
+            <button class="filter-button market-filter" type="button" data-market-filter="danmark" aria-pressed="false">Danmark</button>
+            <button class="filter-button market-filter" type="button" data-market-filter="alle" aria-pressed="false">Alle</button>
+          </div>
+          <div id="quote-status" class="quote-status" role="status" aria-live="polite">Henter kurser …</div>
+          <div id="market-list" class="market-list" aria-live="polite"></div>
+          <div class="source-note"><span class="source-icon" aria-hidden="true">i</span><span>Datakilde: Yahoo Finance via corsproxy.io. Uofficiel kilde; kurser kan være forsinkede.</span></div>
+
+          <div class="portfolio-divider"></div>
+          <div class="portfolio-title-row">
+            <div><p class="eyebrow">PERSONLIGT OVERBLIK</p><h3>Min portefølje</h3></div>
+            <span class="local-badge"><span aria-hidden="true">⌂</span> Kun lokalt</span>
+          </div>
+          <p class="local-note">Dine køb gemmes kun i localStorage i denne browser.</p>
+
+          <form id="instrument-search" class="search-form" role="search">
+            <label class="visually-hidden" for="search-query">Find en aktie eller fond</label>
+            <input id="search-query" name="q" type="search" placeholder="Find aktie eller fond …" autocomplete="off" required>
+            <button class="search-button" type="submit">Søg</button>
+          </form>
+          <div id="search-status" class="search-status" aria-live="polite"></div>
+          <div id="search-results" class="search-results"></div>
+          <div id="portfolio-list" class="portfolio-list"></div>
+          <p id="portfolio-empty" class="portfolio-empty">Din portefølje er tom. Søg efter et instrument for at komme i gang.</p>
+          <p class="calculation-note">Beløb vises i hvert instruments handelsvaluta. Købsbeløb beregnes uden kurtage, skat og valutaomkostninger.</p>
+        </aside>
+      </div>
+      <footer class="page-footer"><span>Morgenbrief</span><span>Et klarere blik på dagen.</span></footer>
+    </main>
+
+    <dialog id="purchase-dialog" class="purchase-dialog" aria-labelledby="purchase-title">
+      <form id="purchase-form" method="dialog">
+        <div class="dialog-header"><div><p class="eyebrow">PORTFØLJE</p><h2 id="purchase-title">Registrér køb</h2></div><button type="button" id="close-dialog" class="icon-button" aria-label="Luk">×</button></div>
+        <p id="purchase-instrument" class="dialog-instrument"></p>
+        <label for="purchase-date">Købsdato</label>
+        <input id="purchase-date" name="date" type="date" required>
+        <label for="purchase-quantity">Antal styk</label>
+        <input id="purchase-quantity" name="quantity" type="number" min="0.000001" step="any" inputmode="decimal" placeholder="Fx 5" required>
+        <div class="historical-box"><div><span class="historical-label">Historisk dagskurs</span><span id="historical-result" class="historical-result">Vælg dato og hent kurs.</span></div><button type="button" id="fetch-historical" class="secondary-button">Hent kurs</button></div>
+        <p id="historical-status" class="historical-status" role="status" aria-live="polite"></p>
+        <div id="manual-price-wrap" class="manual-price-wrap" hidden>
+          <label for="manual-price">Manuel kurs <span id="manual-currency"></span></label>
+          <input id="manual-price" name="manualPrice" type="number" min="0.000001" step="any" inputmode="decimal" placeholder="Indtast kurs">
+          <label for="manual-currency-code">Handelsvaluta (ISO-kode)</label>
+          <input id="manual-currency-code" name="manualCurrency" type="text" maxlength="3" pattern="[A-Za-z]{3}" autocomplete="off" placeholder="Fx DKK eller USD">
+          <p>Historisk kurs kunne ikke hentes. Du kan indtaste den selv; den bliver markeret som manuel.</p>
+        </div>
+        <div id="purchase-estimate" class="purchase-estimate" aria-live="polite">Købsbeløb beregnes, når en kurs er tilgængelig.</div>
+        <div class="dialog-actions"><button type="button" id="cancel-purchase" class="secondary-button">Annullér</button><button type="submit" id="save-purchase" class="primary-button" disabled>Gem køb</button></div>
+      </form>
+    </dialog>
+    <div id="announcer" class="visually-hidden" aria-live="assertive"></div>
+  </body>
+</html>
