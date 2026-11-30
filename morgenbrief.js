@@ -5,6 +5,40 @@
   const themeKey = 'morgenbrief.theme.v1';
   const themeToggle = document.querySelector('#theme-toggle');
   const themeIcon = document.querySelector('#theme-icon');
+  const weatherSummary = document.querySelector('#weather-summary');
+  const weatherArt = document.querySelector('#weather-art');
+  const weatherTypes = ['is-clear', 'is-partly-cloudy', 'is-overcast', 'is-foggy', 'is-drizzly', 'is-rainy', 'is-snowy', 'is-stormy', 'is-windy', 'is-night'];
+  const weatherCodes = {
+    0: { label: 'Skyfrit', type: 'is-clear' },
+    1: { label: 'Mest skyfrit', type: 'is-clear' },
+    2: { label: 'Delvist skyet', type: 'is-partly-cloudy' },
+    3: { label: 'Overskyet', type: 'is-overcast' },
+    45: { label: 'Tåget', type: 'is-foggy' },
+    48: { label: 'Tåget', type: 'is-foggy' },
+    51: { label: 'Støvregn', type: 'is-drizzly' },
+    53: { label: 'Støvregn', type: 'is-drizzly' },
+    55: { label: 'Støvregn', type: 'is-drizzly' },
+    56: { label: 'Isslag', type: 'is-drizzly' },
+    57: { label: 'Isslag', type: 'is-drizzly' },
+    61: { label: 'Regn', type: 'is-rainy' },
+    63: { label: 'Regn', type: 'is-rainy' },
+    65: { label: 'Kraftig regn', type: 'is-rainy' },
+    66: { label: 'Isslag', type: 'is-rainy' },
+    67: { label: 'Isslag', type: 'is-rainy' },
+    71: { label: 'Sne', type: 'is-snowy' },
+    73: { label: 'Sne', type: 'is-snowy' },
+    75: { label: 'Kraftig sne', type: 'is-snowy' },
+    77: { label: 'Snefnug', type: 'is-snowy' },
+    80: { label: 'Regnbyger', type: 'is-rainy' },
+    81: { label: 'Regnbyger', type: 'is-rainy' },
+    82: { label: 'Kraftige regnbyger', type: 'is-rainy' },
+    85: { label: 'Snebyger', type: 'is-snowy' },
+    86: { label: 'Kraftige snebyger', type: 'is-snowy' },
+    95: { label: 'Torden', type: 'is-stormy' },
+    96: { label: 'Torden og hagl', type: 'is-stormy' },
+    97: { label: 'Kraftig torden', type: 'is-stormy' },
+    99: { label: 'Torden og hagl', type: 'is-stormy' }
+  };
 
   function applyTheme(isDark, save = false) {
     document.documentElement.dataset.theme = isDark ? 'dark' : 'light';
@@ -58,6 +92,54 @@
     const clock = document.querySelector('#local-clock');
     clock.textContent = time;
     clock.dateTime = now.toISOString();
+  }
+
+  function describeWeather(weatherCode, windSpeed, cloudCover) {
+    const weather = weatherCodes[weatherCode] || { label: 'Skiftende vejr', type: 'is-overcast' };
+    const isWindy = windSpeed >= 30;
+    let label = weather.label;
+    if (isWindy && cloudCover >= 60) label = 'Blæsende og overskyet';
+    else if (isWindy && (weather.type === 'is-partly-cloudy' || cloudCover >= 30)) label = 'Blæsende og delvist skyet';
+    else if (isWindy && weather.type === 'is-rainy') label = 'Blæsende og regnfuldt';
+    else if (isWindy && weather.type === 'is-snowy') label = 'Blæsende med sne';
+    else if (isWindy) label = `Blæsende · ${label.toLocaleLowerCase('da-DK')}`;
+    return { ...weather, label, isWindy };
+  }
+
+  async function loadWeather() {
+    const params = new URLSearchParams({
+      latitude: '55.6797',
+      longitude: '11.0886',
+      current: 'temperature_2m,weather_code,cloud_cover,wind_speed_10m,is_day',
+      temperature_unit: 'celsius',
+      wind_speed_unit: 'kmh',
+      timezone: 'Europe/Copenhagen'
+    });
+    try {
+      const response = await fetch(`https://api.open-meteo.com/v1/forecast?${params}`, {
+        cache: 'no-store',
+        signal: AbortSignal.timeout(10000)
+      });
+      if (!response.ok) throw new Error(`Open-Meteo svarede med HTTP ${response.status}.`);
+      const data = await response.json();
+      const current = data.current;
+      if (!current || !Number.isFinite(current.temperature_2m) || !Number.isFinite(current.weather_code)) {
+        throw new Error('Vejrsvaret mangler aktuelle målinger.');
+      }
+      const weather = describeWeather(current.weather_code, Number(current.wind_speed_10m) || 0, Number(current.cloud_cover) || 0);
+      const temperature = new Intl.NumberFormat('da-DK', { maximumFractionDigits: 0 }).format(current.temperature_2m);
+      const summary = `Kalundborg · ${weather.label} · ${temperature} °C`;
+      weatherSummary.textContent = summary;
+      weatherArt.classList.remove(...weatherTypes);
+      weatherArt.classList.add(weather.type);
+      if (weather.isWindy) weatherArt.classList.add('is-windy');
+      if (Number(current.is_day) === 0) weatherArt.classList.add('is-night');
+      weatherArt.setAttribute('aria-label', `Vejret i Kalundborg: ${weather.label}, ${temperature} grader`);
+    } catch (error) {
+      weatherSummary.textContent = 'Kalundborg · Vejrdata er midlertidigt utilgængelige';
+      weatherArt.setAttribute('aria-label', 'Vejrdata for Kalundborg er midlertidigt utilgængelige');
+      console.warn('Vejret i Kalundborg kunne ikke hentes.', error);
+    }
   }
 
   function loadWatchlist() {
@@ -420,5 +502,7 @@
   updateClock();
   window.setInterval(updateClock, 30_000);
   renderWatchlist();
+  loadWeather();
+  window.setInterval(loadWeather, 15 * 60 * 1000);
   loadNews();
 })();
