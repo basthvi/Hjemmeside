@@ -30,6 +30,13 @@
     </header>
 
     <main id="main" class="page-shell">
+      <nav class="page-tabs" role="tablist" aria-label="Personlige sider">
+        <button class="page-tab is-active" id="view-tab-overview" type="button" role="tab" aria-selected="true" aria-controls="panel-overview" tabindex="0" data-view="overview">Overblik</button>
+        <button class="page-tab" id="view-tab-flight" type="button" role="tab" aria-selected="false" aria-controls="panel-flight" tabindex="-1" data-view="flight">Flyvning</button>
+        <button class="page-tab" id="view-tab-engineering" type="button" role="tab" aria-selected="false" aria-controls="panel-engineering" tabindex="-1" data-view="engineering">Ingeniør</button>
+        <button class="page-tab" id="view-tab-logbook" type="button" role="tab" aria-selected="false" aria-controls="panel-logbook" tabindex="-1" data-view="logbook">Logbog</button>
+      </nav>
+      <section id="panel-overview" class="view-panel" role="tabpanel" aria-labelledby="view-tab-overview">
       <section class="welcome" aria-labelledby="welcome-title">
         <div class="welcome-copy">
           <p class="eyebrow">ET ØJEBLIK TIL DIG</p>
@@ -136,6 +143,43 @@
         </div>
       </section>
 
+      </section>
+      <section id="panel-flight" class="view-panel" role="tabpanel" aria-labelledby="view-tab-flight" hidden>
+        <div class="page-section-heading"><p class="eyebrow">LUFTEN OVER OS</p><h2>Flyvning</h2><p>Små forklaringer og gode steder at gå på opdagelse i flyvningens verden.</p></div>
+        <div class="feature-grid flight-grid">
+          <article class="feature-card"><span class="feature-index">01</span><h3>Vingen og luften</h3><p>En flyvinge former luftstrømmen, så der opstår løft. Dagens teknik viser princippet i en enkel illustration.</p><a href="#daily-tech">Se dagens forklaring <span aria-hidden="true">↘</span></a></article>
+          <article class="feature-card"><span class="feature-index">02</span><h3>Motor og fremdrift</h3><p>Jetmotorer og stempelmotorer løser den samme opgave på forskellige måder: De skaber fremdrift ved at flytte luft.</p><button class="text-button" type="button" data-open-view="engineering">Gå til Ingeniør <span aria-hidden="true">↗</span></button></article>
+          <article class="feature-card"><span class="feature-index">03</span><h3>Videre læsning</h3><p>Udforsk flyvningens grundprincipper hos NASA Glenns begynderguide.</p><a href="https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/" target="_blank" rel="noopener noreferrer">NASA · Beginner’s Guide <span aria-hidden="true">↗</span></a></article>
+        </div>
+        <p class="gentle-note">Indholdet er til nysgerrighed og læring — ikke en vejledning til faktisk flyvning.</p>
+      </section>
+      <section id="panel-engineering" class="view-panel" role="tabpanel" aria-labelledby="view-tab-engineering" hidden>
+        <div class="page-section-heading"><p class="eyebrow">FORSTÅ, HVORDAN TING VIRKER</p><h2>Ingeniør</h2><p>Tekniske idéer gjort overskuelige — med små værktøjer til hverdagsberegninger.</p></div>
+        <section class="machine-card" aria-labelledby="machine-heading">
+          <div class="machine-art" id="machine-art" role="img" aria-label="Illustration af dagens maskine"></div>
+          <div class="machine-copy"><p class="eyebrow">ET LILLE TEKNISK PORTRÆT</p><h3 id="machine-heading">Dagens maskine</h3><h4 id="machine-name"></h4><p id="machine-fact" class="machine-fact"></p><button id="machine-next" class="quiet-button" type="button">Vis en anden maskine <span aria-hidden="true">↻</span></button></div>
+        </section>
+        <section class="tool-section" aria-labelledby="tools-heading"><div class="subsection-heading"><p class="eyebrow">SMÅ HJÆLPERE</p><h3 id="tools-heading">Tekniske omregnere</h3></div>
+          <div class="converter-grid">
+            <form class="converter-card" id="speed-converter"><label for="speed-input">Kilometer i timen til meter i sekundet</label><div class="converter-fields"><input id="speed-input" type="number" step="any" min="0" placeholder="Fx 90" inputmode="decimal"><span>km/t</span><span aria-hidden="true">→</span><output id="speed-output" for="speed-input">— m/s</output></div><p>Divider km/t med 3,6.</p></form>
+            <form class="converter-card" id="power-converter"><label for="power-input">Kilowatt til hestekræfter</label><div class="converter-fields"><input id="power-input" type="number" step="any" min="0" placeholder="Fx 100" inputmode="decimal"><span>kW</span><span aria-hidden="true">→</span><output id="power-output" for="power-input">— hk</output></div><p>1 kW svarer cirka til 1,36 hk.</p></form>
+          </div>
+        </section>
+      </section>
+      <section id="panel-logbook" class="view-panel" role="tabpanel" aria-labelledby="view-tab-logbook" hidden>
+        <div class="page-section-heading"><p class="eyebrow">GEM DINE TANKER</p><h2>Logbog</h2><p>Korte noter, idéer og små ting, du gerne vil huske.</p></div>
+        <section class="logbook-card" aria-labelledby="logbook-heading"><div class="subsection-heading"><p class="eyebrow">KUN PÅ DENNE ENHED</p><h3 id="logbook-heading">En note til senere</h3></div>
+          <form id="logbook-form" class="logbook-form"><label class="visually-hidden" for="logbook-note">Din note</label><textarea id="logbook-note" rows="3" maxlength="500" placeholder="Skriv en tanke, en idé eller noget, du vil huske …" required></textarea><div class="logbook-form-footer"><span>Noterne gemmes privat i denne browser.</span><button type="submit">Gem note</button></div></form>
+          <p id="logbook-status" class="logbook-status" role="status" aria-live="polite"></p><ol id="logbook-list" class="logbook-list" aria-label="Dine noter"></ol>
+        </section>
+      </section>
+      <section id="daily-tech" class="daily-tech-section" aria-labelledby="daily-tech-heading">
+        <div class="daily-tech-heading"><div><p class="eyebrow">ET MINUTS NYSGERRIGHED</p><h2 id="daily-tech-heading">Dagens teknik</h2></div><p>Et lille kig på idéerne bag maskinerne omkring os.</p></div>
+        <div class="daily-tech-card">
+          <div id="daily-tech-art" class="daily-tech-art" role="img" aria-label="Illustration af dagens tekniske princip"></div>
+          <div class="daily-tech-copy"><p id="daily-tech-topic" class="daily-tech-topic"></p><h3 id="daily-tech-question"></h3><div class="daily-tech-actions"><button id="daily-tech-answer-button" class="primary-button" type="button" aria-expanded="false" aria-controls="daily-tech-answer">Vis forklaringen</button><button id="daily-tech-next" class="quiet-button" type="button">Nyt emne <span aria-hidden="true">↻</span></button></div><div id="daily-tech-answer" class="daily-tech-answer" hidden><h4>Sådan virker det</h4><p id="daily-tech-answer-text"></p></div></div>
+        </div>
+      </section>
       <footer class="footer"><span class="footer-brand">morgenbrief</span><span>Et roligt overblik. Ét skridt ad gangen.</span></footer>
     </main>
   </body>
