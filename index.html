@@ -57,11 +57,32 @@
           <h2 id="greeting">Godmorgen.</h2>
           <p>Dit personlige overblik begynder her.</p>
         </div>
-        <div class="daily-controls">
-          <button id="briefing-play" class="briefing-play" type="button"><span aria-hidden="true">▶</span> Afspil briefing</button>
-          <button id="briefing-stop" class="briefing-stop" type="button" hidden>Stop</button>
-          <time id="local-clock" class="clock" aria-label="Lokal tid i København">--:--</time>
+        <time id="local-clock" class="clock" aria-label="Lokal tid i København">--:--</time>
+      </section>
+
+      <section class="soundtrack-section" aria-labelledby="soundtrack-heading">
+        <div class="soundtrack-heading">
+          <div>
+            <p class="eyebrow">MUSIK TIL DIT ØJEBLIK</p>
+            <h2 id="soundtrack-heading">Dagens soundtrack</h2>
+          </div>
+          <span class="soundtrack-mark" aria-hidden="true">♫</span>
         </div>
+        <div class="soundtrack-feature">
+          <div>
+            <p id="soundtrack-recommendation" class="soundtrack-recommendation">Rolig indie til en langsom morgen</p>
+            <p id="soundtrack-based-on" class="soundtrack-based-on">Baseret på Indie</p>
+          </div>
+          <div class="soundtrack-actions">
+            <a id="soundtrack-link" class="soundtrack-link" href="https://open.spotify.com/search/rolig%20indie%20morgen" target="_blank" rel="noopener noreferrer">Find på Spotify <span aria-hidden="true">↗</span></a>
+            <button id="soundtrack-new" class="soundtrack-new" type="button">Nyt forslag</button>
+          </div>
+        </div>
+        <fieldset class="soundtrack-preferences">
+          <legend>Vælg dine yndlingsgenrer</legend>
+          <div id="soundtrack-genres" class="soundtrack-genres"></div>
+        </fieldset>
+        <p id="soundtrack-status" class="soundtrack-status" role="status" aria-live="polite">Forslaget følger dine valgte genrer. Dine valg gemmes i denne browser.</p>
       </section>
 
       <div class="content-grid">
