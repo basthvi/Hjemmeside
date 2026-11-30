@@ -1,0 +1,15 @@
+# Morgenbrief
+
+Den statiske udgave bruger kun almindelig HTML, CSS og JavaScript. Alle links til CSS, JavaScript og data er relative, så projektet også virker på en GitHub Pages-adresse med repository-sti.
+
+## GitHub Pages
+
+I repositoryets **Settings → Pages** vælges **Deploy from a branch**, branch **`main`** og mappe **`/(root)`**. Der er ikke et build-trin. Siden ligger i `index.html` i roden.
+
+Workflowet `.github/workflows/update-news.yml` henter RSS fra DR, Børsen og Version2 hver fjerde time og kan også startes med **Actions → Opdatér Morgenbrief-nyheder → Run workflow**. Det skriver `data/nyheder.json` og committer kun den fil på `main`. Workflowet skal have lov til at skrive repository-indhold (Settings → Actions → General → Workflow permissions: **Read and write permissions**).
+
+Scriptet `scripts/update_news.py` bruger kun Python-standardbiblioteket. Hver RSS-kilde hentes uafhængigt; fejl fra én kilde stopper ikke behandling af de andre. Nyhedskort viser overskrift, kilde, dato og et link til originalartiklen. Korte RSS-resuméer bruges kun til kategorisering og til mulige tematiske aktiekoblinger.
+
+## Manuel opdatering
+
+Kør `python scripts/update_news.py` fra repository-roden. JSON-filen er tom fra start og fyldes, når scriptet eller workflowet har kørt med mindst én tilgængelig feedkilde.
