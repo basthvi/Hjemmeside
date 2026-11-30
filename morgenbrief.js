@@ -1,0 +1,169 @@
+(() => {
+  'use strict';
+
+  const categories = ['økonomi', 'ledelse', 'teknik', 'samfund'];
+  const stockThemes = [
+    { company: 'Novo Nordisk', ticker: 'NOVO B', exchange: 'Nasdaq Copenhagen', terms: ['novo nordisk', 'wegovy', 'ozempic', 'semaglutid'], reason: 'Sundhed, lægemidler eller Novo Nordisks produkter omtales.' },
+    { company: 'DSV', ticker: 'DSV', exchange: 'Nasdaq Copenhagen', terms: ['dsv', 'schengen', 'fragtmarked', 'spedition'], reason: 'Transport, logistik eller fragt kan være relevant for DSV.' },
+    { company: 'A.P. Møller–Mærsk', ticker: 'MAERSK B', exchange: 'Nasdaq Copenhagen', terms: ['mærsk', 'maersk', 'containerfragt', 'containerrederi', 'suezkanalen', 'søfragt'], reason: 'Søtransport, containerfragt eller global handel omtales.' },
+    { company: 'Vestas', ticker: 'VWS', exchange: 'Nasdaq Copenhagen', terms: ['vestas', 'vindmølle', 'vindenergi', 'vindkraft'], reason: 'Vindenergi eller vindmølleindustrien omtales.' },
+    { company: 'Ørsted', ticker: 'ORSTED', exchange: 'Nasdaq Copenhagen', terms: ['ørsted', 'orsted', 'havvind', 'offshore vind', 'energiø'], reason: 'Havvind eller Ørsteds energiprojekter omtales.' },
+    { company: 'Danske Bank', ticker: 'DANSKE', exchange: 'Nasdaq Copenhagen', terms: ['danske bank', 'boligrente', 'banksektor', 'bankernes', 'realkredit'], reason: 'Bankforretning, renter eller dansk realkredit omtales.' },
+    { company: 'NVIDIA', ticker: 'NVDA', exchange: 'Nasdaq', terms: ['nvidia', 'gpu', 'grafikprocessor', 'ai-chip', 'ai-chip', 'datacenterchip'], reason: 'AI-chips, grafikprocessorer eller datacenterteknologi omtales.' }
+  ];
+
+  const list = document.querySelector('#news-list');
+  const status = document.querySelector('#news-status');
+  const panel = document.querySelector('#news-panel');
+  const tabs = [...document.querySelectorAll('[role="tab"]')];
+  let stories = [];
+  let activeCategory = categories[0];
+
+  function updateClock() {
+    const now = new Date();
+    const localHour = Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Copenhagen', hour: '2-digit', hourCycle: 'h23' }).format(now));
+    const greeting = localHour >= 5 && localHour < 12 ? 'Godmorgen.' : localHour >= 12 && localHour < 18 ? 'God dag.' : 'God aften.';
+    document.querySelector('#greeting').textContent = greeting;
+    const date = new Intl.DateTimeFormat('da-DK', { timeZone: 'Europe/Copenhagen', weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(now);
+    document.querySelector('#date-label').textContent = date.toLocaleUpperCase('da-DK');
+    const time = new Intl.DateTimeFormat('da-DK', { timeZone: 'Europe/Copenhagen', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(now);
+    const clock = document.querySelector('#local-clock');
+    clock.textContent = time;
+    clock.dateTime = now.toISOString();
+  }
+
+  function findStockLinks(story) {
+    const text = `${story.title || ''} ${story.summary || ''}`.toLocaleLowerCase('da-DK');
+    return stockThemes.filter((stock) => stock.terms.some((term) => text.includes(term))).slice(0, 3);
+  }
+
+  function createStockLink(stock) {
+    const card = document.createElement('div');
+    card.className = 'stock-link';
+    const heading = document.createElement('div');
+    heading.className = 'stock-head';
+    const company = document.createElement('strong');
+    company.textContent = stock.company;
+    const ticker = document.createElement('span');
+    ticker.className = 'stock-ticker';
+    ticker.textContent = stock.ticker;
+    const exchange = document.createElement('span');
+    exchange.className = 'stock-exchange';
+    exchange.textContent = stock.exchange;
+    heading.append(company, ticker, exchange);
+    const reason = document.createElement('p');
+    reason.className = 'stock-reason';
+    reason.textContent = stock.reason;
+    card.append(heading, reason);
+    return card;
+  }
+
+  function render() {
+    const selected = stories.filter((story) => story.category === activeCategory).slice(0, 8);
+    list.replaceChildren();
+    if (!selected.length) {
+      const empty = document.createElement('p');
+      empty.className = 'empty-state';
+      empty.textContent = stories.length ? 'Der er ingen overskrifter i denne kategori lige nu.' : 'Der er endnu ingen overskrifter at vise. Nyhedslisten opdateres automatisk, når RSS-kilderne er tilgængelige.';
+      list.append(empty);
+      return;
+    }
+    for (const story of selected) {
+      const article = document.createElement('article');
+      article.className = 'news-card';
+      const meta = document.createElement('div');
+      meta.className = 'news-meta';
+      const source = document.createElement('span');
+      source.className = 'news-source';
+      source.textContent = story.source;
+      const separator = document.createElement('span');
+      separator.className = 'meta-separator';
+      separator.setAttribute('aria-hidden', 'true');
+      separator.textContent = '·';
+      const date = document.createElement('time');
+      date.textContent = formatDate(story.published_at);
+      if (story.published_at) date.dateTime = story.published_at;
+      meta.append(source, separator, date);
+      const heading = document.createElement('h3');
+      heading.className = 'news-title';
+      const link = document.createElement('a');
+      link.href = story.url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.textContent = story.title;
+      link.setAttribute('aria-label', `${story.title} (åbner hos ${story.source} i en ny fane)`);
+      heading.append(link);
+      article.append(meta, heading);
+      const matches = findStockLinks(story);
+      if (matches.length) {
+        const stocks = document.createElement('div');
+        stocks.className = 'stock-links';
+        stocks.setAttribute('aria-label', 'Mulige aktiekoblinger');
+        matches.forEach((stock) => stocks.append(createStockLink(stock)));
+        article.append(stocks);
+      }
+      list.append(article);
+    }
+  }
+
+  function formatDate(value) {
+    if (!value) return 'Dato ukendt';
+    const date = new Date(value);
+    if (Number.isNaN(date.getTime())) return 'Dato ukendt';
+    return new Intl.DateTimeFormat('da-DK', { timeZone: 'Europe/Copenhagen', day: 'numeric', month: 'short' }).format(date);
+  }
+
+  function setActiveTab(tab, moveFocus = false) {
+    activeCategory = tab.dataset.category;
+    for (const item of tabs) {
+      const active = item === tab;
+      item.classList.toggle('is-active', active);
+      item.setAttribute('aria-selected', String(active));
+      item.tabIndex = active ? 0 : -1;
+    }
+    panel.setAttribute('aria-labelledby', tab.id);
+    if (moveFocus) tab.focus();
+    render();
+  }
+
+  tabs.forEach((tab) => {
+    tab.addEventListener('click', () => setActiveTab(tab));
+    tab.addEventListener('keydown', (event) => {
+      const index = tabs.indexOf(tab);
+      let next;
+      if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
+      else if (event.key === 'ArrowLeft') next = (index - 1 + tabs.length) % tabs.length;
+      else if (event.key === 'Home') next = 0;
+      else if (event.key === 'End') next = tabs.length - 1;
+      else return;
+      event.preventDefault();
+      setActiveTab(tabs[next], true);
+    });
+  });
+
+  async function loadNews() {
+    try {
+      const response = await fetch('./data/nyheder.json', { cache: 'no-store' });
+      if (!response.ok) throw new Error('Nyhedsdata kunne ikke hentes.');
+      const data = await response.json();
+      stories = Array.isArray(data.items) ? data.items.filter((story) => story && categories.includes(story.category) && typeof story.title === 'string' && safeUrl(story.url)) : [];
+      const failedSources = Array.isArray(data.source_errors) ? data.source_errors : [];
+      const availableSources = Array.isArray(data.sources_ok) ? data.sources_ok : [];
+      if (failedSources.length && availableSources.length) status.textContent = `Viser nyheder fra ${availableSources.join(', ')}. Nogle kilder kunne ikke hentes: ${failedSources.join(', ')}.`;
+      else if (failedSources.length) status.textContent = `Nyhederne kunne ikke hentes fra ${failedSources.join(', ')}. Prøv igen senere.`;
+      else status.textContent = stories.length ? `${stories.length} overskrifter fra dagens kilder.` : 'Ingen nye overskrifter endnu. Nyhedslisten opdateres automatisk.';
+    } catch (error) {
+      stories = [];
+      status.textContent = 'Nyhederne kunne ikke indlæses lige nu. Prøv igen lidt senere.';
+    }
+    render();
+  }
+
+  function safeUrl(value) {
+    try { return ['http:', 'https:'].includes(new URL(value).protocol); } catch { return false; }
+  }
+
+  updateClock();
+  window.setInterval(updateClock, 30_000);
+  loadNews();
+})();
