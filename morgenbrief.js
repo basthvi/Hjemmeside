@@ -505,136 +505,106 @@
 
 
 
-  const soundtrackStorageKey = 'morgenbrief.soundtrack.genres.v1';
-  const soundtrackGenreOptions = [
-    { id: 'indie', label: 'Indie', recommendations: [
-      { title: 'Rolig indie til en langsom morgen', query: 'rolig indie morgen' },
-      { title: 'Blød indie til en stille start', query: 'soft indie morning' },
-      { title: 'Indie med plads til at vågne', query: 'indie chill morning' }
-    ] },
-    { id: 'ambient', label: 'Ambient', recommendations: [
-      { title: 'Blød ambient til en stille morgen', query: 'calm ambient morning' },
-      { title: 'Luftige toner til en langsom start', query: 'peaceful ambient' },
-      { title: 'Ambient ro til dagens første timer', query: 'ambient relaxation morning' }
-    ] },
-    { id: 'jazz', label: 'Jazz', recommendations: [
-      { title: 'Dæmpet jazz til dagens første kop', query: 'soft jazz morning' },
-      { title: 'Rolig jazz uden hastværk', query: 'mellow jazz' },
-      { title: 'Blød jazz til en stille morgen', query: 'relaxing jazz morning' }
-    ] },
-    { id: 'acoustic', label: 'Akustisk', recommendations: [
-      { title: 'Akustiske toner til et roligt tempo', query: 'acoustic chill morning' },
-      { title: 'Blid guitar til dagens første skridt', query: 'soft acoustic guitar' },
-      { title: 'Akustisk ro til en langsom morgen', query: 'calm acoustic playlist' }
-    ] },
-    { id: 'lofi', label: 'Lo-fi', recommendations: [
-      { title: 'Lo-fi beats til en langsom start', query: 'lofi morning chill' },
-      { title: 'Rolige beats til dagens første timer', query: 'lofi calm morning' },
-      { title: 'Lo-fi ro til en stille stund', query: 'chill lofi beats' }
-    ] },
-    { id: 'classical', label: 'Klassisk', recommendations: [
-      { title: 'Klaverstykker til et klart sind', query: 'peaceful classical piano' },
-      { title: 'Klassisk ro til en ny dag', query: 'calm classical music' },
-      { title: 'Stille klassiske toner til morgenen', query: 'soft classical morning' }
-    ] },
-    { id: 'soul', label: 'Soul', recommendations: [
-      { title: 'Varm soul til en blød morgen', query: 'smooth soul morning' },
-      { title: 'Rolig soul til en stille start', query: 'relaxing soul music' },
-      { title: 'Blød soul til dagens første øjeblik', query: 'soft soul playlist' }
-    ] },
-    { id: 'electronic', label: 'Elektronisk', recommendations: [
-      { title: 'Melodisk elektronisk til en rolig rytme', query: 'melodic electronic chill' },
-      { title: 'Luftig elektronisk til en stille morgen', query: 'ambient electronic chill' },
-      { title: 'Rolige elektroniske toner til dagen', query: 'downtempo electronic' }
-    ] }
+
+  const mysteries = [
+    {
+      topic: 'Flyvning',
+      question: 'Et fly står på et rullebånd, der bevæger sig bagud, når hjulene drejer. Kan flyet stadig lette?',
+      answer: 'Ja. Flyets motorer skubber det frem gennem luften. Rullebåndet får hjulene til at dreje hurtigere, men holder ikke flykroppen stille. Vingerne kan derfor stadig få fart gennem luften.',
+      illustrationLabel: 'Et fly over et rullebånd med bevægelsespile.',
+      illustration: `<svg viewBox="0 0 360 210" role="presentation" aria-hidden="true">
+        <rect width="360" height="210" rx="8" fill="#f2f1e9"/>
+        <circle cx="285" cy="48" r="20" fill="#d6b56e" opacity=".8"/>
+        <path d="M22 150H338" stroke="#aab5a8" stroke-width="2"/>
+        <path d="M48 157H310" stroke="#64836a" stroke-width="4" stroke-linecap="round"/>
+        <path d="M75 169h28m18 0h28m18 0h28m18 0h28m18 0h28" stroke="#c9a35f" stroke-width="3" stroke-linecap="round"/>
+        <path d="M132 100c26-3 61-4 93 0l32 5-32 6c-32 5-67 4-93 1l-44 17 10-22-10-21z" fill="#294b39"/>
+        <path d="M181 99l-22-31 13-2 43 32m-31 10-27 29 14 2 38-31" fill="#64836a"/>
+        <path d="M258 106h46" stroke="#c9a35f" stroke-width="3" stroke-linecap="round"/>
+        <path d="m296 99 10 7-10 7" fill="none" stroke="#c9a35f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M156 188h-40m8-7-10 7 10 7m73-7h-40m8-7-10 7 10 7m73-7h-40m8-7-10 7 10 7" fill="none" stroke="#71877a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="28" y="199" fill="#718077" font-family="Arial,sans-serif" font-size="10">Rullebåndet bevæger sig bagud</text>
+      </svg>`
+    },
+    {
+      topic: 'Ingeniørkunst',
+      question: 'En lineal stikker ud over bordkanten. Hvor bøjer den sig mest, hvis du trykker ned med samme kraft: tæt ved kanten eller helt ude på spidsen?',
+      answer: 'Helt ude på spidsen. Kraften får en længere arm fra bordkanten, så drejemomentet bliver større, og linealen bøjer mere.',
+      illustrationLabel: 'En lineal, der stikker ud over et bord, med en kraft pil ned på spidsen.',
+      illustration: `<svg viewBox="0 0 360 210" role="presentation" aria-hidden="true">
+        <rect width="360" height="210" rx="8" fill="#f2f1e9"/>
+        <rect x="28" y="127" width="190" height="20" rx="3" fill="#64836a"/>
+        <path d="M218 126h112" stroke="#c9a35f" stroke-width="14" stroke-linecap="round"/>
+        <path d="M218 122v23m27-17v11m27-11v11m27-11v11m27-11v11" stroke="#f2f1e9" stroke-width="2"/>
+        <path d="M218 154V184" stroke="#294b39" stroke-width="3" stroke-linecap="round"/>
+        <path d="m210 176 8 10 8-10" fill="none" stroke="#294b39" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M28 147v29h190v-29" fill="#e1e6dc" stroke="#aeb8aa" stroke-width="2"/>
+        <path d="M218 154c33 0 64 6 99 19" fill="none" stroke="#55725a" stroke-width="3" stroke-dasharray="5 5"/>
+        <text x="36" y="113" fill="#718077" font-family="Arial,sans-serif" font-size="11">bord</text>
+        <text x="276" y="198" fill="#718077" font-family="Arial,sans-serif" font-size="11">tryk her</text>
+      </svg>`
+    },
+    {
+      topic: 'Flyvning',
+      question: 'Hvorfor har nogle fly små opadbøjede spidser på vingerne?',
+      answer: 'De hjælper med at dæmpe de hvirvler, der dannes ved vingespidserne. Det kan mindske luftmodstanden en smule, så flyet bruger energien mere effektivt.',
+      illustrationLabel: 'En flyvinge set ovenfra med små opadbøjede vingespidser og luftstrømme.',
+      illustration: `<svg viewBox="0 0 360 210" role="presentation" aria-hidden="true">
+        <rect width="360" height="210" rx="8" fill="#f2f1e9"/>
+        <path d="M30 73c44-21 75-21 110 0m-110 64c44 21 75 21 110 0M220 73c35-21 66-21 110 0m-110 64c35 21 66 21 110 0" fill="none" stroke="#aab5a8" stroke-width="2" stroke-linecap="round"/>
+        <path d="M54 82h58m-58 46h58m138-46h58m-58 46h58" fill="none" stroke="#c9a35f" stroke-width="2" stroke-linecap="round"/>
+        <path d="M104 105h152" stroke="#294b39" stroke-width="2"/>
+        <path d="M168 104 146 74l18-1 35 31-35 31-18-1z" fill="#64836a"/>
+        <path d="M143 74 132 64l-7 12m95-2 11-10 7 12" fill="none" stroke="#294b39" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M44 52h53m-8-7 9 7-9 7m173-7h53m-8-7 9 7-9 7" fill="none" stroke="#71877a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="126" y="183" fill="#718077" font-family="Arial,sans-serif" font-size="11">vingespidser styrer luftstrømmen</text>
+      </svg>`
+    },
+    {
+      topic: 'Ingeniørkunst',
+      question: 'En firkantet ramme af fire pinde kan skubbes skæv. Hvad kan du sætte ind, så den holder formen uden tykkere pinde?',
+      answer: 'En diagonal pind. Den deler firkanten i to trekanter, og trekanter ændrer ikke form så let. Derfor bruges trekantede afstivninger i alt fra broer til tagkonstruktioner.',
+      illustrationLabel: 'En firkantet ramme af pinde med en diagonal afstivning, der danner trekanter.',
+      illustration: `<svg viewBox="0 0 360 210" role="presentation" aria-hidden="true">
+        <rect width="360" height="210" rx="8" fill="#f2f1e9"/>
+        <path d="M93 48h170v114H93z" fill="none" stroke="#aab5a8" stroke-width="7" stroke-linejoin="round"/>
+        <path d="M93 162 263 48" stroke="#64836a" stroke-width="9" stroke-linecap="round"/>
+        <circle cx="93" cy="48" r="8" fill="#d6b56e"/><circle cx="263" cy="48" r="8" fill="#d6b56e"/>
+        <circle cx="93" cy="162" r="8" fill="#d6b56e"/><circle cx="263" cy="162" r="8" fill="#d6b56e"/>
+        <path d="M112 181h130" stroke="#c9a35f" stroke-width="2" stroke-linecap="round"/>
+        <text x="113" y="199" fill="#718077" font-family="Arial,sans-serif" font-size="11">diagonalen danner to trekanter</text>
+      </svg>`
+    }
   ];
-  let selectedSoundtrackGenres = loadSoundtrackGenres();
-  let lastSoundtrackRecommendation = '';
+  let mysteryIndex = 0;
 
-  function loadSoundtrackGenres() {
-    const defaults = ['indie', 'ambient', 'acoustic'];
-    try {
-      const saved = JSON.parse(localStorage.getItem(soundtrackStorageKey) || 'null');
-      if (Array.isArray(saved)) return saved.filter((id) => soundtrackGenreOptions.some((genre) => genre.id === id));
-    } catch (error) {
-      console.warn('Dine musikgenrer kunne ikke indlæses.', error);
-    }
-    return defaults;
+  function renderMystery(index) {
+    const mystery = mysteries[index];
+    document.querySelector('#mystery-topic').textContent = mystery.topic;
+    document.querySelector('#mystery-question').textContent = mystery.question;
+    document.querySelector('#mystery-answer-text').textContent = mystery.answer;
+    const illustration = document.querySelector('#mystery-illustration');
+    illustration.setAttribute('aria-label', mystery.illustrationLabel);
+    illustration.innerHTML = mystery.illustration;
+    const answer = document.querySelector('#mystery-answer');
+    answer.hidden = true;
+    const answerButton = document.querySelector('#mystery-answer-button');
+    answerButton.textContent = 'Vis svaret';
+    answerButton.setAttribute('aria-expanded', 'false');
   }
 
-  function saveSoundtrackGenres() {
-    try {
-      localStorage.setItem(soundtrackStorageKey, JSON.stringify(selectedSoundtrackGenres));
-      return true;
-    } catch (error) {
-      document.querySelector('#soundtrack-status').textContent = 'Valgene kunne ikke gemmes i denne browser.';
-      return false;
-    }
-  }
-
-  function renderSoundtrackGenres() {
-    const container = document.querySelector('#soundtrack-genres');
-    container.replaceChildren();
-    soundtrackGenreOptions.forEach((genre) => {
-      const label = document.createElement('label');
-      label.className = 'soundtrack-genre';
-      const input = document.createElement('input');
-      input.type = 'checkbox';
-      input.name = 'soundtrack-genre';
-      input.value = genre.id;
-      input.checked = selectedSoundtrackGenres.includes(genre.id);
-      input.addEventListener('change', () => {
-        selectedSoundtrackGenres = [...container.querySelectorAll('input:checked')].map((item) => item.value);
-        saveSoundtrackGenres();
-        renderSoundtrack(true);
-      });
-      const text = document.createElement('span');
-      text.textContent = genre.label;
-      label.append(input, text);
-      container.append(label);
-    });
-  }
-
-  function renderSoundtrack(chooseNew = false) {
-    const recommendation = document.querySelector('#soundtrack-recommendation');
-    const basedOn = document.querySelector('#soundtrack-based-on');
-    const link = document.querySelector('#soundtrack-link');
-    const status = document.querySelector('#soundtrack-status');
-    const newButton = document.querySelector('#soundtrack-new');
-    const selected = soundtrackGenreOptions.filter((genre) => selectedSoundtrackGenres.includes(genre.id));
-    if (!selected.length) {
-      recommendation.textContent = 'Vælg mindst én genre for at få et forslag.';
-      basedOn.textContent = '';
-      link.hidden = true;
-      newButton.disabled = true;
-      status.textContent = 'Vælg dine yndlingsgenrer ovenfor. Valgene gemmes i denne browser.';
-      return;
-    }
-    link.hidden = false;
-    newButton.disabled = false;
-    const pool = selected.flatMap((genre) => genre.recommendations.map((item) => ({
-      ...item,
-      genreId: genre.id,
-      genreLabel: genre.label,
-      key: `${genre.id}:${item.query}`
-    })));
-    let choices = chooseNew ? pool.filter((item) => item.key !== lastSoundtrackRecommendation) : pool;
-    if (!choices.length) choices = pool;
-    const choice = choices[Math.floor(Math.random() * choices.length)];
-    lastSoundtrackRecommendation = choice.key;
-    recommendation.textContent = choice.title;
-    basedOn.textContent = `Baseret på ${choice.genreLabel}`;
-    link.href = `https://open.spotify.com/search/${encodeURIComponent(choice.query)}`;
-    status.textContent = `Forslaget er valgt fra dine genrer: ${selected.map((genre) => genre.label).join(', ')}. Valgene gemmes i denne browser.`;
-  }
-
-  function initSoundtrack() {
-    renderSoundtrackGenres();
-    renderSoundtrack();
-    document.querySelector('#soundtrack-new').addEventListener('click', () => renderSoundtrack(true));
-  }
-
-  initSoundtrack();
+  document.querySelector('#mystery-answer-button').addEventListener('click', () => {
+    const answer = document.querySelector('#mystery-answer');
+    const show = answer.hidden;
+    answer.hidden = !show;
+    document.querySelector('#mystery-answer-button').textContent = show ? 'Skjul svaret' : 'Vis svaret';
+    document.querySelector('#mystery-answer-button').setAttribute('aria-expanded', String(show));
+  });
+  document.querySelector('#mystery-next').addEventListener('click', () => {
+    mysteryIndex = (mysteryIndex + 1) % mysteries.length;
+    renderMystery(mysteryIndex);
+  });
+  renderMystery(mysteryIndex);
 
   updateClock();
   window.setInterval(updateClock, 30_000);
