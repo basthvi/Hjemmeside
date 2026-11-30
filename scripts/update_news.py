@@ -99,7 +99,10 @@ def categorize(title: str, summary: str) -> str:
     text = f" {clean_text(title).casefold()} {clean_text(summary).casefold()} "
     scores = {
         category: sum(
-            len(re.findall(r"(?<!\w)" + re.escape(term.strip().casefold()) + r"(?!\w)", text))
+            len(re.findall(
+                r"(?<!\w)" + re.escape(term.strip().casefold()) + (r"(?!\w)" if len(term.strip()) <= 3 else ""),
+                text,
+            ))
             for term in terms
         )
         for category, terms in KEYWORDS.items()
