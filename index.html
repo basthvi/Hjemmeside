@@ -51,6 +51,58 @@
         <span class="welcome-grain" aria-hidden="true"></span>
       </section>
 
+      <section id="calendar-section" class="calendar-section" aria-labelledby="calendar-heading">
+        <div class="calendar-section-heading">
+          <div>
+            <p class="eyebrow">DIT NÆSTE SKRIDT</p>
+            <h2 id="calendar-heading">Påmindelser, kalender</h2>
+          </div>
+          <p>En lille hjælp til at holde styr på det, der venter.</p>
+        </div>
+        <div class="calendar-grid">
+          <section class="calendar-card reminder-card" aria-labelledby="reminder-heading">
+            <div class="calendar-card-heading">
+              <span class="calendar-icon" aria-hidden="true">✦</span>
+              <div><h3 id="reminder-heading">Påmindelser</h3><p>Små noter, gemt privat i denne browser.</p></div>
+            </div>
+            <form id="reminder-form" class="reminder-form">
+              <label for="reminder-title">Hvad vil du huske?</label>
+              <input id="reminder-title" name="title" type="text" maxlength="120" placeholder="Fx ring til tandlægen" required>
+              <label for="reminder-due">Hvornår?</label>
+              <div class="reminder-form-row">
+                <input id="reminder-due" name="due" type="datetime-local" required>
+                <button type="submit">Tilføj</button>
+              </div>
+            </form>
+            <p id="reminder-status" class="calendar-status" role="status" aria-live="polite"></p>
+            <ul id="reminder-list" class="reminder-list" aria-label="Dine påmindelser"></ul>
+          </section>
+          <section class="calendar-card google-calendar-card" aria-labelledby="google-calendar-heading">
+            <div class="calendar-card-heading">
+              <span class="calendar-icon calendar-icon-gold" aria-hidden="true">◷</span>
+              <div><h3 id="google-calendar-heading">Kalender</h3><p>Kommende aftaler fra din Google Kalender.</p></div>
+            </div>
+            <p id="calendar-status" class="calendar-status" role="status" aria-live="polite">Forbind Google Kalender for at se dine kommende aftaler.</p>
+            <ol id="calendar-events" class="calendar-events" aria-label="Kommende kalenderaftaler"></ol>
+            <div class="calendar-actions">
+              <button id="google-connect" class="calendar-button" type="button">Forbind Google Kalender</button>
+              <button id="google-disconnect" class="calendar-text-button" type="button" hidden>Frakobl</button>
+            </div>
+            <details class="calendar-setup" id="calendar-setup">
+              <summary>Første gang? Klargør Google-login</summary>
+              <p>Opret et OAuth-klient-id til en webapp i Google Cloud, aktivér Google Calendar API, og tilføj <code>https://basthvi.github.io</code> som godkendt JavaScript-oprindelse. Indsæt klient-id'et her. Det er ikke en adgangskode.</p>
+              <a href="https://console.cloud.google.com/auth/clients" target="_blank" rel="noopener noreferrer">Åbn Google Cloud Console ↗</a>
+              <form id="calendar-client-form" class="calendar-client-form">
+                <label for="calendar-client-id">OAuth-klient-id</label>
+                <input id="calendar-client-id" name="clientId" type="text" inputmode="url" autocomplete="off" placeholder="…apps.googleusercontent.com" required>
+                <button type="submit">Gem klient-id</button>
+              </form>
+            </details>
+            <p class="calendar-privacy">Aftaler hentes direkte fra Google til din browser og gemmes ikke på hjemmesiden. Påmindelser gemmes kun lokalt.</p>
+          </section>
+        </div>
+      </section>
+
       <section id="ro" class="daily-note" aria-labelledby="greeting">
         <div class="daily-copy">
           <p class="eyebrow" id="date-label">DIT ØJEBLIK</p>
