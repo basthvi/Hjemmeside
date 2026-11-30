@@ -208,6 +208,7 @@
         watchlist = watchlist.filter((item) => item.id !== stock.id);
         saveWatchlist();
         renderWatchlist();
+  initCalendar();
       });
       row.append(copy, remove);
       target.append(row);
@@ -499,6 +500,225 @@
 
   function safeUrl(value) {
     try { return ['http:', 'https:'].includes(new URL(value).protocol); } catch { return false; }
+  }
+
+
+  const reminderStorageKey = 'morgenbrief.reminders.v1';
+  const clientIdStorageKey = 'morgenbrief.google-client-id.v1';
+  let reminders = loadReminders();
+  let googleTokenClient = null;
+  let googleAccessToken = '';
+
+  function loadReminders() {
+    try {
+      const value = JSON.parse(localStorage.getItem(reminderStorageKey) || '[]');
+      return Array.isArray(value) ? value.filter((item) => item && typeof item.id === 'string' && typeof item.title === 'string' && Number.isFinite(Date.parse(item.due))) : [];
+    } catch (error) {
+      console.warn('Påmindelserne kunne ikke læses fra browserens lokale lager.', error);
+      return [];
+    }
+  }
+
+  function saveReminders() {
+    try {
+      localStorage.setItem(reminderStorageKey, JSON.stringify(reminders));
+      return true;
+    } catch (error) {
+      document.querySelector('#reminder-status').textContent = 'Påmindelsen kunne ikke gemmes i denne browser.';
+      return false;
+    }
+  }
+
+  function renderReminders() {
+    const list = document.querySelector('#reminder-list');
+    list.replaceChildren();
+    reminders.sort((a, b) => Date.parse(a.due) - Date.parse(b.due));
+    if (!reminders.length) {
+      const empty = document.createElement('li');
+      empty.className = 'calendar-status';
+      empty.textContent = 'Du har ingen påmindelser endnu.';
+      list.append(empty);
+      return;
+    }
+    for (const reminder of reminders) {
+      const item = document.createElement('li');
+      item.className = 'reminder-item';
+      const copy = document.createElement('div');
+      copy.className = 'reminder-copy';
+      const title = document.createElement('strong');
+      title.textContent = reminder.title;
+      const due = document.createElement('time');
+      const dueDate = new Date(reminder.due);
+      due.dateTime = dueDate.toISOString();
+      due.textContent = new Intl.DateTimeFormat('da-DK', { timeZone: 'Europe/Copenhagen', weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }).format(dueDate);
+      copy.append(title, due);
+      const remove = document.createElement('button');
+      remove.className = 'reminder-remove';
+      remove.type = 'button';
+      remove.textContent = 'Fjern';
+      remove.setAttribute('aria-label', `Fjern påmindelsen ${reminder.title}`);
+      remove.addEventListener('click', () => {
+        reminders = reminders.filter((entry) => entry.id !== reminder.id);
+        saveReminders();
+        renderReminders();
+        document.querySelector('#reminder-status').textContent = 'Påmindelsen er fjernet.';
+      });
+      item.append(copy, remove);
+      list.append(item);
+    }
+  }
+
+  function renderCalendarEvents(events) {
+    const list = document.querySelector('#calendar-events');
+    list.replaceChildren();
+    if (!events.length) {
+      document.querySelector('#calendar-status').textContent = 'Der er ingen kommende aftaler i din Google Kalender.';
+      return;
+    }
+    document.querySelector('#calendar-status').textContent = `${events.length} kommende aftaler fra din primære kalender.`;
+    for (const event of events) {
+      const item = document.createElement('li');
+      item.className = 'calendar-event';
+      const date = document.createElement('time');
+      const startValue = event.start?.dateTime || event.start?.date;
+      const start = startValue ? new Date(startValue) : null;
+      if (start && !Number.isNaN(start.getTime())) {
+        date.dateTime = start.toISOString();
+        date.textContent = new Intl.DateTimeFormat('da-DK', { timeZone: 'Europe/Copenhagen', weekday: 'short', day: 'numeric', month: 'short', hour: event.start.dateTime ? '2-digit' : undefined, minute: event.start.dateTime ? '2-digit' : undefined }).format(start);
+      } else {
+        date.textContent = 'Dato ukendt';
+      }
+      const copy = document.createElement('div');
+      copy.className = 'calendar-event-copy';
+      const title = document.createElement('strong');
+      title.textContent = event.summary || 'Aftale uden titel';
+      copy.append(title);
+      if (event.htmlLink && safeUrl(event.htmlLink)) {
+        const link = document.createElement('a');
+        link.href = event.htmlLink;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.setAttribute('aria-label', `Åbn aftalen ${title.textContent} i Google Kalender i en ny fane`);
+        link.className = 'calendar-text-button';
+        link.textContent = 'Åbn aftale ↗';
+        copy.append(link);
+      }
+      item.append(date, copy);
+      list.append(item);
+    }
+  }
+
+  async function fetchGoogleCalendarEvents(token) {
+    const params = new URLSearchParams({
+      maxResults: '8',
+      orderBy: 'startTime',
+      singleEvents: 'true',
+      timeMin: new Date().toISOString()
+    });
+    const response = await fetch(`https://www.googleapis.com/calendar/v3/calendars/primary/events?${params}`, {
+      headers: { Authorization: `Bearer ${token}` },
+      cache: 'no-store'
+    });
+    if (!response.ok) throw new Error(response.status === 401 ? 'Google-login er udløbet. Forbind kalenderen igen.' : 'Google Kalender kunne ikke hentes lige nu.');
+    const data = await response.json();
+    renderCalendarEvents(Array.isArray(data.items) ? data.items : []);
+  }
+
+  function loadGoogleIdentityScript() {
+    return new Promise((resolve, reject) => {
+      if (window.google?.accounts?.oauth2) return resolve();
+      const existing = document.querySelector('script[data-google-identity]');
+      if (existing) {
+        existing.addEventListener('load', resolve, { once: true });
+        existing.addEventListener('error', reject, { once: true });
+        return;
+      }
+      const script = document.createElement('script');
+      script.src = 'https://accounts.google.com/gsi/client';
+      script.async = true;
+      script.defer = true;
+      script.dataset.googleIdentity = 'true';
+      script.onload = resolve;
+      script.onerror = () => reject(new Error('Google-login kunne ikke indlæses. Kontrollér din forbindelse.'));
+      document.head.append(script);
+    });
+  }
+
+  async function connectGoogleCalendar() {
+    let clientId = '';
+    try { clientId = localStorage.getItem(clientIdStorageKey) || ''; } catch (_) {}
+    if (!clientId) {
+      document.querySelector('#calendar-setup').open = true;
+      document.querySelector('#calendar-status').textContent = 'Indsæt først dit OAuth-klient-id nedenfor.';
+      document.querySelector('#calendar-client-id').focus();
+      return;
+    }
+    const status = document.querySelector('#calendar-status');
+    status.textContent = 'Åbner sikkert Google-login …';
+    try {
+      await loadGoogleIdentityScript();
+      googleTokenClient = window.google.accounts.oauth2.initTokenClient({
+        client_id: clientId,
+        scope: 'https://www.googleapis.com/auth/calendar.events.readonly',
+        callback: async (response) => {
+          if (response.error || !response.access_token) {
+            status.textContent = 'Google-login blev ikke gennemført. Prøv igen.';
+            return;
+          }
+          googleAccessToken = response.access_token;
+          try {
+            await fetchGoogleCalendarEvents(googleAccessToken);
+            document.querySelector('#google-disconnect').hidden = false;
+          } catch (error) {
+            status.textContent = error.message || 'Google Kalender kunne ikke hentes lige nu.';
+          }
+        },
+        error_callback: () => { status.textContent = 'Google-login kunne ikke åbnes. Tillad pop op-vinduer, og prøv igen.'; }
+      });
+      googleTokenClient.requestAccessToken({ prompt: googleAccessToken ? '' : 'consent' });
+    } catch (error) {
+      status.textContent = error.message || 'Google-login kunne ikke indlæses. Prøv igen.';
+    }
+  }
+
+  function initCalendar() {
+    renderReminders();
+    const clientInput = document.querySelector('#calendar-client-id');
+    try { clientInput.value = localStorage.getItem(clientIdStorageKey) || ''; } catch (_) {}
+    document.querySelector('#reminder-form').addEventListener('submit', (event) => {
+      event.preventDefault();
+      const title = document.querySelector('#reminder-title').value.trim();
+      const due = document.querySelector('#reminder-due').value;
+      if (!title || !due || Number.isNaN(Date.parse(due))) return;
+      reminders.push({ id: (window.crypto?.randomUUID?.() || `reminder-${Date.now()}-${Math.random().toString(16).slice(2)}`), title, due: new Date(due).toISOString() });
+      if (saveReminders()) {
+        event.currentTarget.reset();
+        document.querySelector('#reminder-status').textContent = 'Påmindelsen er gemt i denne browser.';
+        renderReminders();
+      }
+    });
+    document.querySelector('#calendar-client-form').addEventListener('submit', (event) => {
+      event.preventDefault();
+      const clientId = clientInput.value.trim();
+      if (!clientId.endsWith('.apps.googleusercontent.com')) {
+        document.querySelector('#calendar-status').textContent = 'Klient-id’et ser ikke rigtigt ud. Kontrollér, at det slutter med .apps.googleusercontent.com.';
+        return;
+      }
+      try {
+        localStorage.setItem(clientIdStorageKey, clientId);
+        document.querySelector('#calendar-status').textContent = 'Klient-id gemt lokalt. Forbinder til Google …';
+        connectGoogleCalendar();
+      } catch (error) {
+        document.querySelector('#calendar-status').textContent = 'Klient-id’et kunne ikke gemmes i denne browser.';
+      }
+    });
+    document.querySelector('#google-connect').addEventListener('click', connectGoogleCalendar);
+    document.querySelector('#google-disconnect').addEventListener('click', () => {
+      googleAccessToken = '';
+      document.querySelector('#google-disconnect').hidden = true;
+      document.querySelector('#calendar-events').replaceChildren();
+      document.querySelector('#calendar-status').textContent = 'Google Kalender er frakoblet fra denne fane.';
+    });
   }
 
   updateClock();
