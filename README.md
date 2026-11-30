@@ -1,20 +1,15 @@
 # Morgenbrief
 
-En responsiv, statisk dansk morgenbrief uden build-trin. Alle sidefiler ligger i repository-roden, og CSS/JavaScript indlæses med relative stier, så siden virker på `https://<bruger>.github.io/<repo>/`.
+Den statiske udgave bruger kun almindelig HTML, CSS og JavaScript. Alle links til CSS, JavaScript og data er relative, så projektet også virker på en GitHub Pages-adresse med repository-sti.
 
-## Publicér med GitHub Pages
+## GitHub Pages
 
-1. Åbn repositoryets **Settings → Pages**.
-2. Under **Build and deployment** vælg **Deploy from a branch**.
-3. Vælg branch **`main`** og mappe **`/(root)`**, og gem.
-4. Vent på GitHub Pages-udgivelsen. Siden vil være tilgængelig på `https://basthvi.github.io/Hjemmeside/`.
+I repositoryets **Settings → Pages** vælges **Deploy from a branch**, branch **`main`** og mappe **`/(root)`**. Der er ikke et build-trin. Siden ligger i `index.html` i roden.
 
-Der kræves ikke et build-trin eller en workflow-fil. Repositoryet indeholder en almindelig `index.html` i roden. Pages skal være slået til for repositoryet; ændringen af denne indstilling skal foretages af en repository-administrator.
+Workflowet `.github/workflows/update-news.yml` henter RSS fra DR, Børsen og Version2 hver fjerde time og kan også startes med **Actions → Opdatér Morgenbrief-nyheder → Run workflow**. Det skriver `data/nyheder.json` og committer kun den fil på `main`. Workflowet skal have lov til at skrive repository-indhold (Settings → Actions → General → Workflow permissions: **Read and write permissions**).
 
-## Kurser og privatliv
+Scriptet `scripts/update_news.py` bruger kun Python-standardbiblioteket. Hver RSS-kilde hentes uafhængigt; fejl fra én kilde stopper ikke behandling af de andre. Nyhedskort viser overskrift, kilde, dato og et link til originalartiklen. Korte RSS-resuméer bruges kun til kategorisering og til mulige tematiske aktiekoblinger.
 
-Aktuelle og historiske dagskurser samt instrumentsøgning hentes fra Yahoo Finance Chart/Search-endpoints gennem `corsproxy.io`. Det er en uofficiel datakilde, og kurser kan være forsinkede eller utilgængelige. Siden viser en fejl i stedet for at opfinde en kurs. Proxy og Yahoo-kald er samlet i funktionen `yahooRequest` i `app.js`, så datakilden kan udskiftes ét sted.
+## Manuel opdatering
 
-Portefølje og køb gemmes i browserens `localStorage` på den lokale enhed. Data sendes ikke til repositoryet. Beregninger foretages pr. instrument i dets handelsvaluta; beløb i forskellige valutaer lægges ikke sammen. Kurtage, skat og valutaomkostninger indgår ikke.
-
-Nyhedslisten henter aktuelle overskrifter fra DR, TV 2 og Finans' RSS-feeds gennem den samme browserkompatible proxy. Den samler artikler fra de seneste 36 timer; kategorier tilordnes automatisk ud fra overskrift og resumé. RSS-kilder og proxy kan være utilgængelige; i så fald vises en fejl i nyhedskolonnen.
+Kør `python scripts/update_news.py` fra repository-roden. JSON-filen er tom fra start og fyldes, når scriptet eller workflowet har kørt med mindst én tilgængelig feedkilde.
