@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:14:07Z",
+  "generated_at": "2026-12-05T05:44:43Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,62 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Elprisen falder efter flere dages højdespringere",
+      "url": "https://www.dr.dk/nyheder/seneste/elprisen-falder-efter-flere-dages-hoejdespringere",
+      "source": "DR",
+      "published_at": "2026-12-05T05:34:37Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "USA's FN-ambassadør bliver ny pressesekretær i Det Hvide Hus",
+      "url": "https://www.dr.dk/nyheder/seneste/usa-s-fn-ambassadoer-bliver-ny-pressesekretaer-i-det-hvide-hus",
+      "source": "DR",
+      "published_at": "2026-12-05T04:33:29Z",
+      "summary": "Donald Trump har været uden fast pressesekretær siden midten af oktober.",
+      "category": "samfund"
+    },
+    {
+      "title": "Amerikansk pilot reddet efter nedstyrtning af kampfly nær Hormuzstrædet",
+      "url": "https://www.dr.dk/nyheder/seneste/amerikansk-pilot-reddet-efter-nedstyrtning-af-kampfly-naer-hormuzstraedet",
+      "source": "DR",
+      "published_at": "2026-12-05T04:28:48Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Trump benåder afdøde Billie Holiday for narkodom",
+      "url": "https://www.dr.dk/nyheder/seneste/trump-benaader-afdoede-billie-holiday-narkodom",
+      "source": "DR",
+      "published_at": "2026-12-04T21:18:06Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Nasdaq lukker med dyk",
+      "url": "https://borsen.dk/nyheder/markedsberetninger/nasdaq-lukker-med-dyk",
+      "source": "Børsen",
+      "published_at": "2026-12-04T21:09:44Z",
+      "summary": "En klart svagere end ventet arbejdsmarkedsrapport for november og fornyet usikkerhed om AI-aktierne sendte fredag aktierne i USA haltende på weekend.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Flere regioner melder om læk af borgeres telefonnumre og sms'er",
+      "url": "https://borsen.dk/nyheder/samfund/flere-regioner-melder-om-laek-af-borgeres-telefonnumre-og-smser",
+      "source": "Børsen",
+      "published_at": "2026-12-04T20:51:30Z",
+      "summary": "Region Hovedstaden, Region Sjælland og Region Midtjylland melder om lækkede telefonnumre. Tusindvis er ramt",
+      "category": "samfund"
+    },
+    {
+      "title": "Mindst 23 mennesker omkommet i forlis ud for Tunesien",
+      "url": "https://www.dr.dk/nyheder/seneste/mindst-23-mennesker-omkommet-i-forlis-ud-tunesien",
+      "source": "DR",
+      "published_at": "2026-12-04T20:32:48Z",
+      "summary": "",
+      "category": "samfund"
+    },
     {
       "title": "“Regeringen skal ikke gøre døden til en skattefælde for familievirksomheder”",
       "url": "https://borsen.dk/nyheder/opinion/regeringen-skal-ikke-gore-doden-til-en-skattefaelde-for-familievirksomheder",
@@ -192,8 +248,8 @@
       "category": "samfund"
     },
     {
-      "title": "Nvidia åbner med dyk",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/nvidia-abner-med-dyk",
+      "title": "Nvidia åbner med stort fald",
+      "url": "https://borsen.dk/nyheder/markedsberetninger/nvidia-abner-med-stort-fald",
       "source": "Børsen",
       "published_at": "2026-12-04T14:55:17Z",
       "summary": "De amerikanske aktier får endnu en tur i rutsjebanen fredag, efter forlydender om at AI-selskabet Open AI ikke har kunnet følge med forventningerne til væksten.",
@@ -520,67 +576,11 @@
       "category": "teknik"
     },
     {
-      "title": "15 mister livet i Indien efter alkoholindtag",
-      "url": "https://www.dr.dk/nyheder/seneste/15-mister-livet-i-indien-efter-alkoholindtag",
-      "source": "DR",
-      "published_at": "2026-12-04T06:41:41Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "Henrik “Store” Larsens fejring af EM-guldet blev hans livs længste brandert",
       "url": "https://borsen.dk/nyheder/pleasure/henrik-store-larsens-fejring-af-em-guldet-blev-hans-livs-laengste-brandert",
       "source": "Børsen",
       "published_at": "2026-12-04T06:33:29Z",
       "summary": "Henrik \"Store\" Larsen sendte sammen med sine holdkammerater store dele af Danmark ud i en kollektiv brandert en junidag i 1992. For EM-helten selv blev finalens slutfløjt begyndelsen på tre dages fest med royale bajere, lunken champagne, opkast i opgangen og endnu en trofæoverrækkelse til galopderby",
-      "category": "samfund"
-    },
-    {
-      "title": "GLS-kunders mobilnumre lækket",
-      "url": "https://www.dr.dk/nyheder/seneste/gls-kunders-mobilnumre-laekket",
-      "source": "DR",
-      "published_at": "2026-12-04T06:07:02Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Neye-butikskæden køber kuffertfirma af pengemænd",
-      "url": "https://borsen.dk/nyheder/virksomheder/neye-butikskaeden-kober-kuffertfirma-af-pengemaend",
-      "source": "Børsen",
-      "published_at": "2026-12-04T06:03:45Z",
-      "summary": "Efter 145 år i detailhandlen med primært fokus på at sælge andres brands får Danmarks største forhandler af lædervarer som tasker, punge og accessories samt kufferter, Neye-kæden, sit eget modemærke.",
-      "category": "samfund"
-    },
-    {
-      "title": "OpenAI halter bagefter interne forventninger - indtægter står i stampe",
-      "url": "https://borsen.dk/nyheder/virksomheder/openai-halter-bagefter-interne-forventninger-indtaegter-star-i-stampe",
-      "source": "Børsen",
-      "published_at": "2026-12-04T06:03:44Z",
-      "summary": "OpenAI halter bagefter de interne mål, som blev sat i forhold til indtægterne i fjerde kvartal. Og det øger presset på selskabet for at forbedre økonomien inden en mulig børsnotering. Det skriver Wall Street Journal. Det er salget, der halter.",
-      "category": "økonomi"
-    },
-    {
-      "title": "FN-chef beder Israel åbne for nødhjælp til Gaza efter kraftig regn",
-      "url": "https://www.dr.dk/nyheder/seneste/fn-chef-beder-israel-aabne-noedhjaelp-til-gaza-efter-kraftig-regn",
-      "source": "DR",
-      "published_at": "2026-12-04T05:47:40Z",
-      "summary": "",
-      "category": "ledelse"
-    },
-    {
-      "title": "Kim Jong-un er hjemme igen efter historisk statsbesøg i Kina",
-      "url": "https://www.dr.dk/nyheder/seneste/kim-jong-un-er-hjemme-igen-efter-historisk-statsbesoeg-i-kina",
-      "source": "DR",
-      "published_at": "2026-12-03T22:31:58Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Bizar afslutning på Lyngbys ydmygelse af lokalrivaler",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12971311#liveblog-embed",
-      "source": "DR",
-      "published_at": "2026-12-03T21:17:56Z",
-      "summary": "",
       "category": "samfund"
     },
     {
@@ -654,14 +654,6 @@
       "published_at": "2026-12-02T10:40:00Z",
       "summary": "USA’s udenrigsminister vil have sine diplomater i felten for at bekæmpe skepsis over amerikanske spionlove som Cloud Act. EU’s kommende Cloud- og AI-lov vækker stor bekymring.",
       "category": "teknik"
-    },
-    {
-      "title": "Efter kuldsejlet AI-forsøg på danske hospitaler: Eksperter vil have ny leverandør til Sundhedsplatformen",
-      "url": "https://www.version2.dk/artikel/efter-kuldsejlet-ai-forsoeg-paa-danske-hospitaler-eksperter-vil-have-ny-leverandoer-til",
-      "source": "Version2",
-      "published_at": "2026-12-02T04:00:00Z",
-      "summary": "Problemet strækker sig langt ud over Danmarks grænser, viser intern korrespondance. Derfor bør den nye region Østdanmark se på danske eller europæiske alternativer, mener flere eksperter.",
-      "category": "samfund"
     }
   ]
 }
