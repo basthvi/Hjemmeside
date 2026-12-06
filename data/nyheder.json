@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:46:23Z",
+  "generated_at": "2026-12-06T01:25:30Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,46 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Togtrafikken genoptages i Jylland efter politiarbejde",
+      "url": "https://www.dr.dk/nyheder/seneste/tog-holder-stille-flere-steder-i-jylland",
+      "source": "DR",
+      "published_at": "2026-12-05T20:59:02Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Tidligere major henrettet ved skydning på militærbase i Texas",
+      "url": "https://borsen.dk/nyheder/udland/tidligere-major-henrettet-ved-skydning-pa-militaerbase-i-texas",
+      "source": "Børsen",
+      "published_at": "2026-12-05T20:25:59Z",
+      "summary": "14 soldater deltog i henrettelsen af Nidal Hasan, som dræbte 13 kolleger på militærbasen Fort Hood i 2009",
+      "category": "samfund"
+    },
+    {
+      "title": "“Just don’t do it: Nike viser, hvordan man kan effektivisere sig væk fra vækst”",
+      "url": "https://borsen.dk/nyheder/opinion/just-dont-do-it-nike-viser-hvordan-man-kan-effektivisere-sig-vaek-fra-vaekst",
+      "source": "Børsen",
+      "published_at": "2026-12-05T19:13:55Z",
+      "summary": "Nogle af de dyreste beslutninger i erhvervslivet er dem, der på papiret sparer penge. Det sker, når jagten på kortsigtet indtjening får forrang for de investeringer, der skal sikre virksomhedens langsigtede konkurrencekraft. Nike er et aktuelt eksempel.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Droner, geder og finskytter indsat for at finde undsluppet tiger i Indien",
+      "url": "https://www.dr.dk/nyheder/seneste/droner-geder-og-finskytter-indsat-finde-undsluppet-tiger-i-indien",
+      "source": "DR",
+      "published_at": "2026-12-05T17:09:15Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "“Chefer leder efter fejl det forkerte sted”",
+      "url": "https://borsen.dk/nyheder/opinion/chefer-leder-efter-fejl-det-forkerte-sted",
+      "source": "Børsen",
+      "published_at": "2026-12-05T17:02:27Z",
+      "summary": "Danske ledere har en tendens til at overvurdere medarbejdernes personlige fejl og undervurdere betydningen af de rammer, de arbejder i. Det kan koste dyrt på både effektiviteten og trivslen.",
+      "category": "ledelse"
+    },
     {
       "title": "Rekordfå unge tager SU-lån",
       "url": "https://borsen.dk/nyheder/okonomi/rekordfa-unge-tager-su-lan",
@@ -88,8 +128,8 @@
       "category": "økonomi"
     },
     {
-      "title": "Guiden til julegaver, der er (næsten) umulige at få ind i Danmark",
-      "url": "https://borsen.dk/nyheder/okonomi/guiden-til-julegaver-der-er-naesten-umulige-at-fa-ind-i-danmark",
+      "title": "Guiden til julegaver, der er (næsten) umulige at importere",
+      "url": "https://borsen.dk/nyheder/okonomi/guiden-til-julegaver-der-er-naesten-umulige-at-importere",
       "source": "Børsen",
       "published_at": "2026-12-05T11:30:00Z",
       "summary": "Fra japanske bonsaitræer til russiske diamanter og kinesiske elbiler. Børsen guider til ni julegaver, som sanktioner, toldmure og europæisk lovgivning har gjort forbudte, besværlige eller dyrere at importere",
@@ -536,46 +576,6 @@
       "category": "samfund"
     },
     {
-      "title": "Danske Bank-topchef går efter permanent formandspost i Finans Danmark",
-      "url": "https://borsen.dk/nyheder/finans/danske-bank-topchef-gar-efter-permanent-formandspost-i-finans-danmark",
-      "source": "Børsen",
-      "published_at": "2026-12-04T13:18:09Z",
-      "summary": "Foruden jobbet som topchef i Danske Bank vil Carsten Egeriis også gerne gøre sin midlertidige post som konstitueret bestyrelsesformand i organisationen Finans Danmark til en permanent af slagsen. Det oplyser Danske Bank til Finanswatch forud for brancheforeningens årsmøde på mandag.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Banker ruster sig til milliardregning på cybersikkerhed",
-      "url": "https://borsen.dk/nyheder/finans/banker-ruster-sig-til-milliardregning-pa-cybersikkerhed",
-      "source": "Børsen",
-      "published_at": "2026-12-04T13:12:39Z",
-      "summary": "Der venter en stor milliardregning målt i dollar for verdens banker, der skal opruste på cybersikkerhed, skriver Financial Times . Det skyldes, at udviklingen i kunstig intelligens går så hurtigt, at det kan presse de systemer, der sørger for at sikre bankerne.",
-      "category": "økonomi"
-    },
-    {
-      "title": "I privatjet for at smage vin fra 1934",
-      "url": "https://borsen.dk/nyheder/pleasure/i-privatjet-for-at-smage-vin-fra-1934",
-      "source": "Børsen",
-      "published_at": "2026-12-04T12:56:36Z",
-      "summary": "Dessertvin fra Château d’Yquem har været berømt i århundreder. Ole Troelsø smagte årgang 1934, da slottet og en japansk michelin-restaurant dækkede op i Bordeaux",
-      "category": "samfund"
-    },
-    {
-      "title": "Tre personer varetægtsfængslet efter fund af stoffer for flere millioner",
-      "url": "https://www.dr.dk/nyheder/seneste/tre-personer-varetaegtsfaengslet-efter-fund-af-stoffer-flere-millioner",
-      "source": "DR",
-      "published_at": "2026-12-04T12:43:07Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Sundhedsstyrelsen advarer om farligt stof i ecstasypiller",
-      "url": "https://www.dr.dk/nyheder/seneste/sundhedsstyrelsen-advarer-om-farligt-stof-i-ecstasypiller",
-      "source": "DR",
-      "published_at": "2026-12-04T11:58:00Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "Efter USA-konflikt: Heine bygger Grønlands cyberberedskab fra bunden",
       "url": "https://www.version2.dk/artikel/efter-usa-konflikt-heine-bygger-groenlands-cyberberedskab-fra-bunden",
       "source": "Version2",
@@ -630,14 +630,6 @@
       "published_at": "2026-12-03T08:41:58Z",
       "summary": "Når direktører slår på tromme for regulering af deres egne virksomheder, er det vigtigt at kigge efter motiver, der skjuler sig i skyggerne.",
       "category": "økonomi"
-    },
-    {
-      "title": "Blogindlæg: MeshCore #3: På meteor-langtur",
-      "url": "https://www.version2.dk/holdning/meshcore-3-paa-meteor-langtur",
-      "source": "Version2",
-      "published_at": "2026-12-02T20:09:14Z",
-      "summary": "Jeg skrev i forrige blogindlæg at UHF frekvenser som udgangspunkt følger rette linier og at sende og modtage antenner derfor, som udgangspunkt, skal kunne se hinanden.\"Som udgangspunkt\" laver en del arbejde i den tommelfingerregel.Et af de mere interessante undtagelser er \"Meteor Scatter\" eller \"Meteor Burst Communication\".Skrammel fra himmelrummet rammer jordens atmosfære med høj hastighed.Hvis det er stort skrammel, overlever det hele vejen til jordens overflade og bliver til en meteor. Hvis det rigtig stort skrammel bliver det til den Mexicanske Golf.",
-      "category": "samfund"
     }
   ]
 }
