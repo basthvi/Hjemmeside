@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:49:44Z",
+  "generated_at": "2026-12-06T22:36:18Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,174 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "USA angreb eget F-16-kampfly, der styrtede ned nær Hormuzstrædet, ifølge foreløbig undersøgelse",
+      "url": "https://www.dr.dk/nyheder/seneste/usa-skoed-eget-f-16-kampfly-ned-naer-hormuzstraedet-ifoelge-foreloebig-undersoegelse",
+      "source": "DR",
+      "published_at": "2026-12-06T21:10:02Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "FCK-cheftræner kalder sit røde kort 'utilgiveligt' og kritiserer dommerpræstationen",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12994266#liveblog-embed",
+      "source": "DR",
+      "published_at": "2026-12-06T20:36:02Z",
+      "summary": "",
+      "category": "ledelse"
+    },
+    {
+      "title": "“Når folk på Lolland går tidligt på pension, er det et problem. Hvad med Gentofte?”",
+      "url": "https://borsen.dk/nyheder/opinion/nar-folk-pa-lolland-gar-tidligt-pa-pension-er-det-et-problem-hvad-med-gentofte",
+      "source": "Børsen",
+      "published_at": "2026-12-06T20:00:00Z",
+      "summary": "Dansk Industri advarer om, at tidlig pension trækker relativt mere arbejdskraft ud af landkommunerne end af de store byer. Men der er også en anden gruppe, der forlader arbejdsmarkedet før folkepensionsalderen: dem, der selv har råd.",
+      "category": "samfund"
+    },
+    {
+      "title": "Oppositionsleder har regering klar i Israel – skal nu godkendes",
+      "url": "https://borsen.dk/nyheder/udland/oppositionsleder-har-regering-klar-i-israel-skal-nu-godkendes",
+      "source": "Børsen",
+      "published_at": "2026-12-06T19:55:51Z",
+      "summary": "Afstemning vil i de kommende dage afgøre, om Israels premierminister, Benjamin Netanyahu, må forlade posten",
+      "category": "samfund"
+    },
+    {
+      "title": "WHO efter øget vold: Ebola-smitte er på vej ud af kontrol i DR Congo",
+      "url": "https://www.dr.dk/nyheder/seneste/who-efter-oeget-vold-ebola-smitte-er-paa-vej-ud-af-kontrol-i-dr-congo",
+      "source": "DR",
+      "published_at": "2026-12-06T19:48:19Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "FCK-chef får rødt kort efter vildt VAR-drama i Horsens",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12993782#liveblog-embed",
+      "source": "DR",
+      "published_at": "2026-12-06T19:13:51Z",
+      "summary": "",
+      "category": "ledelse"
+    },
+    {
+      "title": "“Bag regeringens historiske skatteaftale gemmer sig en regning til danskerne”",
+      "url": "https://borsen.dk/nyheder/opinion/bag-regeringens-historiske-skatteaftale-gemmer-sig-en-regning-til-danskerne",
+      "source": "Børsen",
+      "published_at": "2026-12-06T19:00:00Z",
+      "summary": "“Jeg er simpelthen så glad, så glad i dag.” Sådan lød det fra skatteminister Jakob Engel-Schmidt, da han med store armbevægelser præsenterede regeringens nye skatteaftale. 11 mia. kr. i skattelettelser skulle der være på vej til danskerne. Det lød jo næsten for godt til at være sandt.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Gambias præsident er genvalgt trods store udfordringer for unge",
+      "url": "https://borsen.dk/nyheder/udland/gambias-praesident-er-genvalgt-trods-store-udfordringer-for-unge",
+      "source": "Børsen",
+      "published_at": "2026-12-06T18:58:58Z",
+      "summary": "Gennem ti år har Adama Barrow styret Gambia. Nu får han en tredje periode på fem år",
+      "category": "samfund"
+    },
+    {
+      "title": "Droner og helikoptere skal beskytte franske østers mod tyverier",
+      "url": "https://www.dr.dk/nyheder/seneste/droner-og-helikoptere-skal-beskytte-franske-oesters-mod-tyverier",
+      "source": "DR",
+      "published_at": "2026-12-06T18:40:35Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Ubrugte milliarder sat af til Forsvaret i 2026 kan ende i Ukraine",
+      "url": "https://borsen.dk/nyheder/politik/ubrugte-milliarder-sat-af-til-forsvaret-i-2026-kan-ende-i-ukraine",
+      "source": "Børsen",
+      "published_at": "2026-12-06T18:23:33Z",
+      "summary": "Forsvaret har brugt 6,7 mia. kr. mindre på indkøb end forventet, viser et aktstykke i Folketinget",
+      "category": "samfund"
+    },
+    {
+      "title": "Lynanalyse: Bøvlet vej til EM for Danmark",
+      "url": "https://www.dr.dk/sporten/fodbold/landsholdet/hvordan-bliver-danmarks-vej-til-em?focusId=12993423#liveblog-embed",
+      "source": "DR",
+      "published_at": "2026-12-06T18:21:00Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "En enkelt stemme kan udløse en tysk regeringskrise",
+      "url": "https://borsen.dk/nyheder/opinion/en-enkelt-stemme-kan-udlose-en-tysk-regeringskrise",
+      "source": "Børsen",
+      "published_at": "2026-12-06T18:01:52Z",
+      "summary": "Kalenderen er ryddet, og særbusserne er for længst bestilt. Bannerne med “Ingen plads til fascister” er trykt. I busserne skal der være plads til ministre og stort set hele den socialdemokratiske gruppe i Forbundsdagen.",
+      "category": "samfund"
+    },
+    {
+      "title": "Saudisk koalition bekræfter angreb på skyskraber efter trusler",
+      "url": "https://borsen.dk/nyheder/udland/saudisk-koalition-bekraefter-angreb-pa-skyskraber-efter-trusler",
+      "source": "Børsen",
+      "published_at": "2026-12-06T18:01:39Z",
+      "summary": "Der er ikke umiddelbart meldinger om tilskadekomne efter formodet droneangreb på højhus i Riyadh",
+      "category": "samfund"
+    },
+    {
+      "title": "“Ministerierne kan godt regne med fleksjobbere”",
+      "url": "https://borsen.dk/nyheder/opinion/ministerierne-kan-godt-regne-med-fleksjobbere",
+      "source": "Børsen",
+      "published_at": "2026-12-06T17:27:19Z",
+      "summary": "Slår du fleksjobbere op i ministeriernes regneprincipper for arbejdsudbuddet, må du lede forgæves, og spørger du embedsværket til råds, vil de trække på skuldrene og svare, at fleksjobberes arbejdsudbud kan man ikke regne med.",
+      "category": "samfund"
+    },
+    {
+      "title": "Analyse: Farlige forbindelser øger risici for en Tredje Verdenskrig",
+      "url": "https://borsen.dk/nyheder/udland/analyse-farlige-forbindelser-oger-risici-for-en-tredje-verdenskrig",
+      "source": "Børsen",
+      "published_at": "2026-12-06T17:00:00Z",
+      "summary": "Præsident Donald Trump var måske den første statsleder, der åbent talte om faren for en Tredje Verdenskrig, men siden har han selv bidraget til at eskalere den ultimative konfliktfare",
+      "category": "samfund"
+    },
+    {
+      "title": "Brøndby redder et point i vital kamp om top-seks",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12992121#liveblog-embed",
+      "source": "DR",
+      "published_at": "2026-12-06T16:57:58Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Amerikanske børser åbner for nattehandel – møder skepsis på Wall Street",
+      "url": "https://borsen.dk/nyheder/investor/amerikanske-borser-abner-for-nattehandel-moder-skepsis-pa-wall-street",
+      "source": "Børsen",
+      "published_at": "2026-12-06T16:23:03Z",
+      "summary": "Natten til mandag bliver det muligt at handle aktier på store amerikanske børser næsten døgnet rundt. Børser som Nasdaq og NYSE Arca udvider åbningstiden, så der kan handles aktier 23 timer i døgnet fem dage om ugen. Det skriver Reuters .",
+      "category": "økonomi"
+    },
+    {
+      "title": "“Europa har glemt, at frihed forudsætter magt”",
+      "url": "https://borsen.dk/nyheder/opinion/europa-har-glemt-at-frihed-forudsaetter-magt",
+      "source": "Børsen",
+      "published_at": "2026-12-06T16:00:00Z",
+      "summary": "Europa har opbygget et frit marked og liberale institutioner, men gjort sin frihed afhængig af Kina og USA. Med udgangspunkt i 200 års europæisk historie viser vi, hvorfor økonomisk integration ikke kan stå alene, og hvad det kræver for Europa at genvinde sin frihed.",
+      "category": "samfund"
+    },
+    {
+      "title": "Skyggekrig ulmer i blå blok: To ledere stormer frem",
+      "url": "https://borsen.dk/nyheder/perspektiv/skyggekrig-ulmer-i-bla-blok-to-ledere-stormer-frem",
+      "source": "Børsen",
+      "published_at": "2026-12-06T15:00:00Z",
+      "summary": "Artiklens hovedpointer Efter valget i foråret er både Dansk Folkeparti og De Konservative steget i meningsmålingerne. Også i popularitetsmålingerne er der sket forskydninger. Det er tendenser, som kan få afgørende betydning frem mod næste valg.",
+      "category": "samfund"
+    },
+    {
+      "title": "Over 800 migranter ankom lørdag til Storbritannien i små både",
+      "url": "https://www.dr.dk/nyheder/seneste/over-800-migranter-ankom-loerdag-til-storbritannien-i-smaa-baade",
+      "source": "DR",
+      "published_at": "2026-12-06T14:11:42Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Magtkamp spidser til i Indiens største konglomerat",
+      "url": "https://borsen.dk/nyheder/finans/magtkamp-spidser-til-i-indiens-storste-konglomerat",
+      "source": "Børsen",
+      "published_at": "2026-12-06T13:59:22Z",
+      "summary": "Der udspiller sig i øjeblikket en veritabel magtkamp i toppen af det største indiske konglomerat Tata",
+      "category": "samfund"
+    },
     {
       "title": "Fund af 1,3 kilo amfetamin fører til varetægtsfængsling",
       "url": "https://www.dr.dk/nyheder/seneste/fund-af-1-3-kilo-amfetamin-foerer-til-varetaegtsfaengsling",
@@ -360,28 +528,12 @@
       "category": "samfund"
     },
     {
-      "title": "Brand i kinesisk motorvejstunnel har kostet 26 mennesker livet",
-      "url": "https://www.dr.dk/nyheder/seneste/brand-i-kinesisk-motorvejstunnel-har-kostet-26-mennesker-livet",
-      "source": "DR",
-      "published_at": "2026-12-05T08:03:30Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "“Der er stadig god grund til at holde julefrokost”",
       "url": "https://borsen.dk/nyheder/opinion/der-er-stadig-god-grund-til-at-holde-julefrokost",
       "source": "Børsen",
       "published_at": "2026-12-05T08:01:09Z",
       "summary": "Holder vi julefrokost på danske arbejdspladser, fordi vi plejer, eller fordi den faktisk bidrager med noget værdifuldt? Det spørgsmål rejser Julie Kristine Strange her i Børsen.",
       "category": "økonomi"
-    },
-    {
-      "title": "Serbisk borger udleveret til Danmark - sigtet for drab i marts",
-      "url": "https://www.dr.dk/nyheder/seneste/serbisk-borger-udlevere-til-danmark-sigtet-drab-i-marts",
-      "source": "DR",
-      "published_at": "2026-12-05T07:08:52Z",
-      "summary": "",
-      "category": "samfund"
     },
     {
       "title": "OpenAI satser hårdt på mere omsætning frem mod børsnotering",
@@ -400,14 +552,6 @@
       "category": "økonomi"
     },
     {
-      "title": "Narko bliver smuglet i post og pakker",
-      "url": "https://www.dr.dk/nyheder/seneste/narko-bliver-smuglet-i-post-og-pakker",
-      "source": "DR",
-      "published_at": "2026-12-05T06:53:00Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "USA's FN-ambassadør bliver pressesekretær i Det Hvide Hus",
       "url": "https://borsen.dk/nyheder/udland/usas-fn-ambassador-bliver-pressesekretaer-i-det-hvide-hus",
       "source": "Børsen",
@@ -424,156 +568,12 @@
       "category": "økonomi"
     },
     {
-      "title": "Udlændinge er taget som gidsler i Pakistan",
-      "url": "https://www.dr.dk/nyheder/seneste/udlaendinge-er-taget-som-gidsler-i-pakistan",
-      "source": "DR",
-      "published_at": "2026-12-05T06:43:43Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Nvidia udskyder rapport i forbindelse med undersøgelse af spionsag",
-      "url": "https://borsen.dk/nyheder/udland/nvidia-udskyder-rapport-i-forbindelse-med-undersogelse-af-spionsag",
-      "source": "Børsen",
-      "published_at": "2026-12-05T06:41:17Z",
-      "summary": "Nvidia er i gang med at lave en undersøgelse af omstændighederne omkring topchefs affære med mulig spion",
-      "category": "ledelse"
-    },
-    {
-      "title": "Frygt for spionage og sabotage får virksomheder til at granske deres ansatte",
-      "url": "https://borsen.dk/nyheder/virksomheder/frygt-for-spionage-og-sabotage-far-virksomheder-til-at-granske-deres-ansatte",
-      "source": "Børsen",
-      "published_at": "2026-12-05T06:00:00Z",
-      "summary": "Et skærpet trusselsbillede har fået danske virksomheder til i stigende grad at efterspørge baggrundstjek af medarbejdere",
-      "category": "økonomi"
-    },
-    {
-      "title": "Elprisen falder efter flere dages højdespringere",
-      "url": "https://www.dr.dk/nyheder/seneste/elprisen-falder-efter-flere-dages-hoejdespringere",
-      "source": "DR",
-      "published_at": "2026-12-05T05:34:37Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "Blogindlæg: Kryptografiske sætningsskader",
       "url": "https://www.version2.dk/holdning/kryptografiske-saetningsskader",
       "source": "Version2",
       "published_at": "2026-12-05T05:33:03Z",
       "summary": "Den seneste uges tid har der været meget larm om at nogen har opdaget en eller anden form for fugt i kælderen under nogle af de mest udbredte kryptografiske algoritmer.Seneste har Bruce Schneier skrevet på sin blog:I just heard from a reliable source that ECC P-256 was broken. (Remember that cryptographers have a different definition of “broken” than normal people do.) I don’t know the details (and they matter), but other things are safe (for now).",
       "category": "samfund"
-    },
-    {
-      "title": "USA's FN-ambassadør bliver ny pressesekretær i Det Hvide Hus",
-      "url": "https://www.dr.dk/nyheder/seneste/usa-s-fn-ambassadoer-bliver-ny-pressesekretaer-i-det-hvide-hus",
-      "source": "DR",
-      "published_at": "2026-12-05T04:33:29Z",
-      "summary": "Donald Trump har været uden fast pressesekretær siden midten af oktober.",
-      "category": "samfund"
-    },
-    {
-      "title": "Amerikansk pilot reddet efter nedstyrtning af kampfly nær Hormuzstrædet",
-      "url": "https://www.dr.dk/nyheder/seneste/amerikansk-pilot-reddet-efter-nedstyrtning-af-kampfly-naer-hormuzstraedet",
-      "source": "DR",
-      "published_at": "2026-12-05T04:28:48Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Trump benåder afdøde Billie Holiday for narkodom",
-      "url": "https://www.dr.dk/nyheder/seneste/trump-benaader-afdoede-billie-holiday-narkodom",
-      "source": "DR",
-      "published_at": "2026-12-04T21:18:06Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Nasdaq lukker med dyk",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/nasdaq-lukker-med-dyk",
-      "source": "Børsen",
-      "published_at": "2026-12-04T21:09:44Z",
-      "summary": "En klart svagere end ventet arbejdsmarkedsrapport for november og fornyet usikkerhed om AI-aktierne sendte fredag aktierne i USA haltende på weekend.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Flere regioner melder om læk af borgeres telefonnumre og sms'er",
-      "url": "https://borsen.dk/nyheder/samfund/flere-regioner-melder-om-laek-af-borgeres-telefonnumre-og-smser",
-      "source": "Børsen",
-      "published_at": "2026-12-04T20:51:30Z",
-      "summary": "Region Hovedstaden, Region Sjælland og Region Midtjylland melder om lækkede telefonnumre. Tusindvis er ramt",
-      "category": "samfund"
-    },
-    {
-      "title": "“Regeringen skal ikke gøre døden til en skattefælde for familievirksomheder”",
-      "url": "https://borsen.dk/nyheder/opinion/regeringen-skal-ikke-gore-doden-til-en-skattefaelde-for-familievirksomheder",
-      "source": "Børsen",
-      "published_at": "2026-12-04T20:00:00Z",
-      "summary": "Man skal helst have styr på sin egen død i god tid. Det er omtrent den besked, regeringen sender til danske familievirksomheder med sit forslag om at hæve boafgiften. Fra 2028 vil regeringen indføre en ekstra afgift på 15 procent på den del af en arv, der overstiger 10 mio. kr.",
-      "category": "samfund"
-    },
-    {
-      "title": "Vagthund skal granske dansk milliardstøtte til Ukraine",
-      "url": "https://borsen.dk/nyheder/politik/vagthund-skal-granske-dansk-milliardstotte-til-ukraine",
-      "source": "Børsen",
-      "published_at": "2026-12-04T19:56:44Z",
-      "summary": "Rigsrevisionen skal undersøge, om milliardstøtte gennem Ukrainefonden er forvaltet “tilfredsstillende”",
-      "category": "samfund"
-    },
-    {
-      "title": "Genmab og partner udskyder indsendelse af registreringsansøgning for lymfekræftmiddel",
-      "url": "https://borsen.dk/nyheder/virksomheder/genmab-og-partner-udskyder-indsendelse-af-registreringsansogning-for-lymfekraeftmiddel",
-      "source": "Børsen",
-      "published_at": "2026-12-04T19:52:51Z",
-      "summary": "Genmab og selskabets partner Abbvie på baggrund af tilbagemeldinger fra de amerikanske sundhedsmyndigheder (FDA) har valgt at udskyde indsendelsen af registreringsansøgning for epcoritamab i kombination med R-CHOP som behandling af nydiagnosticeret diffust storcellet B-celle-lymfom.",
-      "category": "samfund"
-    },
-    {
-      "title": "Elstationcar med undervældende teknik er den mest solgte bil i Danmark",
-      "url": "https://borsen.dk/nyheder/pleasure/elstationcar-med-undervaeldende-teknik-er-den-mest-solgte-bil-i-danmark",
-      "source": "Børsen",
-      "published_at": "2026-12-04T19:45:38Z",
-      "summary": "Langtidstest: Toyota bZ4X Touring er solid og årets mest solgte bil i Danmark. Den undervældende teknik må du bare leve med",
-      "category": "samfund"
-    },
-    {
-      "title": "Tidligere Trump-rådgiver idømmes seks måneders fængsel",
-      "url": "https://borsen.dk/nyheder/udland/tidligere-trump-radgiver-idommes-seks-maneders-faengsel",
-      "source": "Børsen",
-      "published_at": "2026-12-04T19:14:16Z",
-      "summary": "John Bolton skal betale en millionbøde og seks måneder bag tremmer som led i en tilståelsesaftale",
-      "category": "samfund"
-    },
-    {
-      "title": "Bitcoin dykker under 50.000 dollar for første gang i over to år",
-      "url": "https://borsen.dk/nyheder/finans/bitcoin-dykker-under-50000-dollar-for-forste-gang-i-over-to-ar",
-      "source": "Børsen",
-      "published_at": "2026-12-04T19:01:52Z",
-      "summary": "For første gang siden august 2024 er værdien af en bitcoin røget under 50.000 dollar. Fredag aften ligger den til et fald på omkring 7 pct. og en værdi på omkring 49.000 dollar. Kigger man på hele året, er kryptovalutaen faldet over 44 pct.",
-      "category": "samfund"
-    },
-    {
-      "title": "“AI kan renovere et hus på få sekunder. Men regningen lander hos køberen”",
-      "url": "https://borsen.dk/nyheder/opinion/ai-kan-renovere-et-hus-pa-fa-sekunder-men-regningen-lander-hos-koberen",
-      "source": "Børsen",
-      "published_at": "2026-12-04T19:00:00Z",
-      "summary": "Du sidder en søndag aften og kigger på boliger. Du bladrer forbi et par mørke køkkener, og så er den der. Et lyst køkken-alrum med plads til hele familien. Du sender annoncen videre med et “Hvad siger du til den her?” Men hvad er det egentlig, du er faldet for?",
-      "category": "teknik"
-    },
-    {
-      "title": "“Mere frihed er en tvivlsom gave, hvis lederen skal pakke den ud alene”",
-      "url": "https://borsen.dk/nyheder/opinion/mere-frihed-er-en-tvivlsom-gave-hvis-lederen-skal-pakke-den-ud-alene",
-      "source": "Børsen",
-      "published_at": "2026-12-04T18:02:06Z",
-      "summary": "Coop vil give lederne mere frihed og færre politikker. Det er rigtigt tænkt. Men frihed til den enkelte leder betyder også mere arbejde til en gruppe, der i forvejen er presset. Friheden bør i stedet tilfalde lederteamet.",
-      "category": "samfund"
-    },
-    {
-      "title": "Lagarde tilbydes formandspost i World Economic Forum",
-      "url": "https://borsen.dk/nyheder/okonomi/lagarde-tilbydes-formandspost-i-world-economic-forum",
-      "source": "Børsen",
-      "published_at": "2026-12-04T17:51:33Z",
-      "summary": "Formand for Den Europæiske Centralbank (ECB), Christine Lagarde, bliver tilbudt posten som formand for World Economic Forum (WEF). Det fremgår af en pressemeddelelse fra World Economic Forum fredag, hvor organisationen oplyser, at en enig bestyrelse står bag beslutningen.",
-      "category": "ledelse"
     },
     {
       "title": "Efter USA-konflikt: Heine bygger Grønlands cyberberedskab fra bunden",
@@ -590,30 +590,6 @@
       "published_at": "2026-12-04T09:46:00Z",
       "summary": "Fire kryptomining-virksomheder tegnede sig for omkring 40 procent af strømforbruget i alle norske datacentre i 2025.",
       "category": "økonomi"
-    },
-    {
-      "title": "Influencere skal nu fjerne indhold med deres børn, men Mascha Vang vil fortsætte: »Jeg synes altid, jeg har været ret velovervejet«",
-      "url": "https://www.version2.dk/artikel/influencere-skal-nu-fjerne-indhold-med-deres-boern-men-mascha-vang-vil-fortsaette-jeg-synes-altid",
-      "source": "Version2",
-      "published_at": "2026-12-03T14:14:49Z",
-      "summary": "»Jeg er meget bevidst om ikke at udstille hende,« siger hun til Ingeniøren.",
-      "category": "samfund"
-    },
-    {
-      "title": "Efter lokal jysk ballade: Microsoft leder efter ny placering til datacenter",
-      "url": "https://www.version2.dk/artikel/efter-lokal-jysk-ballade-microsoft-leder-efter-ny-placering-til-datacenter",
-      "source": "Version2",
-      "published_at": "2026-12-03T13:15:12Z",
-      "summary": "Modstand i lokalområdet får kommune og techgigant på nye tanker. Datacenteret bliver dog opført et andet sted.",
-      "category": "teknik"
-    },
-    {
-      "title": "NSA slår alarm: AI har fundet svagheder i krypteringen internettet hviler på",
-      "url": "https://www.version2.dk/artikel/nsa-slaar-alarm-ai-har-fundet-svagheder-i-krypteringen-internettet-hviler-paa",
-      "source": "Version2",
-      "published_at": "2026-12-03T12:55:15Z",
-      "summary": "Opdateret: Verdens største spiontjeneste kræver nu en »omgående« overgang til kvantesikker kryptografi. Det er ikke kvantecomputeren, der har fremskyndet tidsplanen. Det er opdagelser fra AI-selskaberne.",
-      "category": "teknik"
     }
   ]
 }
