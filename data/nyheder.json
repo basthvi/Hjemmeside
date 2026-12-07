@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:36:18Z",
+  "generated_at": "2026-12-07T05:51:59Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,70 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Novo lancerer Wegovy i pilleform i Danmark",
+      "url": "https://borsen.dk/nyheder/virksomheder/novo-lancerer-wegovy-i-pilleform-i-danmark",
+      "source": "Børsen",
+      "published_at": "2026-12-07T05:30:26Z",
+      "summary": "Medicinalgiganten Novo lancerer vægttabsmidlet Wegovy i pilleform på det danske marked 21. december. Det oplyser selskabet i en pressemeddelelse mandag. Pillen er receptpligtig og skal tages én gang dagligt, lyder det i pressemeddelelsen.",
+      "category": "samfund"
+    },
+    {
+      "title": "Vindmøllevinge knækkede på Vestas-mølle og dele løsrev sig",
+      "url": "https://borsen.dk/nyheder/virksomheder/vindmollevinge-knaekkede-pa-vestas-molle-og-dele-losrev-sig",
+      "source": "Børsen",
+      "published_at": "2026-12-07T05:18:51Z",
+      "summary": "Det kan blive et stort problem for Vestas, hvis ødelagt vinge skyldes designfejl, spår investeringsstrateg",
+      "category": "økonomi"
+    },
+    {
+      "title": "USA bekræfter: Angreb formentlig eget fly tæt på Hormuzstrædet",
+      "url": "https://borsen.dk/nyheder/udland/usa-bekraefter-angreb-formentlig-eget-fly-taet-pa-hormuzstraedet",
+      "source": "Børsen",
+      "published_at": "2026-12-07T05:15:58Z",
+      "summary": "F-16-fly styrtede ned nær Hormuzstrædet. USA bekræfter, at flyet ukorrekt blev mål for et andet fly fra USA",
+      "category": "samfund"
+    },
+    {
+      "title": "Verdens søfartsorden slår revner: Rederier står midt i historisk opbrud",
+      "url": "https://borsen.dk/nyheder/virksomheder/verdens-sofartsorden-slar-revner-rederier-star-midt-i-historisk-opbrud",
+      "source": "Børsen",
+      "published_at": "2026-12-07T05:00:00Z",
+      "summary": "En parallel shippingverden er de senere år vokset frem og er ifølge eksperter i færd med at rokke ved fundamentet under den globale skibsfart, der transporterer mere end 80 pct. af verdenshandelen. Det rammer både søfartssikkerhed, havmiljøet og spillereglerne på åbent hav",
+      "category": "samfund"
+    },
+    {
+      "title": "USA dræber to personer i angreb mod formodet narkobåd",
+      "url": "https://www.dr.dk/nyheder/seneste/usa-draeber-personer-i-angreb-mod-formodet-narkobaad",
+      "source": "DR",
+      "published_at": "2026-12-07T04:43:26Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Kommunerne milevidt fra regeringens AI-mål: Professor stempler regnestykket som »meningsløst«",
+      "url": "https://www.version2.dk/artikel/kommunerne-milevidt-fra-regeringens-ai-maal-professor-stempler-regnestykket-som-meningsloest",
+      "source": "Version2",
+      "published_at": "2026-12-07T04:00:00Z",
+      "summary": "AI-sparekniv i det offentlige: Regeringen vil frigøre mindst 30.000 årsværk med kunstig intelligens. Men en rundspørge blandt landets 98 kommuner viser, at gevinsterne indtil videre er forsvindende små – og 89 kommuner har endnu ikke sparet et eneste årsværk med AI.",
+      "category": "samfund"
+    },
+    {
+      "title": "Amerikanske børser åbner for handel 23 timer i døgnet",
+      "url": "https://www.dr.dk/nyheder/seneste/amerikanske-boerser-aabner-handel-23-timer-i-doegnet",
+      "source": "DR",
+      "published_at": "2026-12-07T03:45:51Z",
+      "summary": "",
+      "category": "økonomi"
+    },
+    {
+      "title": "Genforeningsvenligt parti bliver størst ved valg i Nordcypern",
+      "url": "https://www.dr.dk/nyheder/seneste/genforeningsvenligt-parti-bliver-stoerst-ved-valg-i-nordcypern",
+      "source": "DR",
+      "published_at": "2026-12-07T00:25:11Z",
+      "summary": "",
+      "category": "samfund"
+    },
     {
       "title": "USA angreb eget F-16-kampfly, der styrtede ned nær Hormuzstrædet, ifølge foreløbig undersøgelse",
       "url": "https://www.dr.dk/nyheder/seneste/usa-skoed-eget-f-16-kampfly-ned-naer-hormuzstraedet-ifoelge-foreloebig-undersoegelse",
@@ -392,14 +456,6 @@
       "category": "økonomi"
     },
     {
-      "title": "Droner, geder og finskytter indsat for at finde undsluppet tiger i Indien",
-      "url": "https://www.dr.dk/nyheder/seneste/droner-geder-og-finskytter-indsat-finde-undsluppet-tiger-i-indien",
-      "source": "DR",
-      "published_at": "2026-12-05T17:09:15Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "“Chefer leder efter fejl det forkerte sted”",
       "url": "https://borsen.dk/nyheder/opinion/chefer-leder-efter-fejl-det-forkerte-sted",
       "source": "Børsen",
@@ -414,14 +470,6 @@
       "published_at": "2026-12-05T16:00:00Z",
       "summary": "På ti år er andelen af studerende, der optager SU-lån, halveret. En undersøgelse blandt omkring 6000 universitetsstuderende viser, at et stort flertal mener, at man hellere bør arbejde mere eller skære ned på forbruget end stifte SU-gæld",
       "category": "økonomi"
-    },
-    {
-      "title": "Tysker mistænkes for langvarig kidnapning af barn",
-      "url": "https://www.dr.dk/nyheder/seneste/tysker-mistaenkes-langvarig-kidnapning-af-barn",
-      "source": "DR",
-      "published_at": "2026-12-05T15:35:30Z",
-      "summary": "",
-      "category": "samfund"
     },
     {
       "title": "Anna Grue om det eneste boligsalg, hun har fortrudt",
@@ -512,14 +560,6 @@
       "category": "samfund"
     },
     {
-      "title": "Midlertidige botilbud skal løse problem med ulovlige ventelister",
-      "url": "https://www.dr.dk/nyheder/seneste/midlertidige-botilbud-skal-loese-problem-med-ulovlige-ventelister",
-      "source": "DR",
-      "published_at": "2026-12-05T09:31:03Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "Eksperter taler om revolution: Utrolige våben ændrer krigens spilleregler",
       "url": "https://borsen.dk/nyheder/perspektiv/eksperter-taler-om-revolution-utrolige-vaben-aendrer-krigens-spilleregler",
       "source": "Børsen",
@@ -533,38 +573,6 @@
       "source": "Børsen",
       "published_at": "2026-12-05T08:01:09Z",
       "summary": "Holder vi julefrokost på danske arbejdspladser, fordi vi plejer, eller fordi den faktisk bidrager med noget værdifuldt? Det spørgsmål rejser Julie Kristine Strange her i Børsen.",
-      "category": "økonomi"
-    },
-    {
-      "title": "OpenAI satser hårdt på mere omsætning frem mod børsnotering",
-      "url": "https://borsen.dk/nyheder/ai/openai-satser-hardt-pa-mere-omsaetning-frem-mod-borsnotering",
-      "source": "Børsen",
-      "published_at": "2026-12-05T07:02:42Z",
-      "summary": "OpenAI opfordrer kraftigt sine ansatte til at gå efter omsætningsskabende aktiviteter frem for at øge brugerbasen. Det skriver Bloomberg News med henvisning til et internt notat fra medstifter Greg Brockman, som nyhedsbureauet har læst.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Nykredits opkøbsmanøvre er yderst sjælden: Men kæmpen har prøvet det før",
-      "url": "https://borsen.dk/nyheder/finans/nykredits-opkobsmanovre-er-yderst-sjaelden-men-kaempen-har-provet-det-for",
-      "source": "Børsen",
-      "published_at": "2026-12-05T07:01:26Z",
-      "summary": "Nykredits tre indrømmelser er usædvanlige. Bankekspert tvivler på, om de på sigt kan sikre bankernes tillid",
-      "category": "økonomi"
-    },
-    {
-      "title": "USA's FN-ambassadør bliver pressesekretær i Det Hvide Hus",
-      "url": "https://borsen.dk/nyheder/udland/usas-fn-ambassador-bliver-pressesekretaer-i-det-hvide-hus",
-      "source": "Børsen",
-      "published_at": "2026-12-05T06:49:26Z",
-      "summary": "Det vil på et \"passende tidspunkt\" blive meddelt, hvem der skal erstatte Mike Waltz som USA's FN-ambassadør",
-      "category": "samfund"
-    },
-    {
-      "title": "Nvidia bekræfter forsinket indberetning - ser \"væsentlige svagheder\" i intern kontrol",
-      "url": "https://borsen.dk/nyheder/udland/nvidia-bekraefter-forsinket-indberetning-ser-vaesentlige-svagheder-i-intern-kontrol",
-      "source": "Børsen",
-      "published_at": "2026-12-05T06:46:53Z",
-      "summary": "Chipkæmpen Nvidia bekræfter fredag aften, at selskabet udskyder indberetningen af omfattende regnskabsdata for seneste periode til de amerikanske børsmyndigheder.",
       "category": "økonomi"
     },
     {
