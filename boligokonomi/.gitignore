@@ -1,0 +1,7 @@
+# Local invoice PDFs and household exports must stay off GitHub
+Fakturaer/
+Eksport/
+*.pdf
+*.xlsm
+*.xlsb
+*.tmp
