@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T23:38:18Z",
+  "generated_at": "2026-12-13T11:20:54Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,134 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Voldsomme eksplosioner rammer Serbien midt i et historisk opbrud",
+      "url": "https://borsen.dk/nyheder/opinion/voldsomme-eksplosioner-rammer-serbien-midt-i-et-historisk-opbrud",
+      "source": "Børsen",
+      "published_at": "2026-12-13T11:12:00Z",
+      "summary": "Lørdag ramte voldsomme eksplosioner en forstad til Beograd i Serbien. En sprængstoffabrik eksploderede, 13 mennesker har indtil videre mistet livet, og mere end 1700 mennesker har foreløbigt søgt lægehjælp. Allerede nu er kampen om, hvad der egentlig skete, gået i gang.",
+      "category": "samfund"
+    },
+    {
+      "title": "Her er julen hjemmelavet helt ned til rullepølsen",
+      "url": "https://borsen.dk/nyheder/pleasure/her-er-julen-hjemmelavet-helt-ned-til-rullepolsen",
+      "source": "Børsen",
+      "published_at": "2026-12-13T11:00:00Z",
+      "summary": "Julen rimer på alt, der er hjemmelavet, hos sekretariatschef Ellen Marie Vestager Riis og koncertsanger Adam Riis. Det gælder både pynt, pølser og pakkekalenderen, som de laver til hinanden hvert år",
+      "category": "samfund"
+    },
+    {
+      "title": "Taxa kørt ind i fitnesscenter i Aarhus",
+      "url": "https://www.dr.dk/nyheder/seneste/taxa-koert-ind-i-fitnesscenter-i-aarhus",
+      "source": "DR",
+      "published_at": "2026-12-13T09:20:43Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Vestjyder får flere direkte tog til hovedstaden",
+      "url": "https://www.dr.dk/nyheder/seneste/vestjyder-faar-flere-direkte-tog-til-hovedstaden",
+      "source": "DR",
+      "published_at": "2026-12-13T09:19:59Z",
+      "summary": "En ny køreplan fordobler antallet af direkte tog mellem Struer og København",
+      "category": "samfund"
+    },
+    {
+      "title": "Putin: Rusland sætter langtrækkende missil i drift",
+      "url": "https://borsen.dk/nyheder/udland/putin-rusland-saetter-langtraekkende-missil-i-drift",
+      "source": "Børsen",
+      "published_at": "2026-12-13T09:12:40Z",
+      "summary": "Rusland har i flere år arbejdet med at udvikle missilet Sarmat, som kan medbringe flere atomsprænghoveder",
+      "category": "samfund"
+    },
+    {
+      "title": "Det globale kapløb – kan 2027 blive et vendepunkt?",
+      "url": "https://borsen.dk/nyheder/opinion/det-globale-kaplob-kan-2027-blive-et-vendepunkt",
+      "source": "Børsen",
+      "published_at": "2026-12-13T09:00:00Z",
+      "summary": "Udfordringerne står i kø både for global økonomi og for Europa. Ingen slipper for den globale konkurrence og den kraft, hvormed geopolitik og AI-teknologi rammer.",
+      "category": "teknik"
+    },
+    {
+      "title": "Elprisen i største dyk siden april",
+      "url": "https://borsen.dk/nyheder/samfund/elprisen-i-storste-dyk-siden-april",
+      "source": "Børsen",
+      "published_at": "2026-12-13T08:25:32Z",
+      "summary": "Efter en uge med ekstraordinært høje elpriser har prisen på strøm taget et markant dyk. I denne uge har prisen på el i gennemsnit været 30 pct. lavere end sidste uge, og det markerer det største ugentlige prisfald siden april måned. Det skriver Norlys i en meddelelse søndag.",
+      "category": "samfund"
+    },
+    {
+      "title": "Putin deltager virtuelt i G20-topmøde i Florida",
+      "url": "https://borsen.dk/nyheder/udland/putin-deltager-virtuelt-i-g20-topmode-i-florida",
+      "source": "Børsen",
+      "published_at": "2026-12-13T08:13:07Z",
+      "summary": "Russisk talsperson bekræfter Trumps melding om, at Putin vil deltage i G20-topmøde fra distancen",
+      "category": "samfund"
+    },
+    {
+      "title": "Massivt angreb på cpr-systemet er blevet standset",
+      "url": "https://borsen.dk/nyheder/samfund/massivt-angreb-pa-cpr-systemet-er-blevet-standset",
+      "source": "Børsen",
+      "published_at": "2026-12-13T07:27:03Z",
+      "summary": "Natten til lørdag blev cpr-systemet udsat for et massivt angreb. Angrebet blev stoppet af nye sikkerhedsforanstaltninger",
+      "category": "samfund"
+    },
+    {
+      "title": "Aftale mellem Indien og Canada reducerer told på 95 pct. af handlen",
+      "url": "https://borsen.dk/nyheder/udland/aftale-mellem-indien-og-canada-reducerer-told-pa-95-pct-af-handlen",
+      "source": "Børsen",
+      "published_at": "2026-12-13T07:04:52Z",
+      "summary": "Aftale mellem Indien og Canada gyder olie på vandene efter tidligere diplomatisk strid om drab på sikhleder",
+      "category": "samfund"
+    },
+    {
+      "title": "En nat i George Michaels seng",
+      "url": "https://borsen.dk/nyheder/pleasure/en-nat-i-george-michaels-seng",
+      "source": "Børsen",
+      "published_at": "2026-12-13T07:00:00Z",
+      "summary": "Wham!’s “Last Christmas” er en uundgåelig del af julens popkultur. Musikvideoen blev optaget i en lille schweizisk bjergby, hvor man kan overnatte i George Michaels gamle hotelsuite",
+      "category": "samfund"
+    },
+    {
+      "title": "Sådan opstod panikken om kvantecomputere og vores kryptering",
+      "url": "https://www.version2.dk/artikel/saadan-opstod-panikken-om-kvantecomputere-og-vores-kryptering",
+      "source": "Version2",
+      "published_at": "2026-12-13T07:00:00Z",
+      "summary": "Det tager år at bygge en kvantecomputer, der kan knække nutidens sikkerhed – men det tager også år at fremtidssikre vores digitale infrastruktur. Derfor skubber myndighederne nu på for en hurtig omstilling, selvom den akutte panik på sociale medier er skudt langt over målet. Det tager år at bygge en kvantecomputer, der kan knække nutidens sikkerhed – men det tager også år at fremtidssikre vores digitale infrastruktur. Derfor skubber myndighederne nu på for en hurtig omstilling, selvom den akutte panik på sociale medier er skudt langt over målet.",
+      "category": "teknik"
+    },
+    {
+      "title": "Medie: Republikanere tager de sidste to sæder i Repræsentanternes Hus",
+      "url": "https://borsen.dk/nyheder/udland/medie-republikanere-tager-de-sidste-to-saeder-i-repraesentanternes-hus",
+      "source": "Børsen",
+      "published_at": "2026-12-13T06:36:36Z",
+      "summary": "To omvalg i Louisiana blev lørdag vundet af Republikanerne, der dog er i stort undertal efter midtvejsvalget",
+      "category": "samfund"
+    },
+    {
+      "title": "Naturminister varsler nye reguleringer af dansk landbrug",
+      "url": "https://borsen.dk/nyheder/politik/naturminister-varsler-nye-reguleringer-af-dansk-landbrug",
+      "source": "Børsen",
+      "published_at": "2026-12-13T06:26:12Z",
+      "summary": "Minister for natur og dyrevelfærd Christian Rabjerg Madsen (S) vil regulere dansk landbrug yderligere for at nedbringe udledningen af kvælstof. Det siger ministeren i et interview med Jyllandsposten. \"Jeg vil kigge på hele værktøjskassen med nye og meget nysgerrige øjne.",
+      "category": "samfund"
+    },
+    {
+      "title": "Milliardforvalter fisker aktier i overset marked: “Det er latterligt billigt”",
+      "url": "https://borsen.dk/nyheder/investor/milliardforvalter-fisker-aktier-i-overset-marked-det-er-latterligt-billigt",
+      "source": "Børsen",
+      "published_at": "2026-12-13T05:00:00Z",
+      "summary": "Vækstmarkederne er for de fleste investorer ukendte og kan være fyldt med flere risici. Ifølge den britiske forvalter Tim Love er de dog også proppet med attraktive muligheder. Han fortæller, hvad han selv kigger efter og har lagt i porteføljen",
+      "category": "økonomi"
+    },
+    {
+      "title": "Republikanerne snupper de sidste to mandater i Repræsentanternes Hus",
+      "url": "https://www.dr.dk/nyheder/seneste/republikanerne-snupper-de-sidste-mandater-i-repraesentanternes-hus",
+      "source": "DR",
+      "published_at": "2026-12-13T03:31:23Z",
+      "summary": "",
+      "category": "samfund"
+    },
     {
       "title": "“Alle afdelinger kan nå deres mål, mens virksomheden taber”",
       "url": "https://borsen.dk/nyheder/opinion/alle-afdelinger-kan-na-deres-mal-mens-virksomheden-taber",
@@ -304,8 +432,8 @@
       "category": "samfund"
     },
     {
-      "title": "500.000 passagerer hos Ryanair berørt at datalæk",
-      "url": "https://borsen.dk/nyheder/virksomheder/500000-passagerer-hos-ryanair-berort-at-datalaek",
+      "title": "500.000 passagerer hos Ryanair berørt af datalæk",
+      "url": "https://borsen.dk/nyheder/virksomheder/500000-passagerer-hos-ryanair-berort-af-datalaek",
       "source": "Børsen",
       "published_at": "2026-12-11T19:48:56Z",
       "summary": "Omkring 500.000 kunder hos luftfartsselskabet Ryanair er berørt af et datalæk hos selskabets eksterne betalingstjenesteudbyder Apexx. Det skriver det irske lavprisselskab i en pressemeddelelse fredag.",
@@ -348,7 +476,7 @@
       "url": "https://borsen.dk/nyheder/udland/trump-melder-om-enighed-med-putin-om-helligdagsvabenhvile",
       "source": "Børsen",
       "published_at": "2026-12-11T17:29:06Z",
-      "summary": "USA's præsident, Donald Trump, er blevet enig med Ruslands præsident, Vladimir Putin, om en kort våbenhvile, der begynder 31. december. Det skriver Donald Trump i et opslag på Truth Social fredag aften dansk tid. Ifølge Trump har de to præsidenter talt i telefon sammen.",
+      "summary": "USA’s præsident, Donald Trump, er blevet enig med Ruslands præsident, Vladimir Putin, om en kort våbenhvile mellem Rusland og Ukraine, der begynder 31. december. Det skriver Donald Trump i et opslag på Truth Social fredag aften dansk tid. Ifølge Trump har de to præsidenter talt i telefon sammen.",
       "category": "teknik"
     },
     {
@@ -384,92 +512,12 @@
       "category": "samfund"
     },
     {
-      "title": "Ny kurslussing til Vestas: Her er tre aktier i fokus",
-      "url": "https://borsen.dk/nyheder/marketreports/ny-kurslussing-til-vestas-her-er-tre-aktier-i-fokus",
-      "source": "Børsen",
-      "published_at": "2026-12-11T16:03:09Z",
-      "summary": "De største danske aktier endte ugens handel med et fald på 0,9 pct. til C25-indekset.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Den ene kalder sig et “underligt hybriddyr”: To forskere får magten i Danmarks største fond",
-      "url": "https://borsen.dk/nyheder/virksomheder/den-ene-kalder-sig-et-underligt-hybriddyr-to-forskere-far-magten-i-danmarks-storste-fond",
-      "source": "Børsen",
-      "published_at": "2026-12-11T16:00:00Z",
-      "summary": "Den ene har tilbragt årtier i Novo-systemet, mens den anden har forsket i malaria og pesticidforgiftninger. Nu skal de stå i spidsen for den magtfulde Novo Nordisk Fonden. Men selv om der kommer nye navne i toppen, er der ikke lagt op til en revolution",
-      "category": "samfund"
-    },
-    {
-      "title": "Nvidia taber hele gevinsten fra genindsættelsen af Jensen Huang",
-      "url": "https://borsen.dk/nyheder/virksomheder/nvidia-taber-hele-gevinsten-fra-genindsaettelsen-af-jensen-huang",
-      "source": "Børsen",
-      "published_at": "2026-12-11T15:52:21Z",
-      "summary": "Aktien i chipkæmpen Nvidia er atter i tilbagegang i fredagens handel, hvor den falder med 0,4 pct. til 125,04 dollar. Dermed er niveauet igen lavere, end handelsdagen inden at Jensen Huang blev genindsat som topchef efter pres fra USA's præsident, Donald Trump.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Nye arktiske krigsskibe bliver 20 mia. kr. dyrere",
-      "url": "https://borsen.dk/nyheder/politik/nye-arktiske-krigsskibe-bliver-20-mia-kr-dyrere",
-      "source": "Børsen",
-      "published_at": "2026-12-11T15:23:04Z",
-      "summary": "Prisen på fem nye krigsskibe til Arktis er mere end fordoblet. Minister vil genoverveje dele af byggeplan",
-      "category": "samfund"
-    },
-    {
-      "title": "Investorer har fået smag for is",
-      "url": "https://borsen.dk/nyheder/investor/investorer-har-faet-smag-for-is",
-      "source": "Børsen",
-      "published_at": "2026-12-11T15:00:00Z",
-      "summary": "Markedet for is forventes at vokse mærkbart i de kommende år. Det får nu investorer til at købe op i flere mærker",
-      "category": "samfund"
-    },
-    {
-      "title": "Aktieåbning i USA: Energiaktierne trækker ned og forpurrer klart comeback",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/aktieabning-i-usa-energiaktierne-traekker-ned-og-forpurrer-klart-comeback",
-      "source": "Børsen",
-      "published_at": "2026-12-11T14:51:34Z",
-      "summary": "Forsigtige stigninger præger starten af handlen med aktier i USA fredag, hvor bevægelserne blandt de store teknologinavne, der fik ørerne i maskinen torsdag, er noget mere begrænsede.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Volvo Car sætter bundrekord: Medarbejdere er indkaldt til krisemøde",
-      "url": "https://borsen.dk/nyheder/virksomheder/volvo-car-saetter-bundrekord-medarbejdere-er-indkaldt-til-krisemode",
-      "source": "Børsen",
-      "published_at": "2026-12-11T14:44:01Z",
-      "summary": "Volvo Car falder fredag eftermiddag, efter at svenske medier kan fortælle, at den kinesiskejede bilproducent har indkaldt medarbejderne til krisemøde på mandag. Det rapporterer Bloomberg News.",
-      "category": "ledelse"
-    },
-    {
-      "title": "Danmark stiller milliarder i udsigt til ny havvind – og det breder sig",
-      "url": "https://borsen.dk/nyheder/baeredygtig/danmark-stiller-milliarder-i-udsigt-til-ny-havvind-og-det-breder-sig",
-      "source": "Børsen",
-      "published_at": "2026-12-11T14:30:50Z",
-      "summary": "Endnu en dansk havvindpark er i støbeskeen, efter at svenske Vattenfall løb med de seneste to. Markant større milliardstøtte vil tiltrække flere spillere, vurderer ekspert. Danmark er langt fra ene om at gå den vej",
-      "category": "samfund"
-    },
-    {
       "title": "Politikreds sætter jagten ind på pirattaxaer",
       "url": "https://www.dr.dk/nyheder/seneste/politikreds-saetter-jagten-ind-paa-pirattaxaer",
       "source": "DR",
       "published_at": "2026-12-11T14:20:36Z",
       "summary": "",
       "category": "samfund"
-    },
-    {
-      "title": "Donkey Republic tager springet til hovedbørsen",
-      "url": "https://borsen.dk/nyheder/investor/donkey-republic-tager-springet-til-hovedborsen",
-      "source": "Børsen",
-      "published_at": "2026-12-11T14:20:00Z",
-      "summary": "Det danske cykeludlejningsselskab forlader First North efter fem år på vækstbørsen. Med skiftet vil selskabet tiltrække flere investorer og øge likviditeten i aktien",
-      "category": "økonomi"
-    },
-    {
-      "title": "Anthropic skærper egen AI-advarsel",
-      "url": "https://borsen.dk/nyheder/virksomheder/anthropic-skaerper-egen-ai-advarsel",
-      "source": "Børsen",
-      "published_at": "2026-12-11T14:15:00Z",
-      "summary": "AI-giganten Anthropic har ændret sin vurdering af risikoen for katastrofale konsekvenser, der er forbundet med automatisk udvikling af nye AI-modeller. Automatisk udvikling er, når AI-modeller bliver brugt til at træne deres efterfølgere.",
-      "category": "teknik"
     },
     {
       "title": "Fire dræbt i eksplosion i Ukraines hovedstad Kyiv",
@@ -494,22 +542,6 @@
       "published_at": "2026-12-11T13:57:26Z",
       "summary": "",
       "category": "samfund"
-    },
-    {
-      "title": "Sådan fik Rebien magten i både Novo og Novo Nordisk Fonden",
-      "url": "https://borsen.dk/nyheder/virksomheder/sadan-fik-rebien-magten-i-bade-novo-og-novo-nordisk-fonden",
-      "source": "Børsen",
-      "published_at": "2026-12-11T13:52:03Z",
-      "summary": "Lars Rebien Sørensen har mødt betydelig kritik for sin dobbeltrolle i toppen af det danske erhvervsliv, som han også selv har erkendt var usædvanlig. Hvordan kom det dertil?",
-      "category": "økonomi"
-    },
-    {
-      "title": "Dansker er tæt på verdenstoppen inden for AI: Vil udfordre de største",
-      "url": "https://borsen.dk/nyheder/perspektiv/dansker-er-taet-pa-verdenstoppen-inden-for-ai-vil-udfordre-de-storste",
-      "source": "Børsen",
-      "published_at": "2026-12-11T13:36:43Z",
-      "summary": "Artiklens hovedpointer Lasse Espeholt spiller en nøglerolle som medstifter og teknisk ansvarlig i startuppet Ineffable Intelligence, der har rejst Europas største seed-investeringsrunde nogensinde på 1,1 mia. dollar (7,56 mia. kr.).",
-      "category": "teknik"
     },
     {
       "title": "Iran fortsætter med at lukke dele af samfundet ned",
@@ -592,14 +624,6 @@
       "category": "samfund"
     },
     {
-      "title": "GTA kåret som årets bedste computerspil - lige foran en dansk udfordrer",
-      "url": "https://www.dr.dk/nyheder/seneste/gta-kaaret-som-aarets-bedste-computerspil-lige-foran-en-dansk-udfordrer",
-      "source": "DR",
-      "published_at": "2026-12-11T05:16:40Z",
-      "summary": "",
-      "category": "teknik"
-    },
-    {
       "title": "Efter måneders uvished: Så mange patienters data blev delt med »ulovlig« amerikansk AI",
       "url": "https://www.version2.dk/artikel/efter-maaneders-uvished-saa-mange-patienters-data-blev-delt-med-ulovlig-amerikansk-ai",
       "source": "Version2",
@@ -608,43 +632,11 @@
       "category": "teknik"
     },
     {
-      "title": "Risiko for droner fik Finland til at begrænse fly- og skibstrafikken",
-      "url": "https://www.dr.dk/nyheder/seneste/finland-indfoerer-midlertidige-restriktioner-fly-og-skibstrafik",
-      "source": "DR",
-      "published_at": "2026-12-11T02:12:34Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "'American Pie'-musikeren Don McLean er død",
-      "url": "https://www.dr.dk/nyheder/seneste/american-pie-musikeren-don-mclean-er-doed",
-      "source": "DR",
-      "published_at": "2026-12-10T22:25:22Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "Bølge af cyberangreb overbelaster it-leverandører: »Vi har sagt nej til nye kunder nærmest hver eneste dag i flere uger«",
       "url": "https://www.version2.dk/artikel/boelge-af-cyberangreb-overbelaster-it-leverandoerer-vi-har-sagt-nej-til-nye-kunder-naermest-hver",
       "source": "Version2",
       "published_at": "2026-12-10T13:00:00Z",
       "summary": "Antallet af hackerangreb er så stort, at de største ekspertvirksomheder på området må afvise kunder, der ringer og er blevet ofre for et angreb.",
-      "category": "teknik"
-    },
-    {
-      "title": "Flot indpakning legitimerer »vidtgående« dataovervågning",
-      "url": "https://www.version2.dk/artikel/flot-indpakning-legitimerer-vidtgaaende-dataovervaagning",
-      "source": "Version2",
-      "published_at": "2026-12-10T11:10:22Z",
-      "summary": "Vi er nået den tid på året, hvor et tilbagevendende paradoks titter frem.",
-      "category": "samfund"
-    },
-    {
-      "title": "Kommuner bruger flere penge på AI, end de sparer",
-      "url": "https://www.version2.dk/artikel/kommuner-bruger-flere-penge-paa-ai-end-de-sparer",
-      "source": "Version2",
-      "published_at": "2026-12-10T04:02:00Z",
-      "summary": "Regeringen vil spare tusindvis af årsværk med kunstig intelligens, men ude i landets kommuner udebliver AI-gevinsterne. »Vi har endnu ikke opnået nogen besparelser ved brug af AI,« lyder det fra kommunal it-chef.",
       "category": "teknik"
     }
   ]
