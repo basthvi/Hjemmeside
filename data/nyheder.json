@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:42:16Z",
+  "generated_at": "2026-12-17T04:23:42Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,62 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Partier vil smide techgigant ud efter AI-forsøg med danske sundhedsdata",
+      "url": "https://www.version2.dk/artikel/partier-vil-smide-techgigant-ud-efter-ai-forsoeg-med-danske-sundhedsdata",
+      "source": "Version2",
+      "published_at": "2026-12-17T04:00:00Z",
+      "summary": "Flere sundhedsordførere på Christiansborg kritiserer forløbet omkring et AI-forsøg i de to største regioner, hvor 24.663 patienters følsomme oplysninger er blevet delt til Microsoft.",
+      "category": "teknik"
+    },
+    {
+      "title": "Analyse: Putin stjal showet i Miami. Så blev Zelenskyjs lån til støtteerklæringer i Bruxelles",
+      "url": "https://borsen.dk/nyheder/udland/analyse-putin-stjal-showet-i-miami-sa-blev-zelenskyjs-lan-til-stotteerklaeringer-i-bruxelles",
+      "source": "Børsen",
+      "published_at": "2026-12-17T02:05:06Z",
+      "summary": "Et meget kort EU-topmøde på omkring en time sluttede natten til torsdag med små fremskridt for Ukraine",
+      "category": "samfund"
+    },
+    {
+      "title": "Spanier bliver ny formand for Den Europæiske Centralbank",
+      "url": "https://www.dr.dk/nyheder/seneste/spanier-bliver-ny-formand-den-europaeiske-centralbank",
+      "source": "DR",
+      "published_at": "2026-12-16T22:07:56Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Aktieluk i USA: Chipaktier løftede Wall Street onsdag med Nvidia i front",
+      "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-chipaktier-loftede-wall-street-onsdag-med-nvidia-i-front",
+      "source": "Børsen",
+      "published_at": "2026-12-16T21:10:57Z",
+      "summary": "De amerikanske aktier steg – trods nogen vaklen undervejs – ganske solidt onsdag. Det var chipaktierne, som trak mest op i handelen, selv om Nvidia igen svingede fra plus til minus og igen til plus, ligesom Apple fortsatte med kursfald, for sjette handelsdag i træk.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Marine Le Pens dom udskydes ikke til efter næste års præsidentvalg",
+      "url": "https://borsen.dk/nyheder/udland/marine-le-pens-dom-udskydes-ikke-til-efter-naeste-ars-praesidentvalg",
+      "source": "Børsen",
+      "published_at": "2026-12-16T20:51:19Z",
+      "summary": "Marine Le Pen, favoritten i meningsmålingerne til at vinde det franske præsidentvalg næste år, vil ikke få en afgørelse i sagen om underslæb med EU-midler udskudt til efter valget. Det skriver Bloomberg News.",
+      "category": "samfund"
+    },
+    {
+      "title": "“Uklar lovgivning er også en administrativ byrde”",
+      "url": "https://borsen.dk/nyheder/opinion/uklar-lovgivning-er-ogsa-en-administrativ-byrde",
+      "source": "Børsen",
+      "published_at": "2026-12-16T20:47:48Z",
+      "summary": "Danske virksomheder har administrative byrder for 70 mia. kr. om året. Regeringen vil fjerne en fjerdedel frem mod 2035, og erhvervs- og konkurrencekraftminister Martin Lidegaards (R) handlingsplan er på trapperne. Det er i den grad velkomment.",
+      "category": "økonomi"
+    },
+    {
+      "title": "To olietankskibe ramt af droner ved irakisk havneby",
+      "url": "https://www.dr.dk/nyheder/seneste/olietankskibe-ramt-af-droner-ved-irakisk-havneby",
+      "source": "DR",
+      "published_at": "2026-12-16T20:45:04Z",
+      "summary": "",
+      "category": "samfund"
+    },
     {
       "title": "Micron sikrer sig ny milliardaftale med Apple og løftes kraftigt i aktiemarkedet",
       "url": "https://borsen.dk/nyheder/virksomheder/micron-sikrer-sig-ny-milliardaftale-med-apple-og-loftes-kraftigt-i-aktiemarkedet",
@@ -152,7 +208,7 @@
       "category": "økonomi"
     },
     {
-      "title": "To FN-soldater meldes dræbt i Syrien af Israels militær",
+      "title": "Fire FN-soldater dræbt i Syrien af Israels militær",
       "url": "https://www.dr.dk/nyheder/seneste/fn-soldater-meldes-draebt-i-syrien-af-israels-militaer",
       "source": "DR",
       "published_at": "2026-12-16T16:05:16Z",
@@ -512,38 +568,6 @@
       "category": "økonomi"
     },
     {
-      "title": "TV 2: Folketingets formand beskyldes for at have solgt grise sort",
-      "url": "https://borsen.dk/nyheder/politik/tv-2-folketingets-formand-beskyldes-for-at-have-solgt-grise-sort",
-      "source": "Børsen",
-      "published_at": "2026-12-16T09:17:47Z",
-      "summary": "TV 2 har talt med ni personer, som mener, at Henrik Frandsen har solgt grise kontant og uden regning",
-      "category": "samfund"
-    },
-    {
-      "title": "Løkke er uenig med statsministeren i tørklædedebat",
-      "url": "https://borsen.dk/nyheder/politik/lokke-er-uenig-med-statsministeren-i-torklaededebat",
-      "source": "Børsen",
-      "published_at": "2026-12-16T09:15:07Z",
-      "summary": "Udenrigsminister Lars Løkke Rasmussen (M) stempler nu ind i tørklædedebatten. Det sker i et længere interview med Jyllandsposten . Her afviser Løkke et tørklædeforbud.",
-      "category": "samfund"
-    },
-    {
-      "title": "Tommy Ahlers klar med ny direktør for Energinet",
-      "url": "https://borsen.dk/nyheder/baeredygtig/tommy-ahlers-klar-med-ny-direktor-for-energinet",
-      "source": "Børsen",
-      "published_at": "2026-12-16T09:02:11Z",
-      "summary": "Energinets konstituerede direktør Søren Dupont Kristensen fortsætter på posten permanent, oplyser Energinet onsdag",
-      "category": "ledelse"
-    },
-    {
-      "title": "Overvismand: To store spørgsmål om AI mangler vi svar på",
-      "url": "https://borsen.dk/nyheder/okonomi/overvismand-to-store-sporgsmal-om-ai-mangler-vi-svar-pa",
-      "source": "Børsen",
-      "published_at": "2026-12-16T09:00:00Z",
-      "summary": "Fire år efter lanceringen af Chat GPT er der stadig langt fra de store forudsigelser til det, økonomerne kan aflæse i tallene. Det er der ifølge overvismanden gode forklaringer på",
-      "category": "teknik"
-    },
-    {
       "title": "Ni mænd anholdt i stor narkoaktion",
       "url": "https://www.dr.dk/nyheder/seneste/ni-maend-anholdt-i-stor-narkoaktion",
       "source": "DR",
@@ -566,22 +590,6 @@
       "published_at": "2026-12-16T04:00:00Z",
       "summary": "Da Patrick Cakirli blev udsat for grov udhængning på en anonym hjemmeside, var der ingen hjælp at hente hos politiet. Samtidig slap en kvinde afsted med at dele en liste med 42 navngivne mænd, som hun anklagede for pædofili og voldtægt. Sagen viser et grundlæggende retssikkerhedsproblem i den digitale sfære, mener organisationen Digitalt Ansvar.",
       "category": "teknik"
-    },
-    {
-      "title": "Nvidia har mistet halvdelen af værdien efter topchefs sidespring",
-      "url": "https://www.dr.dk/nyheder/seneste/nvidia-har-mistet-halvdelen-af-vaerdien-efter-topchefs-sidespring",
-      "source": "DR",
-      "published_at": "2026-12-15T23:57:48Z",
-      "summary": "",
-      "category": "ledelse"
-    },
-    {
-      "title": "Amerikansk tidligere missionær idømmes 33 års fængsel for overgreb mod børn",
-      "url": "https://www.dr.dk/nyheder/seneste/amerikansk-tidligere-missionaer-idoemmes-33-aars-faengsel-overgreb-mod-boern",
-      "source": "DR",
-      "published_at": "2026-12-15T17:41:38Z",
-      "summary": "",
-      "category": "samfund"
     },
     {
       "title": "Blogindlæg: Hvorfor kan LA ikke lide Theta ?",
