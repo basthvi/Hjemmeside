@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:17:34Z",
+  "generated_at": "2026-12-18T23:18:03Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,86 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Trump truer med at trække soldater ud af Sydkorea",
+      "url": "https://www.dr.dk/nyheder/seneste/trump-truer-med-traekke-soldater-ud-af-sydkorea",
+      "source": "DR",
+      "published_at": "2026-12-18T23:08:15Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Mangione får 35,5 års fængsel for drab på forsikringsboss",
+      "url": "https://borsen.dk/nyheder/udland/mangione-far-355-ars-faengsel-for-drab-pa-forsikringsboss",
+      "source": "Børsen",
+      "published_at": "2026-12-18T22:07:09Z",
+      "summary": "Luigi Mangione idømmes 35 år og fem måneders fængsel ved en føderal domstol i New York for at have skudt og dræbt forsikringschefen Brian Thompson. Det skriver Reuters. Drabet fandt sted i december 2024 på åben gade i New York, hvor Brian Thompson opholdt sig i forbindelse med en konference.",
+      "category": "samfund"
+    },
+    {
+      "title": "Aktieluk i USA: Micron tabte pusten i ellers fortsat grønt marked",
+      "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-micron-tabte-pusten-i-ellers-fortsat-gront-marked",
+      "source": "Børsen",
+      "published_at": "2026-12-18T21:09:13Z",
+      "summary": "Micron Technology gik mod den ellers fortsættende optimisme omkring aktierne i USA fredag, hvor der var fremgang at spore for tredje handelsdag i træk.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Syv brandmænd dømt for dødsbrande i Chile",
+      "url": "https://www.dr.dk/nyheder/seneste/syv-brandmaend-doemt-doedsbrande-i-chile",
+      "source": "DR",
+      "published_at": "2026-12-18T21:05:42Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Professor: Danfoss-produkter i Rusland bør få myndigheder til at reagere",
+      "url": "https://borsen.dk/nyheder/virksomheder/professor-danfoss-produkter-i-rusland-bor-fa-myndigheder-til-at-reagere",
+      "source": "Børsen",
+      "published_at": "2026-12-18T20:23:28Z",
+      "summary": "Erhvervsstyrelsen kan ikke sidde det overhørig, at tusindvis af sanktionerede varer fra Danfoss er havnet i Rusland. Det vurderer juraprofessor ved Aarhus Universitet Nicolaj Sivan Holst i et interview med DR.",
+      "category": "økonomi"
+    },
+    {
+      "title": "USA betegner NVE-netværk som terrororganisation",
+      "url": "https://www.dr.dk/nyheder/seneste/usa-betegner-nve-netvaerk-som-terrororganisation",
+      "source": "DR",
+      "published_at": "2026-12-18T19:03:11Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "“Erhvervslivet overser sit eget produktivitetsproblem”",
+      "url": "https://borsen.dk/nyheder/opinion/erhvervslivet-overser-sit-eget-produktivitetsproblem",
+      "source": "Børsen",
+      "published_at": "2026-12-18T19:00:00Z",
+      "summary": "I dansk erhvervsliv taler vi om effektivisering, produktivitet og det gode arbejdsliv som aldrig før. Men hvor kritisk forholder vi os egentlig til den måde, vi selv disponerer over deres arbejdstid?",
+      "category": "økonomi"
+    },
+    {
+      "title": "Verisure bekræfter købstilbud fra kapitalfond",
+      "url": "https://borsen.dk/nyheder/virksomheder/verisure-bekraefter-kobstilbud-fra-kapitalfond",
+      "source": "Børsen",
+      "published_at": "2026-12-18T18:08:43Z",
+      "summary": "Det svenske alarmselskab Verisure bekræfter fredag at have modtaget et ikke bindende købstilbud fra kapitalfonden CVC. Det fremgår af en meddelelse til den svenske børs.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Kinesisk forsker bruger Open AI’s nye model til at finde svagheder i kryptering",
+      "url": "https://borsen.dk/nyheder/profinancialtimes/kinesisk-forsker-bruger-open-ais-nye-model-til-at-finde-svagheder-i-kryptering",
+      "source": "Børsen",
+      "published_at": "2026-12-18T18:00:00Z",
+      "summary": "Forsker siger, at han har brugt AI til at finde en teoretisk måde at angribe den elliptiske kurvekryptering, der ligger til grund for moderne digitale systemer",
+      "category": "teknik"
+    },
+    {
+      "title": "Aktiestatus i USA: Micron går mod strømmen i fortsat positivt marked",
+      "url": "https://borsen.dk/nyheder/markedsberetninger/aktiestatus-i-usa-micron-gar-mod-strommen-i-fortsat-positivt-marked",
+      "source": "Børsen",
+      "published_at": "2026-12-18T17:17:54Z",
+      "summary": "Micron Technology går mod den ellers fortsættende optimisme omkring teknologiaktierne i USA fredag, hvor der er fremgang at spore for tredje handelsdag i træk.",
+      "category": "teknik"
+    },
     {
       "title": "Aktier i Europa: Plusserne voksede – alarmselskab til vejrs på opkøbsrygte",
       "url": "https://borsen.dk/nyheder/markedsberetninger/aktier-i-europa-plusserne-voksede-alarmselskab-til-vejrs-pa-opkobsrygte",
@@ -464,68 +544,12 @@
       "category": "økonomi"
     },
     {
-      "title": "J.P. Morgan intensiverer forebyggelsen af avancerede cyberangreb",
-      "url": "https://borsen.dk/nyheder/finans/jp-morgan-intensiverer-forebyggelsen-af-avancerede-cyberangreb",
-      "source": "Børsen",
-      "published_at": "2026-12-18T07:23:52Z",
-      "summary": "USA’s største bank, J.P. Morgan Chase, intensiverer arbejdet med at indføre kvantesikker kryptering i sine systemer inden midten af næste år. Det skriver Reuters . Det sker som reaktion på den øgede cybertrussel mod bankernes systemer, der kommer fra kvantecomputere og kunstig intelligens.",
-      "category": "teknik"
-    },
-    {
-      "title": "Risikovilligheden løjer af: Aktier står til kursfald",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/risikovilligheden-lojer-af-aktier-star-til-kursfald",
-      "source": "Børsen",
-      "published_at": "2026-12-18T07:08:10Z",
-      "summary": "Investorerne skruede op for risikovilligheden torsdag og viste igen interesse for amerikanske teknologiaktier. Det brede S&P 500-indeks steg 3 pct., mens det teknologitunge Nasdaq-indeks strøg op med 4 pct.",
-      "category": "teknik"
-    },
-    {
-      "title": "Medie: Fransk våbenproducent åbner fabrik i Danmark",
-      "url": "https://borsen.dk/nyheder/samfund/medie-fransk-vabenproducent-abner-fabrik-i-danmark",
-      "source": "Børsen",
-      "published_at": "2026-12-18T07:02:35Z",
-      "summary": "En af de helt store sværvægtere inden for europæisk våbenproduktion vil åbne en fabrik i Danmark. Det skriver TV 2 .",
-      "category": "samfund"
-    },
-    {
-      "title": "Norlys’ formand stopper efter 25 år",
-      "url": "https://borsen.dk/nyheder/virksomheder/norlys-formand-stopper-efter-25-ar",
-      "source": "Børsen",
-      "published_at": "2026-12-18T06:31:13Z",
-      "summary": "Jens Erik Platz, der er formand for energi- og telekoncernen Norlys, stopper på posten ved næste repræsentantskabsmøde i april. Dermed skal Norlys skifte formand for første gang siden sin tilblivelse i 2019. Det skriver Norlys i en pressemeddelelse.",
-      "category": "teknik"
-    },
-    {
-      "title": "Analyse: Baner Ecco vej for et salg?",
-      "url": "https://borsen.dk/nyheder/virksomheder/analyse-baner-ecco-vej-for-et-salg",
-      "source": "Børsen",
-      "published_at": "2026-12-18T06:29:37Z",
-      "summary": "Ejerfamilien bag Ecco skærer nu dybt ind i selve den forretningsmodel, som skabte det danske skoklenodie. Men måske er der langt mere på spil end en økonomisk genopretning",
-      "category": "økonomi"
-    },
-    {
       "title": "Første gang i 72 år: Flere mennesker fraflytter USA end indvandrer",
       "url": "https://www.dr.dk/nyheder/seneste/foerste-gang-i-72-aar-flere-mennesker-fraflytter-usa-end-indvandrer",
       "source": "DR",
       "published_at": "2026-12-18T05:53:31Z",
       "summary": "",
       "category": "samfund"
-    },
-    {
-      "title": "Stark-topchef: “Vi er blevet lidt for forelskede i fejl”",
-      "url": "https://borsen.dk/nyheder/opinion/stark-topchef-vi-er-blevet-lidt-for-forelskede-i-fejl",
-      "source": "Børsen",
-      "published_at": "2026-12-18T05:50:22Z",
-      "summary": "Hvad bliver mest undervurderet lige nu? Vi taler enormt meget om, hvad AI kan, hvilke opgaver teknologien kan løse, og hvilke job den forandrer. Men vi taler langt mindre om, hvad AI gør ved vores oplevelse af at være værdifulde på en arbejdsplads.",
-      "category": "teknik"
-    },
-    {
-      "title": "Aktier i Asien: Grøn bølge fortsætter",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/aktier-i-asien-gron-bolge-fortsaetter",
-      "source": "Børsen",
-      "published_at": "2026-12-18T05:41:51Z",
-      "summary": "De asiatiske børser stiger begrænset fredag og efter en forrygende handelsstart er lidt af dampen gået af markederne.",
-      "category": "økonomi"
     },
     {
       "title": "Varsel om tæt tåge på hele Sjælland",
@@ -572,30 +596,6 @@
       "url": "https://www.dr.dk/nyheder/seneste/formodet-bagmand-i-narkosag-udleveret-fra-dubai-og-varetaegtsfaengslet",
       "source": "DR",
       "published_at": "2026-12-17T15:57:43Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Lidl tilbagekalder ænder",
-      "url": "https://www.dr.dk/nyheder/seneste/lidl-tilbagekalder-aender",
-      "source": "DR",
-      "published_at": "2026-12-17T15:17:39Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "21-årig tiltalt for at fremme terror på sociale medier",
-      "url": "https://www.dr.dk/nyheder/seneste/21-aarig-tiltalt-fremme-terror-paa-sociale-medier",
-      "source": "DR",
-      "published_at": "2026-12-17T14:31:18Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Flere anholdt efter knivstikkeri i Nysted på Lolland",
-      "url": "https://www.dr.dk/nyheder/seneste/flere-anholdt-efter-knivstikkeri-i-nysted-paa-lolland",
-      "source": "DR",
-      "published_at": "2026-12-17T14:19:26Z",
       "summary": "",
       "category": "samfund"
     },
