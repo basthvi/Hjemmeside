@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:14:54Z",
+  "generated_at": "2026-12-18T03:42:05Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,30 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Republikanere vendte sig mod Trump-minister i opsigtsvækkende høring: “Du skader dit land”",
+      "url": "https://borsen.dk/nyheder/udland/republikanere-vendte-sig-mod-trump-minister-i-opsigtsvaekkende-horing-du-skader-dit-land",
+      "source": "Børsen",
+      "published_at": "2026-12-17T23:47:42Z",
+      "summary": "USA's handelsminister skød skylden på både Biden og sine kolleger, da han torsdag forsvarede sig i skandalesagen om Nvidia. Børsen var med til høringen, hvor selv hans egne partifæller satte ham under massivt pres",
+      "category": "økonomi"
+    },
+    {
+      "title": "Amerikanske aktier lukker med markant fremgang",
+      "url": "https://borsen.dk/nyheder/markedsberetninger/amerikanske-aktier-lukker-med-markant-fremgang",
+      "source": "Børsen",
+      "published_at": "2026-12-17T21:21:58Z",
+      "summary": "Med teknologiaktierne som spydspidser tog markedet i USA sig et gevaldigt hop i torsdagens handel, hvor onsdagens plus blev fulgt op af et decideret spring i vejret.",
+      "category": "økonomi"
+    },
+    {
+      "title": "“Det offentlige mindsker løngabet – erhvervslivet står stille”",
+      "url": "https://borsen.dk/nyheder/opinion/det-offentlige-mindsker-longabet-erhvervslivet-star-stille",
+      "source": "Børsen",
+      "published_at": "2026-12-17T20:25:42Z",
+      "summary": "0,2 procentpoint. Så lidt har det gennemsnitlige løngab mellem mænd og kvinder i private virksomheder og organisationer flyttet sig fra 2020 til 2025. I kommuner og regioner er løngabet i samme periode faldet fra 10,0 til 7,2 pct. Staten har dog det mindste løngab.",
+      "category": "økonomi"
+    },
     {
       "title": "“Dansk innovation skal længere end til fabriksporten”",
       "url": "https://borsen.dk/nyheder/opinion/dansk-innovation-skal-laengere-end-til-fabriksporten",
@@ -124,7 +148,7 @@
       "url": "https://borsen.dk/nyheder/udland/kongressen-afviser-trump-veto-mod-lov-om-epstein-filer",
       "source": "Børsen",
       "published_at": "2026-12-17T15:59:37Z",
-      "summary": "Opdateret med Senatets afstemning Også Senatet stemmer for at tilsidesætte Trumps veto mod et lovforslag, der vil tvinge Trump-administrationen til at frigive nye Epstein-filer. Det skriver Reuters . 98 stemte for, mens republikaneren Tommy Tuberville var den eneste, der stemte imod, skriver mediet.",
+      "summary": "Opdateret med Senatets afstemning og Trumps reaktion Også Senatet stemmer for at tilsidesætte Trumps veto mod et lovforslag, der vil tvinge Trump-administrationen til at frigive nye Epstein-filer. Det skriver Reuters .",
       "category": "samfund"
     },
     {
@@ -509,30 +533,6 @@
       "source": "DR",
       "published_at": "2026-12-17T08:14:16Z",
       "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Opjustering udløser kursstigning: Her er tre aktier i fokus",
-      "url": "https://borsen.dk/nyheder/marketreports/opjustering-udloser-kursstigning-her-er-tre-aktier-i-fokus",
-      "source": "Børsen",
-      "published_at": "2026-12-17T08:06:58Z",
-      "summary": "C25-indekset åbner mere eller mindre fladt i torsdagens handel. Her følger tre aktier i dagens handel: Demant: +2,56 pct. Høreapparatproducenten Demant opjusterer for tredje gang i år sine forventninger til 2026. Det sker efter “stærke resultater” fra høreapparatet Oticon Reveal.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Nervepirrende år: I 2027 risikerer EU at gå i stå",
-      "url": "https://borsen.dk/nyheder/opinion/nervepirrende-ar-i-2027-risikerer-eu-at-ga-i-sta",
-      "source": "Børsen",
-      "published_at": "2026-12-17T07:56:54Z",
-      "summary": "“Er det enden på Vesten, som vi kender den?” Sådan spurgte historikeren Anne Applebaum i The Washington Post i marts 2016. Hun advarede om, at tre valg kunne vælte den liberale verdensorden: Brexit-afstemningen i Storbritannien, præsidentvalget i USA og præsidentvalget i Frankrig.",
-      "category": "samfund"
-    },
-    {
-      "title": "Pas på: Har du ski på, kan gløgg og fadøl koste dig dyrt",
-      "url": "https://borsen.dk/nyheder/samfund/pas-pa-har-du-ski-pa-kan-glogg-og-fadol-koste-dig-dyrt",
-      "source": "Børsen",
-      "published_at": "2026-12-17T07:37:04Z",
-      "summary": "Skal du på skiferie hen over jul eller nytår eller i det nye år, er det en fordel at passe på med dejlig varm glühwein og store, kolde fadøl.",
       "category": "samfund"
     },
     {
