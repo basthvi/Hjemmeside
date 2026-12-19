@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:26:18Z",
+  "generated_at": "2026-12-19T22:43:58Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,54 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Medie: USA mistænker Rusland for at stå bag eksplosion i Serbien",
+      "url": "https://borsen.dk/nyheder/udland/medie-usa-mistaenker-rusland-for-at-sta-bag-eksplosion-i-serbien",
+      "source": "Børsen",
+      "published_at": "2026-12-19T20:08:16Z",
+      "summary": "Serbiske fabrikker har hemmeligt sendt våben til Ukraine via europæiske mellemmænd, skriver New York Times",
+      "category": "samfund"
+    },
+    {
+      "title": "“Tech-giganterne former fremtiden med et kvindesyn fra fortiden”",
+      "url": "https://borsen.dk/nyheder/opinion/tech-giganterne-former-fremtiden-med-et-kvindesyn-fra-fortiden",
+      "source": "Børsen",
+      "published_at": "2026-12-19T19:00:00Z",
+      "summary": "The Gilded Age er en obligatorisk tv-serie, hvis du er leder og vil forstå, hvorfor techbranchen er helt ude af trit med tiden, både ledelsesmæssigt og i forhold til det grundlag, den står på. Den viser også, hvorfor en regulering måske er på vej.",
+      "category": "teknik"
+    },
+    {
+      "title": "Nye sammenstød i Bangladesh koster mindst fem livet",
+      "url": "https://www.dr.dk/nyheder/seneste/nye-sammenstoed-i-bangladesh-koster-mindst-fem-livet",
+      "source": "DR",
+      "published_at": "2026-12-19T18:59:40Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "“Regeringen vil bryde den sociale arv – men glemmer de børn, der har mest brug for bøgerne”",
+      "url": "https://borsen.dk/nyheder/opinion/regeringen-vil-bryde-den-sociale-arv-men-glemmer-de-born-der-har-mest-brug-for-bogerne",
+      "source": "Børsen",
+      "published_at": "2026-12-19T18:20:30Z",
+      "summary": "Det burde ikke være afgørende for et barns fremtid, hvor mange bøger der står i forældrenes reol. Men PIRLS- undersøgelsen viser, at børn fra hjem med få bøger læser markant dårligere end børn fra hjem med mange bøger.",
+      "category": "samfund"
+    },
+    {
+      "title": "Ikea vil åbne op mod 300 små butikker de kommende år",
+      "url": "https://www.dr.dk/nyheder/seneste/ikea-vil-aabne-op-mod-300-smaa-butikker-de-kommende-aar",
+      "source": "DR",
+      "published_at": "2026-12-19T18:17:37Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Historisk oprustning åbner milliardmarked for danske entreprenører",
+      "url": "https://borsen.dk/nyheder/virksomheder/historisk-oprustning-abner-milliardmarked-for-danske-entreprenorer",
+      "source": "Børsen",
+      "published_at": "2026-12-19T17:49:26Z",
+      "summary": "Den samlede aktivitet inden for forsvarsrelaterede opgaver er i kraftig vækst, og bygge- og anlægssektoren tager sin bid af kagen – “Vores virksomheder er klar,” siger branchedirektør i DI Byggeri",
+      "category": "økonomi"
+    },
     {
       "title": "“Anthropics uvirkelige virkelighed løfter barren for innovation”",
       "url": "https://borsen.dk/nyheder/opinion/anthropics-uvirkelige-virkelighed-lofter-barren-for-innovation",
@@ -33,7 +81,7 @@
     },
     {
       "title": "Borgmesteren fra Cannes vil vende op og ned på Frankrig",
-      "url": "https://borsen.dk/nyheder/udland/borgmesteren-fra-cannes-vil-vende-op-og-ned-pa-frankrig",
+      "url": "https://borsen.dk/nyheder/portraet/borgmesteren-fra-cannes-vil-vende-op-og-ned-pa-frankrig",
       "source": "Børsen",
       "published_at": "2026-12-19T15:00:56Z",
       "summary": "David Lisnard er stormet frem i de franske meningsmålinger med løfter om skattelettelser og offentlige besparelser i milliardklassen. Nu udfordrer han Marine Le Pen i kampen om præsidentposten",
@@ -480,43 +528,11 @@
       "category": "økonomi"
     },
     {
-      "title": "Anders Holch køber aktier for 950 mio. kr. i svensk komet",
-      "url": "https://borsen.dk/nyheder/virksomheder/anders-holch-kober-aktier-for-950-mio-kr-i-svensk-komet",
-      "source": "Børsen",
-      "published_at": "2026-12-18T11:49:01Z",
-      "summary": "Danmarks rigeste mand, Anders Holch Povlsen, øger sin investering i den svenske betalingsgigant Klarna, efter at selskabets aktie har været under pres på børsen i New York.",
-      "category": "økonomi"
-    },
-    {
-      "title": "“Et cyberangreb behøver ikke ramme de største virksomheder for at skade dansk økonomi”",
-      "url": "https://borsen.dk/nyheder/opinion/et-cyberangreb-behover-ikke-ramme-de-storste-virksomheder-for-at-skade-dansk-okonomi",
-      "source": "Børsen",
-      "published_at": "2026-12-18T11:41:33Z",
-      "summary": "Vi taler meget om cyberangreb. Om hackere, der lammer store virksomheder, og om truslen mod vores kritiske infrastruktur.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Ny finansminister: Bødskov tager stafetten til midt i januar",
-      "url": "https://borsen.dk/nyheder/politik/ny-finansminister-bodskov-tager-stafetten-til-midt-i-januar",
-      "source": "Børsen",
-      "published_at": "2026-12-18T11:40:26Z",
-      "summary": "Finansminister Peter Hummelgaard går nu på forældreorlov, og det betyder, at fra i morgen har Danmark en ny finansminister. Det skriver Finansministeriet i en pressemeddelelse.",
-      "category": "økonomi"
-    },
-    {
       "title": "Millionbøde til Realkredit Danmark",
       "url": "https://www.dr.dk/nyheder/seneste/millionboede-til-realkredit-danmark",
       "source": "DR",
       "published_at": "2026-12-18T11:37:24Z",
       "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Medieforlig: Ny tv-kanal, flere fodboldkampe og mere lokal journalistik",
-      "url": "https://borsen.dk/nyheder/politik/medieforlig-ny-tv-kanal-flere-fodboldkampe-og-mere-lokal-journalistik",
-      "source": "Børsen",
-      "published_at": "2026-12-18T11:35:30Z",
-      "summary": "“En kæmpe blandet landhandel”. Sådan beskriver kulturminister Zenia Stampe (R) det medieforlig , som netop er blevet præsenteret ved et pressemøde i Kulturministeriet. Aftalen danner grundlaget for public service-medierne, herunder TV 2 og DR, og gælder fra 2027 til 2030.",
       "category": "samfund"
     },
     {
@@ -580,22 +596,6 @@
       "url": "https://www.dr.dk/nyheder/seneste/varsel-om-taet-taage-paa-hele-sjaelland",
       "source": "DR",
       "published_at": "2026-12-18T05:30:13Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Mudderskred dræber mindst 19 ved bjerge i Peru",
-      "url": "https://www.dr.dk/nyheder/seneste/mudderskred-draeber-mindst-19-ved-bjerge-i-peru",
-      "source": "DR",
-      "published_at": "2026-12-18T04:28:09Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Mindst 13 omkommet i mudderskred i Peru",
-      "url": "https://www.dr.dk/nyheder/seneste/mindst-13-omkommet-i-mudderskred-i-peru",
-      "source": "DR",
-      "published_at": "2026-12-17T17:45:15Z",
       "summary": "",
       "category": "samfund"
     },
