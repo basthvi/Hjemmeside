@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:50:09Z",
+  "generated_at": "2026-12-19T16:26:18Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,110 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "“Anthropics uvirkelige virkelighed løfter barren for innovation”",
+      "url": "https://borsen.dk/nyheder/opinion/anthropics-uvirkelige-virkelighed-lofter-barren-for-innovation",
+      "source": "Børsen",
+      "published_at": "2026-12-19T16:00:00Z",
+      "summary": "Hos Anthropic udvikler medarbejderne AI-agenter, der overtager deres egne arbejdsopgaver. Det stiller traditionelle virksomheder over for en vanskelig ledelsesopgave: Hvordan skaber man incitamenter til at automatisere sit eget arbejde?",
+      "category": "ledelse"
+    },
+    {
+      "title": "Milliarddyrt dansk James Bond-spil får en efterfølger",
+      "url": "https://www.dr.dk/nyheder/seneste/milliarddyrt-dansk-james-bond-spil-faar-en-efterfoelger",
+      "source": "DR",
+      "published_at": "2026-12-19T15:38:20Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Folketinget vedtager åbenhed som fast praksis i krigsudredninger",
+      "url": "https://borsen.dk/nyheder/politik/folketinget-vedtager-abenhed-som-fast-praksis-i-krigsudredninger",
+      "source": "Børsen",
+      "published_at": "2026-12-19T15:22:01Z",
+      "summary": "Mulighed for anonymitet droppes ikke kun i Afghanistan-udredning, men i alle fremtidige krigsudredninger",
+      "category": "samfund"
+    },
+    {
+      "title": "Borgmesteren fra Cannes vil vende op og ned på Frankrig",
+      "url": "https://borsen.dk/nyheder/udland/borgmesteren-fra-cannes-vil-vende-op-og-ned-pa-frankrig",
+      "source": "Børsen",
+      "published_at": "2026-12-19T15:00:56Z",
+      "summary": "David Lisnard er stormet frem i de franske meningsmålinger med løfter om skattelettelser og offentlige besparelser i milliardklassen. Nu udfordrer han Marine Le Pen i kampen om præsidentposten",
+      "category": "økonomi"
+    },
+    {
+      "title": "Novo anlægger sag mod 32 selskaber for kopier af storsællert",
+      "url": "https://borsen.dk/nyheder/virksomheder/novo-anlaegger-sag-mod-32-selskaber-for-kopier-af-storsaellert",
+      "source": "Børsen",
+      "published_at": "2026-12-19T14:34:21Z",
+      "summary": "Medicinselskabet Novo har anlagt en sag ved USA's internationale handelskommission (ITC) mod 32 selskaber. Sagen drejer sig om kopier af semaglutidprodukter, som aktørerne ifølge Novo enten importerer til USA, sælger til USA eller sælger i USA. Det oplyser Novo til Børsen.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Førerløse lastbiler vinder frem i USA: Ekspert ser store gevinster for transportsektoren",
+      "url": "https://borsen.dk/nyheder/virksomheder/forerlose-lastbiler-vinder-frem-i-usa-ekspert-ser-store-gevinster-for-transportsektoren",
+      "source": "Børsen",
+      "published_at": "2026-12-19T13:00:00Z",
+      "summary": "Selvkørende lastbiler er ikke længere et obskurt fremtidsscenarie, men en realitet på de amerikanske motorveje. Ekspert ser udviklingen som et stort gennembrud, der kan påvirke lønomkostninger, chaufførmangel og en effektivisering af køretiden",
+      "category": "samfund"
+    },
+    {
+      "title": "USA's regering går videre med milliardsalg af våben til Israel",
+      "url": "https://borsen.dk/nyheder/udland/usas-regering-gar-videre-med-milliardsalg-af-vaben-til-israel",
+      "source": "Børsen",
+      "published_at": "2026-12-19T12:49:11Z",
+      "summary": "Demokrat fordømmer våbensalg til Israel. Imens siger embedsmand, at USA hjælper partnere med selvforsvar",
+      "category": "samfund"
+    },
+    {
+      "title": "Dagens prisoverblik: Tjek elprisen time for time",
+      "url": "https://borsen.dk/nyheder/generelt/dagens-prisoverblik-tjek-elprisen-time-for-time",
+      "source": "Børsen",
+      "published_at": "2026-12-19T12:16:35Z",
+      "summary": "På denne side kan du dag for dag følge med i, hvordan priserne på el, gas, benzin og diesel udvikler sig",
+      "category": "samfund"
+    },
+    {
+      "title": "Han er en af de mest efterspurgte i sit fag – barsk barndom er hans styrke",
+      "url": "https://borsen.dk/nyheder/pleasure/han-er-en-af-de-mest-efterspurgte-i-sit-fag-barsk-barndom-er-hans-styrke",
+      "source": "Børsen",
+      "published_at": "2026-12-19T12:00:00Z",
+      "summary": "Rasmus Weng Karlsen har med sin særlige stil fotograferet sig ind i den internationale modebranches absolutte top. En succes, som står i stærk kontrast til en barndom præget af Tourettes syndrom, medicinering og institutionsophold",
+      "category": "samfund"
+    },
+    {
+      "title": "Hvor bliver AI-gevinsterne af? Det kigger tunge investorer efter nu",
+      "url": "https://borsen.dk/nyheder/investor/hvor-bliver-ai-gevinsterne-af-det-kigger-tunge-investorer-efter-nu",
+      "source": "Børsen",
+      "published_at": "2026-12-19T11:00:00Z",
+      "summary": "AI har endnu ikke overbevist markedet om, at det kan kaste produktivitetsgevinster af sig. Undersøgelse blandt tunge investorer viser, at en tredjedel frygter, at boblen springer i 2027. Strateger fortæller, hvad de vil have beviser på, for at tålmodigheden ikke slipper op",
+      "category": "teknik"
+    },
+    {
+      "title": "Fabrik hos fransk forsvars- og luftfartsselskab i brand",
+      "url": "https://borsen.dk/nyheder/udland/fabrik-hos-fransk-forsvars-og-luftfartsselskab-i-brand",
+      "source": "Børsen",
+      "published_at": "2026-12-19T10:52:54Z",
+      "summary": "Årsag til brand ved fransk selskab kendes ikke. Fire personer involveret i slukning fik lettere skader",
+      "category": "samfund"
+    },
+    {
+      "title": "Novos vægttabspille kommer på markedet i Danmark – høj efterspørgsel ventes",
+      "url": "https://borsen.dk/nyheder/generelt/novos-vaegttabspille-kommer-pa-markedet-i-danmark-hoj-eftersporgsel-ventes",
+      "source": "Børsen",
+      "published_at": "2026-12-19T10:48:12Z",
+      "summary": "Ud over lanceringen af Wegovy-pillen byder den kommende uge på det første møde mellem Donald Trump og Gadi Eisenkot, siden at Eisenkort afløste Benjamin Netanyahu som Israels premierminister",
+      "category": "samfund"
+    },
+    {
+      "title": "Ole Troelsø har testet syv juleøl – to af dem skal med til julemiddagen",
+      "url": "https://borsen.dk/nyheder/pleasure/ole-troelso-har-testet-syv-juleol-to-af-dem-skal-med-til-julemiddagen",
+      "source": "Børsen",
+      "published_at": "2026-12-19T10:00:12Z",
+      "summary": "Juleøl kan være mange ting. Der er et væld at vælge imellem. Her er syv vidt forskellige anbefalinger fra let allround-øl til de mere ekstreme",
+      "category": "samfund"
+    },
     {
       "title": "Cyklist i kritisk tilstand efter påkørsel: Formodet flugtbilist anholdt",
       "url": "https://www.dr.dk/nyheder/seneste/cyklist-i-kritisk-tilstand-efter-paakoersel-formodet-flugtbilist-anholdt",
@@ -424,51 +528,11 @@
       "category": "samfund"
     },
     {
-      "title": "Realkredit Danmark får millionbøde",
-      "url": "https://borsen.dk/nyheder/finans/realkredit-danmark-far-millionbode",
-      "source": "Børsen",
-      "published_at": "2026-12-18T11:17:52Z",
-      "summary": "Realkredit Danmark får en bøde på 1,4 mio. kr. i en sag, hvor kunder har haft overbelånt deres lejligheder ved en fejl. Det er National Enhed for Særlig Kriminalitet (NSK), der har udstukket bøden. Og den har Realkredit Danmark nu valgt at sluge.",
-      "category": "samfund"
-    },
-    {
-      "title": "Novos USA-chef: “Kritisk vigtig” lancering af nyt salgshåb",
-      "url": "https://borsen.dk/nyheder/virksomheder/novos-usa-chef-kritisk-vigtig-lancering-af-nyt-salgshab",
-      "source": "Børsen",
-      "published_at": "2026-12-18T11:09:37Z",
-      "summary": "Efter flere skuffende forsøg er lanceringen af Glemway afgørende for udviklingen i USA, siger Novos koncerndirektør i landet, Jamey Millar",
-      "category": "ledelse"
-    },
-    {
-      "title": "Ørsted sætter endnu en havvindpark i drift",
-      "url": "https://borsen.dk/nyheder/virksomheder/orsted-saetter-endnu-en-havvindpark-i-drift",
-      "source": "Børsen",
-      "published_at": "2026-12-18T11:03:54Z",
-      "summary": "Den danske energigigant har nået endnu en deadline for året og sat gang i den kommercielle drift af to havvindmølleparker i Taiwan. Det oplyser selskabet fredag morgen. Det drejer sig om parkerne Greater Changhua 2b- og 4 og afslutter dermed en samlet havvindklynge i landet på 1,82 gigawatt.",
-      "category": "samfund"
-    },
-    {
       "title": "Mangel på salt kan bremse udviklingen af atomdrevne skibe",
       "url": "https://www.version2.dk/artikel/mangel-paa-salt-kan-bremse-udviklingen-af-atomdrevne-skibe",
       "source": "Version2",
       "published_at": "2026-12-18T11:03:29Z",
       "summary": "Tidsplanen for atomdrevne LNG-skibe afhænger af Googles planer, lyder det fra professor.",
-      "category": "samfund"
-    },
-    {
-      "title": "Hvornår er den nye metrolinje i København klar?",
-      "url": "https://borsen.dk/nyheder/quiz/hvornar-er-den-nye-metrolinje-i-kobenhavn-klar",
-      "source": "Børsen",
-      "published_at": "2026-12-18T11:00:39Z",
-      "summary": "Test din viden om begivenheder og nyheder fra ugen, der er gået",
-      "category": "samfund"
-    },
-    {
-      "title": "Her er fem gode julevine",
-      "url": "https://borsen.dk/nyheder/pleasure/her-er-fem-gode-julevine",
-      "source": "Børsen",
-      "published_at": "2026-12-18T10:54:20Z",
-      "summary": "Julemiddagens søde og syrlige tilbehør kan gøre det svært at finde en egnet vin - her er fem anbefalinger med en sydafrikansk vinveteran og en australsk portvinstype iblandt",
       "category": "samfund"
     },
     {
@@ -480,14 +544,6 @@
       "category": "samfund"
     },
     {
-      "title": "“Vi er på røven,” sagde Nato-officer – nu står vi med stor opgave",
-      "url": "https://borsen.dk/nyheder/opinion/vi-er-pa-roven-sagde-nato-officer-nu-star-vi-med-stor-opgave",
-      "source": "Børsen",
-      "published_at": "2026-12-18T10:05:01Z",
-      "summary": "“Vi er på røven”. Således sagde en Nato-officer sidste år, da ukrainske dronestyrker på en øvelse i Estland bankede de Nato-styrker, der skal beskytte alliancens østflanke. Siden da har et antal øvelser bekræftet billedet. Dronerne dominerer krigsførelsen lige nu.",
-      "category": "økonomi"
-    },
-    {
       "title": "Volvo-spareplan møder hård kritik: »Det kan blive katastrofalt«",
       "url": "https://www.version2.dk/artikel/volvo-spareplan-moeder-haard-kritik-det-kan-blive-katastrofalt",
       "source": "Version2",
@@ -496,60 +552,12 @@
       "category": "teknik"
     },
     {
-      "title": "Efter uventet turbo: Nu er der 775.000 elbiler i Danmark",
-      "url": "https://borsen.dk/nyheder/politik/efter-uventet-turbo-nu-er-der-775000-elbiler-i-danmark",
-      "source": "Børsen",
-      "published_at": "2026-12-18T09:26:46Z",
-      "summary": "Hvis regeringens aftale om elbiler fra 2020 var en køreplan, så er elbilerne nået frem til den forventede destination hele tre år før forventet. Det viser en ny opgørelse fra Skatte- og Vækstministeriet. Der er nemlig 775.000 elbiler på de danske veje nu.",
-      "category": "samfund"
-    },
-    {
-      "title": "Kinas ambassadør tordner mod EU’s handelsvåben – og advarer Europa",
-      "url": "https://borsen.dk/nyheder/udland/kinas-ambassador-tordner-mod-eus-handelsvaben-og-advarer-europa",
-      "source": "Børsen",
-      "published_at": "2026-12-18T09:16:03Z",
-      "summary": "Kinas ambassadør i Danmark retter skarp kritik mod EU’s nye handelsredskaber – og opfordrer Danmark til at spille en “konstruktiv rolle” i forholdet mellem Kina og Europa",
-      "category": "samfund"
-    },
-    {
-      "title": "Salling Group åbner BR i Sverige",
-      "url": "https://borsen.dk/nyheder/virksomheder/salling-group-abner-br-i-sverige",
-      "source": "Børsen",
-      "published_at": "2026-12-18T09:12:32Z",
-      "summary": "Den danske legetøjskæde BR vil nu forsøge at gøre sig gældende i Sverige. Det fremgår af en pressemeddelelse fra Salling Group, der har ejet kæden siden 2019.",
-      "category": "samfund"
-    },
-    {
       "title": "»Krænkerbrillen« til debat i Sverige: Skal de forbydes i den offentlige sektor?",
       "url": "https://www.version2.dk/artikel/kraenkerbrillen-til-debat-i-sverige-skal-de-forbydes-i-den-offentlige-sektor",
       "source": "Version2",
       "published_at": "2026-12-18T09:07:32Z",
       "summary": "Brillerne gør det nemt at tage billeder og optage videoer af mennesker uden deres viden. Nu vil Datatilsynet i Sverige undersøge muligheden for et forbud i blandt andet skoler, sundhedssektoren og den offentlige transport.",
       "category": "samfund"
-    },
-    {
-      "title": "Karen Frøsig stod bag fyring af Eccos topchef",
-      "url": "https://borsen.dk/nyheder/virksomheder/karen-frosig-stod-bag-fyring-af-eccos-topchef",
-      "source": "Børsen",
-      "published_at": "2026-12-18T09:03:14Z",
-      "summary": "På godt to år har Karen Frøsig været central i fyringen af to topchefer og stået bag en omfattende spareplan i Ecco. Den tidligere Sydbank-direktør har gennem mange år opbygget et venskab med skokoncernens ejer, Hanni Toosbuy",
-      "category": "ledelse"
-    },
-    {
-      "title": "Danske forbrugere indtager en dyr førsteplads i EU",
-      "url": "https://borsen.dk/nyheder/okonomi/danske-forbrugere-indtager-en-dyr-forsteplads-i-eu",
-      "source": "Børsen",
-      "published_at": "2026-12-18T09:02:22Z",
-      "summary": "Mange danskere kender fornemmelsen af at få et mindre prischok ved de første indkøbsture efter en ferie i udlandet. Danmark har endnu en gang EU’s højeste forbrugerpriser",
-      "category": "økonomi"
-    },
-    {
-      "title": "Efter stribe af konkurser – børsnoteret køkkenkoncern samler op",
-      "url": "https://borsen.dk/nyheder/virksomheder/efter-stribe-af-konkurser-borsnoteret-kokkenkoncern-samler-op",
-      "source": "Børsen",
-      "published_at": "2026-12-18T08:54:04Z",
-      "summary": "Den børsnoterede køkkenkoncern TCM Group arbejder på at redde en række Svane Køkkenet-butikker på Sjælland, efter at en af kædens største selvstændige forhandlergrupper er blevet ramt af økonomiske problemer.",
-      "category": "økonomi"
     },
     {
       "title": "Udenlandske ænder ompakket og solgt som danske",
@@ -592,14 +600,6 @@
       "category": "samfund"
     },
     {
-      "title": "Repræsentanternes Hus stemmer for forbud mod kinesiske biler",
-      "url": "https://www.dr.dk/nyheder/seneste/repraesentanternes-hus-stemmer-forbud-mod-kinesiske-biler",
-      "source": "DR",
-      "published_at": "2026-12-17T16:52:04Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "Kæmpe plan til 94 mia. kroner skal udbygge elnettet: Her er projekterne i fokus",
       "url": "https://www.version2.dk/artikel/kaempe-plan-til-94-mia-kroner-skal-udbygge-elnettet-her-er-projekterne-i-fokus",
       "source": "Version2",
@@ -614,14 +614,6 @@
       "published_at": "2026-12-17T04:00:00Z",
       "summary": "Flere sundhedsordførere på Christiansborg kritiserer forløbet omkring et AI-forsøg i de to største regioner, hvor 24.663 patienters følsomme oplysninger er blevet delt til Microsoft.",
       "category": "teknik"
-    },
-    {
-      "title": "Efter gigantisk CPR-tyveri: Her skal danske myndigheder rydde op",
-      "url": "https://www.version2.dk/artikel/efter-gigantisk-cpr-tyveri-her-skal-danske-myndigheder-rydde-op",
-      "source": "Version2",
-      "published_at": "2026-12-16T11:29:00Z",
-      "summary": "8,8 millioner cpr-numre blev kompromitteret tilbage i efteråret. Nu viser notat, hvad myndigheder bag kulissen fik besked på at gøre.",
-      "category": "samfund"
     }
   ]
 }
