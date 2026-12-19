@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:38:09Z",
+  "generated_at": "2026-12-19T09:50:09Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,78 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Cyklist i kritisk tilstand efter påkørsel: Formodet flugtbilist anholdt",
+      "url": "https://www.dr.dk/nyheder/seneste/cyklist-i-kritisk-tilstand-efter-paakoersel-formodet-flugtbilist-anholdt",
+      "source": "DR",
+      "published_at": "2026-12-19T09:33:57Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "“Arveafgift forvanskes til arverabat”",
+      "url": "https://borsen.dk/nyheder/opinion/arveafgift-forvanskes-til-arverabat",
+      "source": "Børsen",
+      "published_at": "2026-12-19T09:30:00Z",
+      "summary": "Når HHX-elev Mads Christian Bjerg Thiede her i avisen opremser de muligheder, der er for at afvikle en arveafgift over årtier, overser han – og formentlig også de økonomiske vismænd og Skatteministeriet, som han henviser til – den principielle urimelighed, som ligger i at beskatte allerede…",
+      "category": "økonomi"
+    },
+    {
+      "title": "Firmajulegaven er blevet en millionforretning – og en forventning",
+      "url": "https://borsen.dk/nyheder/okonomi/firmajulegaven-er-blevet-en-millionforretning-og-en-forventning",
+      "source": "Børsen",
+      "published_at": "2026-12-19T09:00:00Z",
+      "summary": "Firmajulegaven er blevet både mere udbredt og tilsyneladende mere værdifuld. Men selvom dens betydning for medarbejderne ifølge en arbejdsmarkedsforsker er begrænset, kan virksomhederne have svært ved at bryde med traditionen",
+      "category": "økonomi"
+    },
+    {
+      "title": "Efter syv år blev Birgitte Bonnesen frikendt – nu gør hun klar til et nyt liv",
+      "url": "https://borsen.dk/nyheder/pleasure/efter-syv-ar-blev-birgitte-bonnesen-frikendt-nu-gor-hun-klar-til-et-nyt-liv",
+      "source": "Børsen",
+      "published_at": "2026-12-19T08:01:49Z",
+      "summary": "Birgitte Bonnesen var en af de højst placerede danskere i den internationale finansverden, da hun for syv år siden blev sigtet for bedrageri. For få måneder siden blev hun frikendt, og nu fortæller hun for første gang om forløbet",
+      "category": "økonomi"
+    },
+    {
+      "title": "Soldat kendt skyldig i bedrageri efter væddemål om Maduro",
+      "url": "https://borsen.dk/nyheder/udland/soldat-kendt-skyldig-i-bedrageri-efter-vaeddemal-om-maduro",
+      "source": "Børsen",
+      "published_at": "2026-12-19T06:54:57Z",
+      "summary": "Soldat, der var med til at gennemføre Maduro-operation, tjente 400.000 dollar på at satse penge på afsættelse",
+      "category": "samfund"
+    },
+    {
+      "title": "Trump: Der vil ske noget dramatisk i Cuba inden for to år",
+      "url": "https://borsen.dk/nyheder/udland/trump-der-vil-ske-noget-dramatisk-i-cuba-inden-for-to-ar",
+      "source": "Børsen",
+      "published_at": "2026-12-19T06:50:11Z",
+      "summary": "USA's præsident siger, at der er nogen, som kommer til at falde, da han bliver spurgt ind til Cuba",
+      "category": "samfund"
+    },
+    {
+      "title": "Bankansatte sidder i saksen ved mistænkelige handler – ny dom kan lette tågen",
+      "url": "https://borsen.dk/nyheder/finans/bankansatte-sidder-i-saksen-ved-mistaenkelige-handler-ny-dom-kan-lette-tagen",
+      "source": "Børsen",
+      "published_at": "2026-12-19T06:00:00Z",
+      "summary": "I flere år har en førende ekspert i børsret kritiseret, hvordan Finanstilsynet anbefaler banker at håndtere mistænkelige ordrer fra kunder. Nu har EU’s øverste domstol behandlet emnet",
+      "category": "økonomi"
+    },
+    {
+      "title": "Tunge investorer vil købe aktier i vækstmarkederne – bør du følge efter?",
+      "url": "https://borsen.dk/nyheder/investor/tunge-investorer-vil-kobe-aktier-i-vaekstmarkederne-bor-du-folge-efter",
+      "source": "Børsen",
+      "published_at": "2026-12-19T05:00:00Z",
+      "summary": "Professionelle investorer søger mod Emerging Markets i jagten på attraktive priser. Særligt ét sted spås at blive en ny højdespringer",
+      "category": "økonomi"
+    },
+    {
+      "title": "Cyklist i kritisk tilstand efter påkørsel i Aarhus",
+      "url": "https://www.dr.dk/nyheder/seneste/cyklist-i-kritisk-tilstand-efter-paakoersel-i-aarhus",
+      "source": "DR",
+      "published_at": "2026-12-19T04:51:23Z",
+      "summary": "",
+      "category": "samfund"
+    },
     {
       "title": "Trump truer med at trække soldater ud af Sydkorea",
       "url": "https://www.dr.dk/nyheder/seneste/trump-truer-med-traekke-soldater-ud-af-sydkorea",
@@ -480,68 +552,12 @@
       "category": "økonomi"
     },
     {
-      "title": "Micron leverer rekordoverskud",
-      "url": "https://borsen.dk/nyheder/virksomheder/micron-leverer-rekordoverskud",
-      "source": "Børsen",
-      "published_at": "2026-12-18T08:50:02Z",
-      "summary": "Den amerikanske producent af AI-chip Micron Technology leverede et rekordoverskud på 47,2 mia. dollar, men alligevel faldt aktien gevaldigt på eftermarkedet i USA. Det viser resultaterne fra selskabets regnskab for første kvartal af regnskabsåret 2027.",
-      "category": "økonomi"
-    },
-    {
       "title": "Udenlandske ænder ompakket og solgt som danske",
       "url": "https://www.dr.dk/nyheder/seneste/udenlandske-aender-ompakket-og-solgt-som-danske",
       "source": "DR",
       "published_at": "2026-12-18T08:47:57Z",
       "summary": "",
       "category": "samfund"
-    },
-    {
-      "title": "10 julegaver i sidste øjeblik – uden at lugte af panik",
-      "url": "https://borsen.dk/nyheder/pleasure/10-julegaver-i-sidste-ojeblik-uden-at-lugte-af-panik",
-      "source": "Børsen",
-      "published_at": "2026-12-18T08:45:13Z",
-      "summary": "Et vinterophold ved havet, en DNA-test, et fashionabelt smykkeskrin eller en speciallavet kasket. Her er ti gennemtænkte julegaver til ti vidt forskellige typer, du stadig kan nå at få under træet",
-      "category": "samfund"
-    },
-    {
-      "title": "Novo stryger til tops i eliteindeks – sådan åbner C25",
-      "url": "https://borsen.dk/nyheder/marketreports/novo-stryger-til-tops-i-eliteindeks-sadan-abner-c25",
-      "source": "Børsen",
-      "published_at": "2026-12-18T08:08:25Z",
-      "summary": "Mens verdens investorer er ved at finde ud af, hvilke ben de skal stå på, når det kommer til risikovilligheden oven på gårsdagens kurshop, starter de danske eliteaktier i C25 ud med at stige 0,88 pct.",
-      "category": "samfund"
-    },
-    {
-      "title": "Danske Bank: Novo angriber Lilly med aggressiv pris",
-      "url": "https://borsen.dk/nyheder/virksomheder/danske-bank-novo-angriber-lilly-med-aggressiv-pris",
-      "source": "Børsen",
-      "published_at": "2026-12-18T08:06:45Z",
-      "summary": "Aktiemarkedet er skeptisk, men vil være lettet fredag og tildele Novo et kursløft, mener Danske Bank. De vurderer, at salgshåbet Glemway med en aggressiv pris kan sælge tæt på dobbelt så godt i 2027, som gennemsnittet af finanshuse venter",
-      "category": "økonomi"
-    },
-    {
-      "title": "“Nemlig har gjort det, mange ledelser forsømmer: Valgt fra”",
-      "url": "https://borsen.dk/nyheder/opinion/nemlig-har-gjort-det-mange-ledelser-forsommer-valgt-fra",
-      "source": "Børsen",
-      "published_at": "2026-12-18T07:37:22Z",
-      "summary": "20,1 mio. kr. før skat. Så stort blev Nemligs første overskud, som Børsen omtalte forleden. At onlinesupermarkedet efter 16 år med underskud nu har sorte tal på bundlinjen, er med rette en historie om vedholdenhed, tro på projektet og investorer, der har været villige til at investere langsigtet.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Demant løftes hos flere: Her er de nyeste kursmål",
-      "url": "https://borsen.dk/nyheder/investor/demant-loftes-hos-flere-her-er-de-nyeste-kursmal",
-      "source": "Børsen",
-      "published_at": "2026-12-18T07:34:52Z",
-      "summary": "Her kan du hver dag følge med i aktieanalytikernes anbefalinger og kursmål på 35 af de største danske aktier",
-      "category": "økonomi"
-    },
-    {
-      "title": "Japans centralbank hæver renten – frygter voksende inflationspres",
-      "url": "https://borsen.dk/nyheder/okonomi/japans-centralbank-haever-renten-frygter-voksende-inflationspres",
-      "source": "Børsen",
-      "published_at": "2026-12-18T07:33:57Z",
-      "summary": "Ifølge Bjørn Tangaa Sillemann, chefanalytiker i Danske Bank, er en svag yen og et voksende indenlandsk inflationspres med til at drive de japanske renter op",
-      "category": "økonomi"
     },
     {
       "title": "Første gang i 72 år: Flere mennesker fraflytter USA end indvandrer",
@@ -584,22 +600,6 @@
       "category": "samfund"
     },
     {
-      "title": "Nationalbanken følger ECB og hæver renten",
-      "url": "https://www.dr.dk/nyheder/seneste/nationalbanken-foelger-ecb-og-haever-renten-3",
-      "source": "DR",
-      "published_at": "2026-12-17T16:10:44Z",
-      "summary": "",
-      "category": "økonomi"
-    },
-    {
-      "title": "Formodet bagmand i narkosag udleveret fra Dubai og varetægtsfængslet",
-      "url": "https://www.dr.dk/nyheder/seneste/formodet-bagmand-i-narkosag-udleveret-fra-dubai-og-varetaegtsfaengslet",
-      "source": "DR",
-      "published_at": "2026-12-17T15:57:43Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "Kæmpe plan til 94 mia. kroner skal udbygge elnettet: Her er projekterne i fokus",
       "url": "https://www.version2.dk/artikel/kaempe-plan-til-94-mia-kroner-skal-udbygge-elnettet-her-er-projekterne-i-fokus",
       "source": "Version2",
@@ -622,14 +622,6 @@
       "published_at": "2026-12-16T11:29:00Z",
       "summary": "8,8 millioner cpr-numre blev kompromitteret tilbage i efteråret. Nu viser notat, hvad myndigheder bag kulissen fik besked på at gøre.",
       "category": "samfund"
-    },
-    {
-      "title": "Kryptering væltede Patricks chikanesag: Nu advarer ekspert om »grundlæggende retssikkerhedsproblem«",
-      "url": "https://www.version2.dk/artikel/kryptering-vaeltede-patricks-chikanesag-nu-advarer-ekspert-om-grundlaeggende-retssikkerhedsproblem",
-      "source": "Version2",
-      "published_at": "2026-12-16T04:00:00Z",
-      "summary": "Da Patrick Cakirli blev udsat for grov udhængning på en anonym hjemmeside, var der ingen hjælp at hente hos politiet. Samtidig slap en kvinde afsted med at dele en liste med 42 navngivne mænd, som hun anklagede for pædofili og voldtægt. Sagen viser et grundlæggende retssikkerhedsproblem i den digitale sfære, mener organisationen Digitalt Ansvar.",
-      "category": "teknik"
     }
   ]
 }
