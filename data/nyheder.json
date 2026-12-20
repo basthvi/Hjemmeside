@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T03:21:43Z",
+  "generated_at": "2026-12-20T09:52:49Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,78 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Andreas Mogensen advarer mod Nasas tilbagetog: Europa risikerer at blive tilskuer i rummet",
+      "url": "https://borsen.dk/nyheder/samfund/andreas-mogensen-advarer-mod-nasas-tilbagetog-europa-risikerer-at-blive-tilskuer-i-rummet",
+      "source": "Børsen",
+      "published_at": "2026-12-20T09:00:00Z",
+      "summary": "USA’s tilbagetrækning fra et fælles måneprojekt har sat europæisk rumfart under pres. Andreas Mogensen og uddannelses- og forskningsminister Christina Egelund (M) vil gøre op med afhængigheden af amerikanerne",
+      "category": "samfund"
+    },
+    {
+      "title": "Meningsmåling: Konservative er over dobbelt så store som Venstre",
+      "url": "https://borsen.dk/nyheder/politik/meningsmaling-konservative-er-over-dobbelt-sa-store-som-venstre",
+      "source": "Børsen",
+      "published_at": "2026-12-20T08:47:28Z",
+      "summary": "De Konservative ville få mere end dobbelt så mange stemmer som Venstre, hvis der var folketingsvalg i morgen. Det viser en ny meningsmåling, som Megafon har foretaget for TV 2 .",
+      "category": "samfund"
+    },
+    {
+      "title": "AI sætter turbo på unge advokaters karriere: “De, der har lyst til at læne sig ind i det her, har enormt meget at vinde”",
+      "url": "https://borsen.dk/nyheder/ai/ai-saetter-turbo-pa-unge-advokaters-karriere-de-der-har-lyst-til-at-laene-sig-ind-i-det-her-har-enormt-meget-at-vinde",
+      "source": "Børsen",
+      "published_at": "2026-12-20T07:30:00Z",
+      "summary": "AI positionerer den nye generation af advokater stærkere i branchen, men stiller samtidig større krav til deres faglighed, mener førsteårsadvokat Jakob Bue Sørensen og topleder Christian Johansen fra Bruun & Hjejle",
+      "category": "teknik"
+    },
+    {
+      "title": "Løkke fordømmer formodet russisk angreb i rumænsk farvand",
+      "url": "https://borsen.dk/nyheder/udland/lokke-fordommer-formodet-russisk-angreb-i-rumaensk-farvand",
+      "source": "Børsen",
+      "published_at": "2026-12-20T07:26:37Z",
+      "summary": "Rumæniens præsident mener, at droneangreb mod tre skibe er en del af Ruslands hybridkrig mod europæiske lande",
+      "category": "samfund"
+    },
+    {
+      "title": "Melania Trump angriber republikaner efter Epstein-beskyldninger",
+      "url": "https://borsen.dk/nyheder/udland/melania-trump-angriber-republikaner-efter-epstein-beskyldninger",
+      "source": "Børsen",
+      "published_at": "2026-12-20T06:56:14Z",
+      "summary": "Republikanske Thomas Massie har antydet, at nye Epstein-dokumenter indeholder materiale om USA's førstedame",
+      "category": "samfund"
+    },
+    {
+      "title": "Netanyahu blæser til kamp mod Eisenkots nye regering",
+      "url": "https://borsen.dk/nyheder/udland/netanyahu-blaeser-til-kamp-mod-eisenkots-nye-regering",
+      "source": "Børsen",
+      "published_at": "2026-12-20T06:53:08Z",
+      "summary": "43 politifolk er blevet kvæstet ved demonstration mod Israels regering. Netanyahu havde indkaldt til den",
+      "category": "samfund"
+    },
+    {
+      "title": "Eksperternes favoritter: Årets bedste skønhedsprodukter",
+      "url": "https://borsen.dk/nyheder/pleasure/eksperternes-favoritter-arets-bedste-skonhedsprodukter",
+      "source": "Børsen",
+      "published_at": "2026-12-20T06:00:00Z",
+      "summary": "Makeup til det hele Anbefalet af Sine Ginsborg, makeupartist og indehaver af Sine Ginsborg Makeup School “Jeg elsker, når makeup er multifunktionel, hvad enten det er tilsigtet eller ej. Tromborgs Baked Golden Mineral Bronzer tilfører ansigtet en diskret, solkysset glød.",
+      "category": "samfund"
+    },
+    {
+      "title": "Jordan henretter flere terrordømte",
+      "url": "https://www.dr.dk/nyheder/seneste/jordan-henretter-flere-terrordoemte",
+      "source": "DR",
+      "published_at": "2026-12-20T05:49:20Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Shippingtopchef: USA er selv ved at rive den gamle verdensorden fra hinanden",
+      "url": "https://borsen.dk/nyheder/virksomheder/shippingtopchef-usa-er-selv-ved-at-rive-den-gamle-verdensorden-fra-hinanden",
+      "source": "Børsen",
+      "published_at": "2026-12-20T05:00:00Z",
+      "summary": "USA går ifølge Wallenius Wilhelmsens topchef forrest med at nedbryde det globale system af fælles spilleregler, som landet selv har skabt. Rederiet indstiller sig på årtiers geopolitisk uro, indtil en ny verdensorden er på plads",
+      "category": "ledelse"
+    },
     {
       "title": "Medie: USA mistænker Rusland for at stå bag eksplosion i Serbien",
       "url": "https://borsen.dk/nyheder/udland/medie-usa-mistaenker-rusland-for-at-sta-bag-eksplosion-i-serbien",
@@ -456,76 +528,12 @@
       "category": "samfund"
     },
     {
-      "title": "Finanstilsynet beder Fynske Bank skrue ned for væksten",
-      "url": "https://borsen.dk/nyheder/finans/finanstilsynet-beder-fynske-bank-skrue-ned-for-vaeksten",
-      "source": "Børsen",
-      "published_at": "2026-12-18T13:15:17Z",
-      "summary": "Der har været fart på i Fynske Bank, siden banken satte kurs mod landets større byer med en vækststrategi. Nu beder Finanstilsynet banken om at træde på bremsen. På bare et år er bankens udlån vokset med 26,8 pct., hvilket er et stykke over tilsynets pejlemærke på 20 pct.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Sara Bro forlod Hernings natteliv rystet, men misundelig",
-      "url": "https://borsen.dk/nyheder/pleasure/sara-bro-forlod-hernings-natteliv-rystet-men-misundelig",
-      "source": "Børsen",
-      "published_at": "2026-12-18T13:00:00Z",
-      "summary": "Der blev moshpittet til Backstreet Boys, ødelagt et toilet og uddelt knytnæveslag på dansegulvet. For Sara Bro blev efterfesten til Melodi Grand Prix i Herning en af hendes vildeste byture nogensinde, hvor glimmer og pailletter mødte provinsen",
-      "category": "samfund"
-    },
-    {
       "title": "Tortillabrød tilbagekaldes efter fund af dyrelort",
       "url": "https://www.dr.dk/nyheder/seneste/tortillabroed-tilbagekaldes-efter-fund-af-dyrelort",
       "source": "DR",
       "published_at": "2026-12-18T12:54:37Z",
       "summary": "",
       "category": "samfund"
-    },
-    {
-      "title": "Ørsted sælger ejerandel i polsk havvindpark",
-      "url": "https://borsen.dk/nyheder/virksomheder/orsted-saelger-ejerandel-i-polsk-havvindpark",
-      "source": "Børsen",
-      "published_at": "2026-12-18T12:52:42Z",
-      "summary": "Ørsted er på vej ud af havvindprojektet Baltica 3 i Polen, da energikoncernen har indgået aftale om at sælge sin ejerandel på 50 pct. af det 1,05 gigawatt store projekt til den polske energikoncern PGE. Det fortæller Ørsted i en meddelelse fredag eftermiddag.",
-      "category": "samfund"
-    },
-    {
-      "title": "Ukraine angriber igen Putins Krim-bro",
-      "url": "https://borsen.dk/nyheder/udland/ukraine-angriber-igen-putins-krim-bro",
-      "source": "Børsen",
-      "published_at": "2026-12-18T12:46:51Z",
-      "summary": "Ukraine har igen angrebet Krim-broen, mens Ruslands alternative forsyningsvej til den besatte halvø er under hårdt pres fra ukrainske droner",
-      "category": "samfund"
-    },
-    {
-      "title": "Cadeler flytter hjemsted til Storbritannien og får direkte notering i New York",
-      "url": "https://borsen.dk/nyheder/virksomheder/cadeler-flytter-hjemsted-til-storbritannien-og-far-direkte-notering-i-new-york",
-      "source": "Børsen",
-      "published_at": "2026-12-18T12:42:25Z",
-      "summary": "Havvindrederiet Cadeler har sat det foreløbige punktum for flytningen af koncernens juridiske hjemsted fra Danmark til Storbritannien. Torsdag udtrådte samtlige syv hidtidige bestyrelsesmedlemmer af danske Cadeler A/S, der nu er et helejet datterselskab af britiske Cadeler plc.",
-      "category": "ledelse"
-    },
-    {
-      "title": "Efter krak: Eksdirektør må selv betale for deltagelse i kongeligt skydeselskab",
-      "url": "https://borsen.dk/nyheder/virksomheder/efter-krak-eksdirektor-ma-selv-betale-for-deltagelse-i-kongeligt-skydeselskab",
-      "source": "Børsen",
-      "published_at": "2026-12-18T12:31:00Z",
-      "summary": "Den tidligere entreprenørdirektør Jens Thomas Barslund har måttet betale knap 500.000 kr. til konkursboet efter den krakkede milliardkoncern Barslund Group. Det skriver Licitationen på baggrund af en dom fra Østre Landsret, der har omgjort en tidligere dom fra Retten i Helsingør.",
-      "category": "samfund"
-    },
-    {
-      "title": "“Når stress bliver en driftsrisiko”",
-      "url": "https://borsen.dk/nyheder/opinion/nar-stress-bliver-en-driftsrisiko",
-      "source": "Børsen",
-      "published_at": "2026-12-18T12:14:53Z",
-      "summary": "Vismændene har beregnet, hvad alvorlig stress koster Danmark. Men hvor mange virksomhedsledere ved, hvad overbelastning og stress koster deres virksomhed?",
-      "category": "økonomi"
-    },
-    {
-      "title": "Danske Bank var 11 dage om at informere kunder om hackerangreb",
-      "url": "https://borsen.dk/nyheder/finans/danske-bank-var-11-dage-om-at-informere-kunder-om-hackerangreb",
-      "source": "Børsen",
-      "published_at": "2026-12-18T11:55:58Z",
-      "summary": "Danske Bank blev udsat for et hackerangreb i starten af december, hvor personfølsomme oplysninger blev lækket. En cyberekspert undrer sig over, at de berørte personer først blev orienteret i denne uge",
-      "category": "økonomi"
     },
     {
       "title": "Millionbøde til Realkredit Danmark",
@@ -592,28 +600,12 @@
       "category": "samfund"
     },
     {
-      "title": "Varsel om tæt tåge på hele Sjælland",
-      "url": "https://www.dr.dk/nyheder/seneste/varsel-om-taet-taage-paa-hele-sjaelland",
-      "source": "DR",
-      "published_at": "2026-12-18T05:30:13Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "Kæmpe plan til 94 mia. kroner skal udbygge elnettet: Her er projekterne i fokus",
       "url": "https://www.version2.dk/artikel/kaempe-plan-til-94-mia-kroner-skal-udbygge-elnettet-her-er-projekterne-i-fokus",
       "source": "Version2",
       "published_at": "2026-12-17T13:01:07Z",
       "summary": "Energinet vil fremtidssikre elnettet med 14 store transmissionsprojekter, som vil tage årevis at opføre. Det vil i så fald kræve en investering tæt på 100 milliarder kroner.",
       "category": "økonomi"
-    },
-    {
-      "title": "Partier vil smide techgigant ud efter AI-forsøg med danske sundhedsdata",
-      "url": "https://www.version2.dk/artikel/partier-vil-smide-techgigant-ud-efter-ai-forsoeg-med-danske-sundhedsdata",
-      "source": "Version2",
-      "published_at": "2026-12-17T04:00:00Z",
-      "summary": "Flere sundhedsordførere på Christiansborg kritiserer forløbet omkring et AI-forsøg i de to største regioner, hvor 24.663 patienters følsomme oplysninger er blevet delt til Microsoft.",
-      "category": "teknik"
     }
   ]
 }
