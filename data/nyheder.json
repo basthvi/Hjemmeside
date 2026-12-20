@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:42:45Z",
+  "generated_at": "2026-12-20T23:00:42Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,46 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Novo får kritik for kampagne om tjek af fædre i fodboldklubber",
+      "url": "https://borsen.dk/nyheder/virksomheder/novo-far-kritik-for-kampagne-om-tjek-af-faedre-i-fodboldklubber",
+      "source": "Børsen",
+      "published_at": "2026-12-20T20:00:55Z",
+      "summary": "En lokal fodboldklub får 100 kroner af Novo, hver gang en forælder lader sig tjekke for en række sygdomme",
+      "category": "samfund"
+    },
+    {
+      "title": "Står til rekord: To storfilm omsætter for milliarder",
+      "url": "https://borsen.dk/nyheder/samfund/star-til-rekord-to-storfilm-omsaetter-for-milliarder",
+      "source": "Børsen",
+      "published_at": "2026-12-20T19:33:56Z",
+      "summary": "To af årets mest ventede film har i weekenden fået publikum til at strømme i biografen. Marvel-filmen “Avengers: Doomsday” og “Dune: Part Three” står tilsammen til en billetomsætning på 443 mio. dollar – svarende til knap 3,1 mia. kr. – i deres nordamerikanske premiereweekend.",
+      "category": "samfund"
+    },
+    {
+      "title": "“Andelsboligejerne har udsigt til et skattesmæk, der kan vare i årtier”",
+      "url": "https://borsen.dk/nyheder/opinion/andelsboligejerne-har-udsigt-til-et-skattesmaek-der-kan-vare-i-artier",
+      "source": "Børsen",
+      "published_at": "2026-12-20T18:10:25Z",
+      "summary": "Der er en ubehagelig overraskelse på vej til mange københavnske andelsboligejere, og den er indtil videre gået næsten ubemærket hen.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Ukraine udfører nye angreb mod Krim-broen",
+      "url": "https://borsen.dk/nyheder/udland/ukraine-udforer-nye-angreb-mod-krim-broen",
+      "source": "Børsen",
+      "published_at": "2026-12-20T17:09:07Z",
+      "summary": "I november angreb Ukraine den del af Krim-broen, hvor vejen løber. Søndag er skytset rettet mod jernbanedelen",
+      "category": "samfund"
+    },
+    {
+      "title": "“Hvorfor bygge en dyr it-platform, før vi kender behovet?”",
+      "url": "https://borsen.dk/nyheder/opinion/hvorfor-bygge-en-dyr-it-platform-for-vi-kender-behovet",
+      "source": "Børsen",
+      "published_at": "2026-12-20T17:00:00Z",
+      "summary": "Danmark er på vej til at etablere en ny national it-platform, der skal gøre det muligt for elkunder at dele vedvarende energi med hinanden. Det sker på baggrund af EU-krav, som blev foreslået i 2022.",
+      "category": "samfund"
+    },
     {
       "title": "Mindst én er dræbt af skud under Hizbollah-protest i Beirut",
       "url": "https://borsen.dk/nyheder/udland/mindst-en-er-draebt-af-skud-under-hizbollah-protest-i-beirut",
@@ -478,46 +518,6 @@
       "published_at": "2026-12-18T19:00:00Z",
       "summary": "I dansk erhvervsliv taler vi om effektivisering, produktivitet og det gode arbejdsliv som aldrig før. Men hvor kritisk forholder vi os egentlig til den måde, vi selv disponerer over deres arbejdstid?",
       "category": "økonomi"
-    },
-    {
-      "title": "Verisure bekræfter købstilbud fra kapitalfond",
-      "url": "https://borsen.dk/nyheder/virksomheder/verisure-bekraefter-kobstilbud-fra-kapitalfond",
-      "source": "Børsen",
-      "published_at": "2026-12-18T18:08:43Z",
-      "summary": "Det svenske alarmselskab Verisure bekræfter fredag at have modtaget et ikke bindende købstilbud fra kapitalfonden CVC. Det fremgår af en meddelelse til den svenske børs.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Kinesisk forsker bruger Open AI’s nye model til at finde svagheder i kryptering",
-      "url": "https://borsen.dk/nyheder/profinancialtimes/kinesisk-forsker-bruger-open-ais-nye-model-til-at-finde-svagheder-i-kryptering",
-      "source": "Børsen",
-      "published_at": "2026-12-18T18:00:00Z",
-      "summary": "Forsker siger, at han har brugt AI til at finde en teoretisk måde at angribe den elliptiske kurvekryptering, der ligger til grund for moderne digitale systemer",
-      "category": "teknik"
-    },
-    {
-      "title": "Aktiestatus i USA: Micron går mod strømmen i fortsat positivt marked",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/aktiestatus-i-usa-micron-gar-mod-strommen-i-fortsat-positivt-marked",
-      "source": "Børsen",
-      "published_at": "2026-12-18T17:17:54Z",
-      "summary": "Micron Technology går mod den ellers fortsættende optimisme omkring teknologiaktierne i USA fredag, hvor der er fremgang at spore for tredje handelsdag i træk.",
-      "category": "teknik"
-    },
-    {
-      "title": "Aktier i Europa: Plusserne voksede – alarmselskab til vejrs på opkøbsrygte",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/aktier-i-europa-plusserne-voksede-alarmselskab-til-vejrs-pa-opkobsrygte",
-      "source": "Børsen",
-      "published_at": "2026-12-18T17:09:52Z",
-      "summary": "Stigningerne voksede sig større på de europæiske børser ud på eftermiddagen fredag, hvor investorerne kunne glæde sig over fornyet vind i sejlene til de amerikanske aktier. Hovedindtrykket i Europa var hele fredagen positivt efter først torsdagens og senere fredagens massive kursstigninger i USA.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Briterne skal være enige om, hvornår børn må få en smartphone",
-      "url": "https://borsen.dk/nyheder/udland/briterne-skal-vaere-enige-om-hvornar-born-ma-fa-en-smartphone",
-      "source": "Børsen",
-      "published_at": "2026-12-18T17:00:00Z",
-      "summary": "Storbritanniens premierminister Andy Burnham vil “tage barndommen tilbage fra tech-giganterne”. Og det indebærer bl.a., at børn i grundskolens mindste klasser slet ikke bør eje en smartphone.",
-      "category": "teknik"
     },
     {
       "title": "Fire varetægtsfængslet for millionkup mod guldsmed",
