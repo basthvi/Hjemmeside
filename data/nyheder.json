@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:52:49Z",
+  "generated_at": "2026-12-20T16:42:45Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,134 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Mindst én er dræbt af skud under Hizbollah-protest i Beirut",
+      "url": "https://borsen.dk/nyheder/udland/mindst-en-er-draebt-af-skud-under-hizbollah-protest-i-beirut",
+      "source": "Børsen",
+      "published_at": "2026-12-20T16:03:44Z",
+      "summary": "I en tale advarer Hizbollah-leder om, at gruppens protester mod Libanons regering “ikke har nogen grænser”",
+      "category": "samfund"
+    },
+    {
+      "title": "Er din portefølje godt nok dækket ind? Her er eksperters tjekliste",
+      "url": "https://borsen.dk/nyheder/investor/er-din-portefolje-godt-nok-daekket-ind-her-er-eksperters-tjekliste",
+      "source": "Børsen",
+      "published_at": "2026-12-20T16:00:09Z",
+      "summary": "Hvilket aktieindeks skal du vælge? Bør du købe guld? Og hvor mange obligationer skal du have? Børsen har talt med eksperter om, hvordan man bedst diversificerer porteføljen på vej ind i et nyt investeringsår",
+      "category": "økonomi"
+    },
+    {
+      "title": "USA's militær dræber fire i bådangreb",
+      "url": "https://www.dr.dk/nyheder/seneste/usa-s-militaer-draeber-fire-i-baadangreb",
+      "source": "DR",
+      "published_at": "2026-12-20T14:27:09Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "“AI kan øge produktiviteten – og svække konkurrencekraften”",
+      "url": "https://borsen.dk/nyheder/opinion/ai-kan-oge-produktiviteten-og-svaekke-konkurrencekraften",
+      "source": "Børsen",
+      "published_at": "2026-12-20T14:15:37Z",
+      "summary": "Virksomheder investerer i AI for at øge produktiviteten og reducere omkostningerne. Men hvad nu, hvis produktivitetsgevinsterne realiseres på bekostning af den langsigtede værdiskabelse?",
+      "category": "teknik"
+    },
+    {
+      "title": "Storbritannien foretog over 3000 antiterror-anholdelser i 2025",
+      "url": "https://borsen.dk/nyheder/udland/storbritannien-foretog-over-3000-antiterror-anholdelser-i-2025",
+      "source": "Børsen",
+      "published_at": "2026-12-20T13:30:00Z",
+      "summary": "I EU-lande var der 486 anholdelser relateret til terrorbekæmpelse i 2025. I Storbritannien var der 3034",
+      "category": "samfund"
+    },
+    {
+      "title": "Stark-topchef: “Vi er blevet lidt for forelskede i fejl”",
+      "url": "https://borsen.dk/nyheder/opinion/stark-topchef-vi-er-blevet-lidt-for-forelskede-i-fejl",
+      "source": "Børsen",
+      "published_at": "2026-12-20T13:09:17Z",
+      "summary": "Inden året går på hæld, genudgiver Børsen en række udvalgte artikler fra 2026. Denne artikel blev oprindeligt bragt 5. november Hvad bliver mest undervurderet lige nu? Vi taler enormt meget om, hvad AI kan, hvilke opgaver teknologien kan løse, og hvilke job den forandrer.",
+      "category": "teknik"
+    },
+    {
+      "title": "Påkørt cyklist uden for livsfare",
+      "url": "https://www.dr.dk/nyheder/seneste/paakoert-cyklist-uden-livsfare",
+      "source": "DR",
+      "published_at": "2026-12-20T12:34:35Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Dagens prisoverblik: Tjek prisen på el, gas og brændstof",
+      "url": "https://borsen.dk/nyheder/generelt/dagens-prisoverblik-tjek-prisen-pa-el-gas-og-braendstof",
+      "source": "Børsen",
+      "published_at": "2026-12-20T12:23:35Z",
+      "summary": "På denne side kan du dag for dag følge med i, hvordan priserne på el, gas, benzin og diesel udvikler sig",
+      "category": "samfund"
+    },
+    {
+      "title": "Fra mancave uden køkken til familieliv ved stranden: Jens-Peter Brasks bolig-cv",
+      "url": "https://borsen.dk/nyheder/pleasure/fra-mancave-uden-kokken-til-familieliv-ved-stranden-jens-peter-brasks-bolig-cv",
+      "source": "Børsen",
+      "published_at": "2026-12-20T12:00:00Z",
+      "summary": "Kunstsamlerens mest spændende lejlighed var den, hvor han kunne køre sin Harley direkte ind, men nu sætter han mere pris på at have børnehaven 400 meter væk",
+      "category": "samfund"
+    },
+    {
+      "title": "Dansk rekord slået med 0,01 sekund",
+      "url": "https://www.dr.dk/nyheder/seneste/dansk-rekord-slaaet-med-0-01-sekund",
+      "source": "DR",
+      "published_at": "2026-12-20T11:59:44Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Fire ud af fem regioner er ramt af højt coronaniveau",
+      "url": "https://borsen.dk/nyheder/samfund/fire-ud-af-fem-regioner-er-ramt-af-hojt-coronaniveau",
+      "source": "Børsen",
+      "published_at": "2026-12-20T11:52:39Z",
+      "summary": "I fire ud af landets fem regioner er koncentrationen af coronavirus i spildevandet på et højt niveau. Det viser en undersøgelse fra Statens Serum Institut, skriver DR , og melder om stigende smitte og indlæggelser på grund af covid og influenza rundt om i Danmark. “Der er meget smitte derude.",
+      "category": "samfund"
+    },
+    {
+      "title": "Iran forbyder GTA 6",
+      "url": "https://www.dr.dk/nyheder/seneste/iran-forbyder-gta-6",
+      "source": "DR",
+      "published_at": "2026-12-20T11:26:46Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Blogindlæg: Pladsproblemerne i Datamuseum.dk",
+      "url": "https://www.version2.dk/holdning/pladsproblemerne-i-datamuseumdk",
+      "source": "Version2",
+      "published_at": "2026-12-20T11:11:49Z",
+      "summary": "Julefrokosten er overstået og det er tid til en personlig årsrapport om Datamuseum.dk og vores pladsproblemer.At mangle plads er et fundamentalt vilkår for museer, jeg har endnu aldrig hørt nogen i museumsverdenen klage over at have for meget plads. (Spatium non nobis satis est; quam ob rem museum sumus. ?)Da vi startede for over tyve år siden, stillede Ballerup Kommune en dejlig stor kælder til rådighed for os.",
+      "category": "samfund"
+    },
+    {
+      "title": "Overset pensionsgrænse kan koste dyrt: Tjek den før nytår",
+      "url": "https://borsen.dk/nyheder/okonomi/overset-pensionsgraense-kan-koste-dyrt-tjek-den-for-nytar",
+      "source": "Børsen",
+      "published_at": "2026-12-20T11:00:58Z",
+      "summary": "Indbetaler du mere end fradragsloftet for ratepension, kan du risikere dobbeltbeskatning. Rådgivningsleder anbefaler at reagere inden årets udgang",
+      "category": "samfund"
+    },
+    {
+      "title": "Efter ministerhøring: USA sortlister Megaspeeds indonesiske forretning og 46 andre selskaber",
+      "url": "https://borsen.dk/nyheder/udland/efter-ministerhoring-usa-sortlister-megaspeeds-indonesiske-forretning-og-46-andre-selskaber",
+      "source": "Børsen",
+      "published_at": "2026-12-20T10:15:00Z",
+      "summary": "Efter en høring af USA’s handelsminister Howard Lutnick har det amerikanske handelsministerium sortlistet Megaspeed Indonesia og 46 andre virksomheder af hensyn til national sikkerhed. Det oplyser ministeriet ifølge CNBC .",
+      "category": "økonomi"
+    },
+    {
+      "title": "“EU har fundet skytset frem til handelskonfrontation med Kina”",
+      "url": "https://borsen.dk/nyheder/opinion/eu-har-fundet-skytset-frem-til-handelskonfrontation-med-kina",
+      "source": "Børsen",
+      "published_at": "2026-12-20T10:00:00Z",
+      "summary": "Trods EU’s indgreb mod import af hybridbiler ventes Kinas handelsoverskud over for EU at vokse i det kommende år. Derfor er EU-Kommissionen nu kommet med tre nye forslag med fællesnavnet Diversify EU , der mere effektivt skal begrænse importen fra Kina.",
+      "category": "økonomi"
+    },
     {
       "title": "Andreas Mogensen advarer mod Nasas tilbagetog: Europa risikerer at blive tilskuer i rummet",
       "url": "https://borsen.dk/nyheder/samfund/andreas-mogensen-advarer-mod-nasas-tilbagetog-europa-risikerer-at-blive-tilskuer-i-rummet",
@@ -20,7 +148,7 @@
       "url": "https://borsen.dk/nyheder/politik/meningsmaling-konservative-er-over-dobbelt-sa-store-som-venstre",
       "source": "Børsen",
       "published_at": "2026-12-20T08:47:28Z",
-      "summary": "De Konservative ville få mere end dobbelt så mange stemmer som Venstre, hvis der var folketingsvalg i morgen. Det viser en ny meningsmåling, som Megafon har foretaget for TV 2 .",
+      "summary": "De Konservative ville få mere end dobbelt så mange stemmer som Venstre, hvis der var folketingsvalg i morgen. Det viser en ny meningsmåling, som Megafon har foretaget for TV2 .",
       "category": "samfund"
     },
     {
@@ -164,7 +292,7 @@
       "url": "https://borsen.dk/nyheder/virksomheder/novo-anlaegger-sag-mod-32-selskaber-for-kopier-af-storsaellert",
       "source": "Børsen",
       "published_at": "2026-12-19T14:34:21Z",
-      "summary": "Medicinselskabet Novo har anlagt en sag ved USA's internationale handelskommission (ITC) mod 32 selskaber. Sagen drejer sig om kopier af semaglutidprodukter, som aktørerne ifølge Novo enten importerer til USA, sælger til USA eller sælger i USA. Det oplyser Novo til Børsen.",
+      "summary": "Medicinselskabet Novo har anlagt en sag ved USA’s internationale handelskommission (ITC) mod 32 selskaber. Sagen drejer sig om kopier af semaglutidprodukter, som aktørerne ifølge Novo enten importerer til USA, sælger til USA eller sælger i USA. Det oplyser Novo til Børsen.",
       "category": "økonomi"
     },
     {
@@ -176,19 +304,11 @@
       "category": "samfund"
     },
     {
-      "title": "USA's regering går videre med milliardsalg af våben til Israel",
+      "title": "USA’s regering går videre med milliardsalg af våben til Israel",
       "url": "https://borsen.dk/nyheder/udland/usas-regering-gar-videre-med-milliardsalg-af-vaben-til-israel",
       "source": "Børsen",
       "published_at": "2026-12-19T12:49:11Z",
       "summary": "Demokrat fordømmer våbensalg til Israel. Imens siger embedsmand, at USA hjælper partnere med selvforsvar",
-      "category": "samfund"
-    },
-    {
-      "title": "Dagens prisoverblik: Tjek elprisen time for time",
-      "url": "https://borsen.dk/nyheder/generelt/dagens-prisoverblik-tjek-elprisen-time-for-time",
-      "source": "Børsen",
-      "published_at": "2026-12-19T12:16:35Z",
-      "summary": "På denne side kan du dag for dag følge med i, hvordan priserne på el, gas, benzin og diesel udvikler sig",
       "category": "samfund"
     },
     {
@@ -220,7 +340,7 @@
       "url": "https://borsen.dk/nyheder/generelt/novos-vaegttabspille-kommer-pa-markedet-i-danmark-hoj-eftersporgsel-ventes",
       "source": "Børsen",
       "published_at": "2026-12-19T10:48:12Z",
-      "summary": "Ud over lanceringen af Wegovy-pillen byder den kommende uge på det første møde mellem Donald Trump og Gadi Eisenkot, siden at Eisenkort afløste Benjamin Netanyahu som Israels premierminister",
+      "summary": "Ud over lanceringen af Wegovy-pillen byder den kommende uge på det første møde mellem Donald Trump og Gadi Eisenkot, siden Eisenkort afløste Benjamin Netanyahu som Israels premierminister",
       "category": "samfund"
     },
     {
@@ -259,7 +379,7 @@
       "title": "Efter syv år blev Birgitte Bonnesen frikendt – nu gør hun klar til et nyt liv",
       "url": "https://borsen.dk/nyheder/pleasure/efter-syv-ar-blev-birgitte-bonnesen-frikendt-nu-gor-hun-klar-til-et-nyt-liv",
       "source": "Børsen",
-      "published_at": "2026-12-19T08:01:49Z",
+      "published_at": "2026-12-19T08:00:17Z",
       "summary": "Birgitte Bonnesen var en af de højst placerede danskere i den internationale finansverden, da hun for syv år siden blev sigtet for bedrageri. For få måneder siden blev hun frikendt, og nu fortæller hun for første gang om forløbet",
       "category": "økonomi"
     },
@@ -408,60 +528,12 @@
       "category": "samfund"
     },
     {
-      "title": "Biomar idømt bøde på 119 mio. kr. i chilensk konkurrencesag",
-      "url": "https://borsen.dk/nyheder/virksomheder/biomar-idomt-bode-pa-119-mio-kr-i-chilensk-konkurrencesag",
-      "source": "Børsen",
-      "published_at": "2026-12-18T16:52:44Z",
-      "summary": "Biomar Chile er ved første instans blevet idømt en bøde på ca. 119 mio. kr. i en sag om påståede overtrædelser af konkurrencelovgivningen. Det oplyser Biomar og majoritetsaktionæren Schouw & Co. fredag i hver sin meddelelse. Sagen vedrører påståede overtrædelser i perioden 2004 til 2015.",
-      "category": "samfund"
-    },
-    {
-      "title": "Københavns mest julede plads har god smag",
-      "url": "https://borsen.dk/nyheder/pleasure/kobenhavns-mest-julede-plads-har-god-smag",
-      "source": "Børsen",
-      "published_at": "2026-12-18T16:40:00Z",
-      "summary": "Det er for sent at planlægge en julefrokost på en af de populære restauranter, men her er et alternativ, hvis du trænger til at markere højtiden med en god bid mad i julede omgivelser",
-      "category": "samfund"
-    },
-    {
-      "title": "Novo-aktien vender rundt – Demant stryger til tops i C25",
-      "url": "https://borsen.dk/nyheder/marketreports/novo-aktien-vender-rundt-demant-stryger-til-tops-i-c25",
-      "source": "Børsen",
-      "published_at": "2026-12-18T16:04:11Z",
-      "summary": "C25 lukker med en stigning på 0,16 pct. fredag",
-      "category": "økonomi"
-    },
-    {
       "title": "Teenagere dømt for voldtægt af mindreårige",
       "url": "https://www.dr.dk/nyheder/seneste/teenagere-doemt-voldtaegt-af-mindreaarige",
       "source": "DR",
       "published_at": "2026-12-18T15:59:08Z",
       "summary": "",
       "category": "samfund"
-    },
-    {
-      "title": "Techaktier er under pres – men én AI-aktie er steget 40 pct. på en måned",
-      "url": "https://borsen.dk/nyheder/investor/techaktier-er-under-pres-men-en-ai-aktie-er-steget-40-pct-pa-en-maned",
-      "source": "Børsen",
-      "published_at": "2026-12-18T15:45:00Z",
-      "summary": "Begejstringen for techaktier er kølnet, men alligevel er Anthropic steget kraftigt siden børsnoteringen og står samtidig foran en vigtig begivenhed. En investor ser potentiale i aktien",
-      "category": "økonomi"
-    },
-    {
-      "title": "Zelenskyj ser god chance for permanent våbenhvile med Rusland",
-      "url": "https://borsen.dk/nyheder/udland/zelenskyj-ser-god-chance-for-permanent-vabenhvile-med-rusland",
-      "source": "Børsen",
-      "published_at": "2026-12-18T15:40:55Z",
-      "summary": "Zelenskyj har talt med Trump om at forlænge tre våbenhviler på hver 48 timer, der gælder over jul og nytår",
-      "category": "samfund"
-    },
-    {
-      "title": "Novochef flytter Lilly-duel fra vægt til trapper",
-      "url": "https://borsen.dk/nyheder/virksomheder/novochef-flytter-lilly-duel-fra-vaegt-til-trapper",
-      "source": "Børsen",
-      "published_at": "2026-12-18T15:15:00Z",
-      "summary": "Med vægttabsmedicinen Glemway til 299 dollar vil Novo Nordisk udfordre Eli Lilly på pris i USA, da Novo har været underlegen på vægttab i en direkte duel. Novos medicinske direktør Filip Knop drejer fortællingen over mod patienternes fysiske formåen",
-      "category": "ledelse"
     },
     {
       "title": "Tre varetægtsfængslet for knivstikkeri i Nysted",
@@ -480,44 +552,12 @@
       "category": "samfund"
     },
     {
-      "title": "Aktieåbning i USA: Chipkæmpe dæmper købsappetitten",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/aktieabning-i-usa-chipkaempe-daemper-kobsappetitten",
-      "source": "Børsen",
-      "published_at": "2026-12-18T14:49:31Z",
-      "summary": "Der bliver pustet ud på Wall Street fra åbningen fredag oven på en solid spurt og massive kursstigninger i torsdagens handel.",
-      "category": "økonomi"
-    },
-    {
       "title": "Carlsberg sælger sin canadiske forretning",
       "url": "https://www.dr.dk/nyheder/seneste/carlsberg-saelger-sin-canadiske-forretning",
       "source": "DR",
       "published_at": "2026-12-18T14:13:16Z",
       "summary": "",
       "category": "samfund"
-    },
-    {
-      "title": "Japan opruster massivt: Vil øge forsvarsudgifter med 54 pct.",
-      "url": "https://borsen.dk/nyheder/udland/japan-opruster-massivt-vil-oge-forsvarsudgifter-med-54-pct",
-      "source": "Børsen",
-      "published_at": "2026-12-18T14:00:07Z",
-      "summary": "Forestil dig, at du har disse tre naboer: Kina, der spiller med musklerne. Rusland, der allerede har overfaldet og invaderet et naboland. Og Nordkorea, hvor diktator Kim Jong-un sender atomtrusler til højre og venstre. Det er virkeligheden for Japan.",
-      "category": "samfund"
-    },
-    {
-      "title": "Carlsberg sælger canadisk forretning for 483 mio. kr.",
-      "url": "https://borsen.dk/nyheder/virksomheder/carlsberg-saelger-canadisk-forretning-for-483-mio-kr",
-      "source": "Børsen",
-      "published_at": "2026-12-18T13:27:08Z",
-      "summary": "Carlsberg skiller sig af med sin forretning i Canada. Køberen er amerikanske Tilray Brands, som betaler 100 mio. canadiske dollar – eller ca. 483 mio. kr. – for Carlsberg Canada. Det fremgår af en meddelelse fra Tilray fredag eftermiddag.",
-      "category": "samfund"
-    },
-    {
-      "title": "Coloplast finder ny direktør til problembarn",
-      "url": "https://borsen.dk/nyheder/virksomheder/coloplast-finder-ny-direktor-til-problembarn",
-      "source": "Børsen",
-      "published_at": "2026-12-18T13:18:43Z",
-      "summary": "Coloplast har fundet en ny direktør til sit problemramte forretningsområde for sårpleje. Det er Prosun Niyogi, der starter hos den danske producent af medicinsk udstyr til februar. Han bliver samtidig en del af det øverste ledelsesteam, fremgår det af en meddelelse.",
-      "category": "ledelse"
     },
     {
       "title": "Eksperter vil se på muligt forbud mod AfD",
@@ -532,14 +572,6 @@
       "url": "https://www.dr.dk/nyheder/seneste/tortillabroed-tilbagekaldes-efter-fund-af-dyrelort",
       "source": "DR",
       "published_at": "2026-12-18T12:54:37Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Millionbøde til Realkredit Danmark",
-      "url": "https://www.dr.dk/nyheder/seneste/millionboede-til-realkredit-danmark",
-      "source": "DR",
-      "published_at": "2026-12-18T11:37:24Z",
       "summary": "",
       "category": "samfund"
     },
@@ -560,14 +592,6 @@
       "category": "samfund"
     },
     {
-      "title": "Fra januar koster det en 20'er ekstra at komme til lufthavnen",
-      "url": "https://www.dr.dk/nyheder/seneste/fra-januar-koster-det-en-20-er-ekstra-komme-til-lufthavnen",
-      "source": "DR",
-      "published_at": "2026-12-18T10:23:19Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "Volvo-spareplan møder hård kritik: »Det kan blive katastrofalt«",
       "url": "https://www.version2.dk/artikel/volvo-spareplan-moeder-haard-kritik-det-kan-blive-katastrofalt",
       "source": "Version2",
@@ -582,30 +606,6 @@
       "published_at": "2026-12-18T09:07:32Z",
       "summary": "Brillerne gør det nemt at tage billeder og optage videoer af mennesker uden deres viden. Nu vil Datatilsynet i Sverige undersøge muligheden for et forbud i blandt andet skoler, sundhedssektoren og den offentlige transport.",
       "category": "samfund"
-    },
-    {
-      "title": "Udenlandske ænder ompakket og solgt som danske",
-      "url": "https://www.dr.dk/nyheder/seneste/udenlandske-aender-ompakket-og-solgt-som-danske",
-      "source": "DR",
-      "published_at": "2026-12-18T08:47:57Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Første gang i 72 år: Flere mennesker fraflytter USA end indvandrer",
-      "url": "https://www.dr.dk/nyheder/seneste/foerste-gang-i-72-aar-flere-mennesker-fraflytter-usa-end-indvandrer",
-      "source": "DR",
-      "published_at": "2026-12-18T05:53:31Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Kæmpe plan til 94 mia. kroner skal udbygge elnettet: Her er projekterne i fokus",
-      "url": "https://www.version2.dk/artikel/kaempe-plan-til-94-mia-kroner-skal-udbygge-elnettet-her-er-projekterne-i-fokus",
-      "source": "Version2",
-      "published_at": "2026-12-17T13:01:07Z",
-      "summary": "Energinet vil fremtidssikre elnettet med 14 store transmissionsprojekter, som vil tage årevis at opføre. Det vil i så fald kræve en investering tæt på 100 milliarder kroner.",
-      "category": "økonomi"
     }
   ]
 }
