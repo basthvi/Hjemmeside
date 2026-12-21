@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:00:42Z",
+  "generated_at": "2026-12-21T03:42:36Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,14 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "For et år siden jublede de. Denne gang blev J.D. Vance mødt af buh-råb på sin hjemmebane",
+      "url": "https://borsen.dk/nyheder/udland/for-et-ar-siden-jublede-de-denne-gang-blev-jd-vance-modt-af-buh-rab-pa-sin-hjemmebane",
+      "source": "Børsen",
+      "published_at": "2026-12-20T23:01:25Z",
+      "summary": "Lørdag skulle J.D. Vance holde en tale for Maga-bevægelsens unge vælgere. Det gik ikke som forventet",
+      "category": "samfund"
+    },
     {
       "title": "Novo får kritik for kampagne om tjek af fædre i fodboldklubber",
       "url": "https://borsen.dk/nyheder/virksomheder/novo-far-kritik-for-kampagne-om-tjek-af-faedre-i-fodboldklubber",
@@ -510,14 +518,6 @@
       "published_at": "2026-12-18T19:03:11Z",
       "summary": "",
       "category": "samfund"
-    },
-    {
-      "title": "“Erhvervslivet overser sit eget produktivitetsproblem”",
-      "url": "https://borsen.dk/nyheder/opinion/erhvervslivet-overser-sit-eget-produktivitetsproblem",
-      "source": "Børsen",
-      "published_at": "2026-12-18T19:00:00Z",
-      "summary": "I dansk erhvervsliv taler vi om effektivisering, produktivitet og det gode arbejdsliv som aldrig før. Men hvor kritisk forholder vi os egentlig til den måde, vi selv disponerer over deres arbejdstid?",
-      "category": "økonomi"
     },
     {
       "title": "Fire varetægtsfængslet for millionkup mod guldsmed",
