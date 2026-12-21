@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:42:36Z",
+  "generated_at": "2026-12-21T11:27:43Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -8,8 +8,264 @@
   "source_errors": [],
   "items": [
     {
-      "title": "For et år siden jublede de. Denne gang blev J.D. Vance mødt af buh-råb på sin hjemmebane",
-      "url": "https://borsen.dk/nyheder/udland/for-et-ar-siden-jublede-de-denne-gang-blev-jd-vance-modt-af-buh-rab-pa-sin-hjemmebane",
+      "title": "Serbisk eks-premierminister er anholdt i sag om korruption",
+      "url": "https://www.dr.dk/nyheder/seneste/serbisk-eks-premierminister-er-anholdt-i-sag-om-korruption",
+      "source": "DR",
+      "published_at": "2026-12-21T11:17:03Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Eksport pludselig 36-doblet: Mistanke om chipsmugleri gennem Danmark",
+      "url": "https://borsen.dk/nyheder/virksomheder/eksport-pludselig-36-doblet-mistanke-om-chipsmugleri-gennem-danmark",
+      "source": "Børsen",
+      "published_at": "2026-12-21T11:02:50Z",
+      "summary": "Danmarks eksport af elektroniske computerkomponenter til Hongkong er 36-doblet på ét år. Ifølge eksperter tyder det på, at Danmark bliver brugt som kanal til at omgå USA's eksportrestriktioner på avancerede chip til Kina",
+      "category": "økonomi"
+    },
+    {
+      "title": "Ukraine: Krim-bro er nu ubrugelig",
+      "url": "https://borsen.dk/nyheder/udland/ukraine-krim-bro-er-nu-ubrugelig",
+      "source": "Børsen",
+      "published_at": "2026-12-21T10:41:56Z",
+      "summary": "For en måned siden lykkedes Ukraine med at totalsmadre Krimbroens ene spænd, der bruges til vejtransport mellem den annekterede Krimhalvø og Rusland. Nu forsøger det ukrainske militær at hamre det sidste søm i kisten ved også at sende broens andet spænd, der er en jernbanebro, helt ud af kraft.",
+      "category": "samfund"
+    },
+    {
+      "title": "Ebola truer megaby med 17 mio. indbyggere",
+      "url": "https://borsen.dk/nyheder/udland/ebola-truer-megaby-med-17-mio-indbyggere",
+      "source": "Børsen",
+      "published_at": "2026-12-21T10:21:57Z",
+      "summary": "Det, der aldrig er sket før, og som har været beskrevet som et mareridtsscenarie i årevis, er tæt på at ske nu. Den superdødelige sygdom Ebola nærmer sig hovedstaden i Congo, Kinshasa, der har 17 mio. indbyggere. Det skriver The New York Times .",
+      "category": "samfund"
+    },
+    {
+      "title": "Derfor skiller Novo-topchefens Rolex sig ud",
+      "url": "https://borsen.dk/nyheder/pleasure/derfor-skiller-novo-topchefens-rolex-sig-ud",
+      "source": "Børsen",
+      "published_at": "2026-12-21T10:09:05Z",
+      "summary": "Topdirektører er ofte private, men deres ure er sværere at skjule. Vi har zoomet ind og fundet alt fra kontroversielle Rolex til modeller, der på brugtmarkedet nærmer sig 1 mio. kr.",
+      "category": "ledelse"
+    },
+    {
+      "title": "Største jobtab siden 2021: Økonomer tror på “drillenisse”",
+      "url": "https://borsen.dk/nyheder/okonomi/storste-jobtab-siden-2021-okonomer-tror-pa-drillenisse",
+      "source": "Børsen",
+      "published_at": "2026-12-21T09:46:49Z",
+      "summary": "Antallet af beskæftigede i Danmark faldt markant i oktober, hvor særligt arbejdsstyrken i industrien faldt. Der er dog ikke grund til bekymring, siger flere økonomer",
+      "category": "samfund"
+    },
+    {
+      "title": "Efter skandaler: Pave Leo kommer med opfordring til kardinaler",
+      "url": "https://www.dr.dk/nyheder/seneste/efter-skandaler-pave-leo-kommer-med-opfordring-til-kardinaler",
+      "source": "DR",
+      "published_at": "2026-12-21T09:34:13Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Theta sender data til USA: »Jeg troede, de ville køre mere europæisk«",
+      "url": "https://www.version2.dk/artikel/theta-sender-data-til-usa-jeg-troede-de-ville-koere-mere-europaeisk",
+      "source": "Version2",
+      "published_at": "2026-12-21T09:18:05Z",
+      "summary": "Theta kører flere af platformens tjenester gennem USA, viser en gennemgang. Om et halvt år vil Theta være 'næsten fri' for amerikanske tjenester. Men der er udfordringer.",
+      "category": "samfund"
+    },
+    {
+      "title": "Advokater får mere i løn og arbejder mindre – se, hvad de tjener",
+      "url": "https://borsen.dk/nyheder/virksomheder/advokater-far-mere-i-lon-og-arbejder-mindre-se-hvad-de-tjener",
+      "source": "Børsen",
+      "published_at": "2026-12-21T09:06:44Z",
+      "summary": "Lønningerne på landets advokatkontorer er steget med 5 pct. på et år. Samtidig er arbejdsugen for fuldmægtige i de store advokathuse blevet fem timer kortere siden 2015.",
+      "category": "samfund"
+    },
+    {
+      "title": "Fire ud af fem andelsboliger i København sælges uden om det åbne marked",
+      "url": "https://borsen.dk/nyheder/finans/fire-ud-af-fem-andelsboliger-i-kobenhavn-saelges-uden-om-det-abne-marked",
+      "source": "Børsen",
+      "published_at": "2026-12-21T08:58:20Z",
+      "summary": "Det kan være svært at få fingrene i en andelsbolig i København, hvis man ikke har familie eller bekendte på andelsboligmarkedet.",
+      "category": "samfund"
+    },
+    {
+      "title": "Et opkald fra Trump ryster USA’s selvopfattelse",
+      "url": "https://borsen.dk/nyheder/perspektiv/et-opkald-fra-trump-ryster-usas-selvopfattelse",
+      "source": "Børsen",
+      "published_at": "2026-12-21T08:56:47Z",
+      "summary": "Artiklens hovedpointer Historisk har USA været kapitalismens og de frie markedskræfters højborg, men er noget fundamentalt ved at ændre sig i verdens vigtigste økonomi?",
+      "category": "økonomi"
+    },
+    {
+      "title": "“Advarsel! Fire gange 100 kr. er stadig 400 kr.”",
+      "url": "https://borsen.dk/nyheder/opinion/advarsel-fire-gange-100-kr-er-stadig-400-kr",
+      "source": "Børsen",
+      "published_at": "2026-12-21T08:41:47Z",
+      "summary": "Da jeg forleden var i gang med julegaveindkøb online, stødte jeg på en interessant sætning: “Advarsel! Det koster penge at låne penge”, stod der ved siden af muligheden for købsfinansiering. Siden er jeg stødt på lignende advarsler andetsteds.",
+      "category": "samfund"
+    },
+    {
+      "title": "Genmab får tårnhøjt kursmål: Her er aktierne i fokus",
+      "url": "https://borsen.dk/nyheder/marketreports/genmab-far-tarnhojt-kursmal-her-er-aktierne-i-fokus",
+      "source": "Børsen",
+      "published_at": "2026-12-21T08:10:20Z",
+      "summary": "Mandagens handel er blevet sat i gang på Københavns Fondsbørs, hvor C25-indekset svæver omkring nulpunktet med en stigning på 0,06 pct. Her er fire aktier i fokus: Genmab: +0,52 pct. Genmab har fået løftet kursmålet markant af den amerikanske investeringsbank Leerink.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Mette Frederiksen chokerede topchefer på lukket møde",
+      "url": "https://borsen.dk/nyheder/opinion/mette-frederiksen-chokerede-topchefer-pa-lukket-mode",
+      "source": "Børsen",
+      "published_at": "2026-12-21T08:01:37Z",
+      "summary": "Der var lagt op til et eksklusivt og oplysende netværksevent, da en del af Socialdemokratiets pengemænd mødtes første fredag i december. Kredsen af deltagere kom fra partiets egen erhvervsklub, og softwarevirksomheden Systematic lagde hus til på Nørrevoldgade i København.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Forsikringskæmpe registrerer markant færre vandskader i 2026",
+      "url": "https://borsen.dk/nyheder/finans/forsikringskaempe-registrerer-markant-faerre-vandskader-i-2026",
+      "source": "Børsen",
+      "published_at": "2026-12-21T07:52:56Z",
+      "summary": "Antallet af vandskader hos danske boligejere er faldet markant i 2026. Det viser tal fra forsikringsselskabet Alm. Brand. I årets første 11 måneder har forsikringsselskabet registreret 1173 skader som følge af skybrud, indtrængende vand eller kloakvand.",
+      "category": "samfund"
+    },
+    {
+      "title": "Forbrugertilliden er i fremgang, men stadig i minus",
+      "url": "https://www.dr.dk/nyheder/seneste/forbrugertilliden-er-i-fremgang-men-stadig-i-minus",
+      "source": "DR",
+      "published_at": "2026-12-21T07:51:47Z",
+      "summary": "",
+      "category": "økonomi"
+    },
+    {
+      "title": "Teenageres varetægtsfængsling i Hadsten-sag forlænges",
+      "url": "https://www.dr.dk/nyheder/seneste/teenageres-varetaegtsfaengsling-i-hadsten-sag-forlaenges",
+      "source": "DR",
+      "published_at": "2026-12-21T07:45:01Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Wegovy-pillen er her: Læger mærker høj efterspørgsel",
+      "url": "https://borsen.dk/nyheder/virksomheder/wegovy-pillen-er-her-laeger-maerker-hoj-eftersporgsel",
+      "source": "Børsen",
+      "published_at": "2026-12-21T07:21:03Z",
+      "summary": "Novos vægttabspille kan fra i dag købes i Danmark. Læger venter markant efterspørgsel, men ser prisen som en barriere",
+      "category": "samfund"
+    },
+    {
+      "title": "Lille fald i beskæftigelsen",
+      "url": "https://borsen.dk/nyheder/okonomi/lille-fald-i-beskaeftigelsen",
+      "source": "Børsen",
+      "published_at": "2026-12-21T07:19:22Z",
+      "summary": "Efter at have haft retning opad de seneste mange måneder, faldt beskæftigelsen i oktober. Danmarks Statistik er nået frem til, at der i oktober var 3.093.100 personer med lønmodtagerjob, når man korrigerer for sæson. Det er 1100 færre end måneden før.",
+      "category": "samfund"
+    },
+    {
+      "title": "Holdkammerat hylder NHL-dansker efter debut",
+      "url": "https://www.dr.dk/nyheder/seneste/holdkammerat-hylder-nhl-dansker-efter-debut",
+      "source": "DR",
+      "published_at": "2026-12-21T07:17:47Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Dansk forbrugertillid sundede sig lidt i december",
+      "url": "https://borsen.dk/nyheder/okonomi/dansk-forbrugertillid-sundede-sig-lidt-i-december",
+      "source": "Børsen",
+      "published_at": "2026-12-21T07:17:19Z",
+      "summary": "Den danske forbrugertillid lysnede lidt i december. Overordnet blev forbrugertilliden forbedret til minus 17,2 fra minus 19,3 måneden før. Det fremgår af tal fra Danmarks Statistik.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Beskæftigelsen faldt en smule i oktober",
+      "url": "https://www.dr.dk/nyheder/seneste/beskaeftigelsen-faldt-en-smule-i-oktober",
+      "source": "DR",
+      "published_at": "2026-12-21T07:10:55Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Techaktier genfinder formen: Sådan bliver handelsdagen",
+      "url": "https://borsen.dk/nyheder/markedsberetninger/techaktier-genfinder-formen-sadan-bliver-handelsdagen",
+      "source": "Børsen",
+      "published_at": "2026-12-21T07:10:32Z",
+      "summary": "Efter en stærk afslutning på den forgangne uges handel på de amerikanske børser ser den positive investorstemning ud til at forplante sig i mandagens handel. Mandag morgen stiger futures for S&P 500- og Nasdaq-indekset hhv. 0,25 pct. og 0,54 pct., mens futures for DAX-indekset stiger 0,17 pct.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Skuespiller Lance Henriksen er død",
+      "url": "https://www.dr.dk/nyheder/seneste/skuespiller-lance-henriksen-er-doed",
+      "source": "DR",
+      "published_at": "2026-12-21T06:49:42Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "“Konkurserne holder ikke juleferie: Nye skadetal giver grund til bekymring”",
+      "url": "https://borsen.dk/nyheder/opinion/konkurserne-holder-ikke-juleferie-nye-skadetal-giver-grund-til-bekymring",
+      "source": "Børsen",
+      "published_at": "2026-12-21T06:24:32Z",
+      "summary": "Når kalenderen rammer december, begynder mange virksomheder naturligt at rette blikket mod det nye år. Budgetterne er lagt, juleferien nærmer sig, og der er en tendens til at tænke, at julefreden også har sænket sig over erhvervslivet.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Flettede julehjerter – og hvorfor det kan betale sig at bage sådan en besværlig småkage",
+      "url": "https://borsen.dk/nyheder/pleasure/flettede-julehjerter-og-hvorfor-det-kan-betale-sig-at-bage-sadan-en-besvaerlig-smakage",
+      "source": "Børsen",
+      "published_at": "2026-12-21T06:06:19Z",
+      "summary": "Flettede julehjerter er ekstra besværlige at lave, og derfor en oplagt julegaveidé siger Mika Wulf om denne opskrift",
+      "category": "samfund"
+    },
+    {
+      "title": "Politi: Personpåkørsel på banegård skyldtes ulykke",
+      "url": "https://www.dr.dk/nyheder/seneste/politi-personpaakoersel-paa-banegaard-skyldtes-ulykke",
+      "source": "DR",
+      "published_at": "2026-12-21T05:56:41Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Aktier i Asien: Stiger i kølvandet på positiv fredag i USA",
+      "url": "https://borsen.dk/nyheder/markedsberetninger/aktier-i-asien-stiger-i-kolvandet-pa-positiv-fredag-i-usa",
+      "source": "Børsen",
+      "published_at": "2026-12-21T05:40:22Z",
+      "summary": "De asiatiske aktier ligger mandag morgen højere i kølvandet af fredagens pæne stigning på det amerikanske marked. Fornyet tro på teknologiaktier er baggrunden.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Avengers-film slår rekord for billetsalg i USA og Canada",
+      "url": "https://borsen.dk/nyheder/udland/avengers-film-slar-rekord-for-billetsalg-i-usa-og-canada",
+      "source": "Børsen",
+      "published_at": "2026-12-21T05:30:59Z",
+      "summary": "Superheltefilmen “Avengers: Doomsday” har i weekenden sat rekord for billetsalget i biograferne i Nordamerika med en omsætning på 365 mio. dollar – godt 2,6 mia. kr. Det viser estimater fra Walt Disney. Filmen har dermed vippet “Spider-Man: Brand New Day” af tronen.",
+      "category": "samfund"
+    },
+    {
+      "title": "Zelenskyj: Rusland angreb energianlæg 180 gange på en uge",
+      "url": "https://borsen.dk/nyheder/udland/zelenskyj-rusland-angreb-energianlaeg-180-gange-pa-en-uge",
+      "source": "Børsen",
+      "published_at": "2026-12-21T05:20:42Z",
+      "summary": "Manglende strøm og varme som følge af Ruslands angreb rammer i høj grad civile ukrainere i vinterkulden",
+      "category": "samfund"
+    },
+    {
+      "title": "Region Østdanmark får to akutnumre",
+      "url": "https://www.dr.dk/nyheder/seneste/region-oestdanmark-faar-akutnumre",
+      "source": "DR",
+      "published_at": "2026-12-21T05:17:58Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "PFA fjerner liste over bandlyste selskaber",
+      "url": "https://borsen.dk/nyheder/finans/pfa-fjerner-liste-over-bandlyste-selskaber",
+      "source": "Børsen",
+      "published_at": "2026-12-21T05:00:00Z",
+      "summary": "I modsætning til konkurrenterne fortæller PFA ikke længere, hvilke virksomheder pensionsselskabet har sendt i skammekrogen",
+      "category": "økonomi"
+    },
+    {
+      "title": "Før blev han hyldet: Denne gang blev J.D. Vance buhet på hjemmebane",
+      "url": "https://borsen.dk/nyheder/udland/for-blev-han-hyldet-denne-gang-blev-jd-vance-buhet-pa-hjemmebane",
       "source": "Børsen",
       "published_at": "2026-12-20T23:01:25Z",
       "summary": "Lørdag skulle J.D. Vance holde en tale for Maga-bevægelsens unge vælgere. Det gik ikke som forventet",
@@ -28,7 +284,7 @@
       "url": "https://borsen.dk/nyheder/samfund/star-til-rekord-to-storfilm-omsaetter-for-milliarder",
       "source": "Børsen",
       "published_at": "2026-12-20T19:33:56Z",
-      "summary": "To af årets mest ventede film har i weekenden fået publikum til at strømme i biografen. Marvel-filmen “Avengers: Doomsday” og “Dune: Part Three” står tilsammen til en billetomsætning på 443 mio. dollar – svarende til knap 3,1 mia. kr. – i deres nordamerikanske premiereweekend.",
+      "summary": "Et nyt makkerpar har sat sig på tronen i Hollywood. “Avengers: Doomsday” og “Dune: Part Three” er nu det filmpar, der har solgt billetter for flest penge i deres nordamerikanske premiereweekend",
       "category": "samfund"
     },
     {
@@ -296,107 +552,11 @@
       "category": "samfund"
     },
     {
-      "title": "Historisk oprustning åbner milliardmarked for danske entreprenører",
-      "url": "https://borsen.dk/nyheder/virksomheder/historisk-oprustning-abner-milliardmarked-for-danske-entreprenorer",
-      "source": "Børsen",
-      "published_at": "2026-12-19T17:49:26Z",
-      "summary": "Den samlede aktivitet inden for forsvarsrelaterede opgaver er i kraftig vækst, og bygge- og anlægssektoren tager sin bid af kagen – “Vores virksomheder er klar,” siger branchedirektør i DI Byggeri",
-      "category": "økonomi"
-    },
-    {
-      "title": "“Anthropics uvirkelige virkelighed løfter barren for innovation”",
-      "url": "https://borsen.dk/nyheder/opinion/anthropics-uvirkelige-virkelighed-lofter-barren-for-innovation",
-      "source": "Børsen",
-      "published_at": "2026-12-19T16:00:00Z",
-      "summary": "Hos Anthropic udvikler medarbejderne AI-agenter, der overtager deres egne arbejdsopgaver. Det stiller traditionelle virksomheder over for en vanskelig ledelsesopgave: Hvordan skaber man incitamenter til at automatisere sit eget arbejde?",
-      "category": "ledelse"
-    },
-    {
       "title": "Milliarddyrt dansk James Bond-spil får en efterfølger",
       "url": "https://www.dr.dk/nyheder/seneste/milliarddyrt-dansk-james-bond-spil-faar-en-efterfoelger",
       "source": "DR",
       "published_at": "2026-12-19T15:38:20Z",
       "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Folketinget vedtager åbenhed som fast praksis i krigsudredninger",
-      "url": "https://borsen.dk/nyheder/politik/folketinget-vedtager-abenhed-som-fast-praksis-i-krigsudredninger",
-      "source": "Børsen",
-      "published_at": "2026-12-19T15:22:01Z",
-      "summary": "Mulighed for anonymitet droppes ikke kun i Afghanistan-udredning, men i alle fremtidige krigsudredninger",
-      "category": "samfund"
-    },
-    {
-      "title": "Borgmesteren fra Cannes vil vende op og ned på Frankrig",
-      "url": "https://borsen.dk/nyheder/portraet/borgmesteren-fra-cannes-vil-vende-op-og-ned-pa-frankrig",
-      "source": "Børsen",
-      "published_at": "2026-12-19T15:00:56Z",
-      "summary": "David Lisnard er stormet frem i de franske meningsmålinger med løfter om skattelettelser og offentlige besparelser i milliardklassen. Nu udfordrer han Marine Le Pen i kampen om præsidentposten",
-      "category": "økonomi"
-    },
-    {
-      "title": "Novo anlægger sag mod 32 selskaber for kopier af storsællert",
-      "url": "https://borsen.dk/nyheder/virksomheder/novo-anlaegger-sag-mod-32-selskaber-for-kopier-af-storsaellert",
-      "source": "Børsen",
-      "published_at": "2026-12-19T14:34:21Z",
-      "summary": "Medicinselskabet Novo har anlagt en sag ved USA’s internationale handelskommission (ITC) mod 32 selskaber. Sagen drejer sig om kopier af semaglutidprodukter, som aktørerne ifølge Novo enten importerer til USA, sælger til USA eller sælger i USA. Det oplyser Novo til Børsen.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Førerløse lastbiler vinder frem i USA: Ekspert ser store gevinster for transportsektoren",
-      "url": "https://borsen.dk/nyheder/virksomheder/forerlose-lastbiler-vinder-frem-i-usa-ekspert-ser-store-gevinster-for-transportsektoren",
-      "source": "Børsen",
-      "published_at": "2026-12-19T13:00:00Z",
-      "summary": "Selvkørende lastbiler er ikke længere et obskurt fremtidsscenarie, men en realitet på de amerikanske motorveje. Ekspert ser udviklingen som et stort gennembrud, der kan påvirke lønomkostninger, chaufførmangel og en effektivisering af køretiden",
-      "category": "samfund"
-    },
-    {
-      "title": "USA’s regering går videre med milliardsalg af våben til Israel",
-      "url": "https://borsen.dk/nyheder/udland/usas-regering-gar-videre-med-milliardsalg-af-vaben-til-israel",
-      "source": "Børsen",
-      "published_at": "2026-12-19T12:49:11Z",
-      "summary": "Demokrat fordømmer våbensalg til Israel. Imens siger embedsmand, at USA hjælper partnere med selvforsvar",
-      "category": "samfund"
-    },
-    {
-      "title": "Han er en af de mest efterspurgte i sit fag – barsk barndom er hans styrke",
-      "url": "https://borsen.dk/nyheder/pleasure/han-er-en-af-de-mest-efterspurgte-i-sit-fag-barsk-barndom-er-hans-styrke",
-      "source": "Børsen",
-      "published_at": "2026-12-19T12:00:00Z",
-      "summary": "Rasmus Weng Karlsen har med sin særlige stil fotograferet sig ind i den internationale modebranches absolutte top. En succes, som står i stærk kontrast til en barndom præget af Tourettes syndrom, medicinering og institutionsophold",
-      "category": "samfund"
-    },
-    {
-      "title": "Hvor bliver AI-gevinsterne af? Det kigger tunge investorer efter nu",
-      "url": "https://borsen.dk/nyheder/investor/hvor-bliver-ai-gevinsterne-af-det-kigger-tunge-investorer-efter-nu",
-      "source": "Børsen",
-      "published_at": "2026-12-19T11:00:00Z",
-      "summary": "AI har endnu ikke overbevist markedet om, at det kan kaste produktivitetsgevinster af sig. Undersøgelse blandt tunge investorer viser, at en tredjedel frygter, at boblen springer i 2027. Strateger fortæller, hvad de vil have beviser på, for at tålmodigheden ikke slipper op",
-      "category": "teknik"
-    },
-    {
-      "title": "Fabrik hos fransk forsvars- og luftfartsselskab i brand",
-      "url": "https://borsen.dk/nyheder/udland/fabrik-hos-fransk-forsvars-og-luftfartsselskab-i-brand",
-      "source": "Børsen",
-      "published_at": "2026-12-19T10:52:54Z",
-      "summary": "Årsag til brand ved fransk selskab kendes ikke. Fire personer involveret i slukning fik lettere skader",
-      "category": "samfund"
-    },
-    {
-      "title": "Novos vægttabspille kommer på markedet i Danmark – høj efterspørgsel ventes",
-      "url": "https://borsen.dk/nyheder/generelt/novos-vaegttabspille-kommer-pa-markedet-i-danmark-hoj-eftersporgsel-ventes",
-      "source": "Børsen",
-      "published_at": "2026-12-19T10:48:12Z",
-      "summary": "Ud over lanceringen af Wegovy-pillen byder den kommende uge på det første møde mellem Donald Trump og Gadi Eisenkot, siden Eisenkort afløste Benjamin Netanyahu som Israels premierminister",
-      "category": "samfund"
-    },
-    {
-      "title": "Ole Troelsø har testet syv juleøl – to af dem skal med til julemiddagen",
-      "url": "https://borsen.dk/nyheder/pleasure/ole-troelso-har-testet-syv-juleol-to-af-dem-skal-med-til-julemiddagen",
-      "source": "Børsen",
-      "published_at": "2026-12-19T10:00:12Z",
-      "summary": "Juleøl kan være mange ting. Der er et væld at vælge imellem. Her er syv vidt forskellige anbefalinger fra let allround-øl til de mere ekstreme",
       "category": "samfund"
     },
     {
@@ -406,62 +566,6 @@
       "published_at": "2026-12-19T09:33:57Z",
       "summary": "",
       "category": "samfund"
-    },
-    {
-      "title": "“Arveafgift forvanskes til arverabat”",
-      "url": "https://borsen.dk/nyheder/opinion/arveafgift-forvanskes-til-arverabat",
-      "source": "Børsen",
-      "published_at": "2026-12-19T09:30:00Z",
-      "summary": "Når HHX-elev Mads Christian Bjerg Thiede her i avisen opremser de muligheder, der er for at afvikle en arveafgift over årtier, overser han – og formentlig også de økonomiske vismænd og Skatteministeriet, som han henviser til – den principielle urimelighed, som ligger i at beskatte allerede…",
-      "category": "økonomi"
-    },
-    {
-      "title": "Firmajulegaven er blevet en millionforretning – og en forventning",
-      "url": "https://borsen.dk/nyheder/okonomi/firmajulegaven-er-blevet-en-millionforretning-og-en-forventning",
-      "source": "Børsen",
-      "published_at": "2026-12-19T09:00:00Z",
-      "summary": "Firmajulegaven er blevet både mere udbredt og tilsyneladende mere værdifuld. Men selvom dens betydning for medarbejderne ifølge en arbejdsmarkedsforsker er begrænset, kan virksomhederne have svært ved at bryde med traditionen",
-      "category": "økonomi"
-    },
-    {
-      "title": "Efter syv år blev Birgitte Bonnesen frikendt – nu gør hun klar til et nyt liv",
-      "url": "https://borsen.dk/nyheder/pleasure/efter-syv-ar-blev-birgitte-bonnesen-frikendt-nu-gor-hun-klar-til-et-nyt-liv",
-      "source": "Børsen",
-      "published_at": "2026-12-19T08:00:17Z",
-      "summary": "Birgitte Bonnesen var en af de højst placerede danskere i den internationale finansverden, da hun for syv år siden blev sigtet for bedrageri. For få måneder siden blev hun frikendt, og nu fortæller hun for første gang om forløbet",
-      "category": "økonomi"
-    },
-    {
-      "title": "Soldat kendt skyldig i bedrageri efter væddemål om Maduro",
-      "url": "https://borsen.dk/nyheder/udland/soldat-kendt-skyldig-i-bedrageri-efter-vaeddemal-om-maduro",
-      "source": "Børsen",
-      "published_at": "2026-12-19T06:54:57Z",
-      "summary": "Soldat, der var med til at gennemføre Maduro-operation, tjente 400.000 dollar på at satse penge på afsættelse",
-      "category": "samfund"
-    },
-    {
-      "title": "Trump: Der vil ske noget dramatisk i Cuba inden for to år",
-      "url": "https://borsen.dk/nyheder/udland/trump-der-vil-ske-noget-dramatisk-i-cuba-inden-for-to-ar",
-      "source": "Børsen",
-      "published_at": "2026-12-19T06:50:11Z",
-      "summary": "USA's præsident siger, at der er nogen, som kommer til at falde, da han bliver spurgt ind til Cuba",
-      "category": "samfund"
-    },
-    {
-      "title": "Bankansatte sidder i saksen ved mistænkelige handler – ny dom kan lette tågen",
-      "url": "https://borsen.dk/nyheder/finans/bankansatte-sidder-i-saksen-ved-mistaenkelige-handler-ny-dom-kan-lette-tagen",
-      "source": "Børsen",
-      "published_at": "2026-12-19T06:00:00Z",
-      "summary": "I flere år har en førende ekspert i børsret kritiseret, hvordan Finanstilsynet anbefaler banker at håndtere mistænkelige ordrer fra kunder. Nu har EU’s øverste domstol behandlet emnet",
-      "category": "økonomi"
-    },
-    {
-      "title": "Tunge investorer vil købe aktier i vækstmarkederne – bør du følge efter?",
-      "url": "https://borsen.dk/nyheder/investor/tunge-investorer-vil-kobe-aktier-i-vaekstmarkederne-bor-du-folge-efter",
-      "source": "Børsen",
-      "published_at": "2026-12-19T05:00:00Z",
-      "summary": "Professionelle investorer søger mod Emerging Markets i jagten på attraktive priser. Særligt ét sted spås at blive en ny højdespringer",
-      "category": "økonomi"
     },
     {
       "title": "Cyklist i kritisk tilstand efter påkørsel i Aarhus",
@@ -477,134 +581,6 @@
       "source": "DR",
       "published_at": "2026-12-18T23:08:15Z",
       "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Mangione får 35,5 års fængsel for drab på forsikringsboss",
-      "url": "https://borsen.dk/nyheder/udland/mangione-far-355-ars-faengsel-for-drab-pa-forsikringsboss",
-      "source": "Børsen",
-      "published_at": "2026-12-18T22:07:09Z",
-      "summary": "Luigi Mangione idømmes 35 år og fem måneders fængsel ved en føderal domstol i New York for at have skudt og dræbt forsikringschefen Brian Thompson. Det skriver Reuters. Drabet fandt sted i december 2024 på åben gade i New York, hvor Brian Thompson opholdt sig i forbindelse med en konference.",
-      "category": "samfund"
-    },
-    {
-      "title": "Aktieluk i USA: Micron tabte pusten i ellers fortsat grønt marked",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-micron-tabte-pusten-i-ellers-fortsat-gront-marked",
-      "source": "Børsen",
-      "published_at": "2026-12-18T21:09:13Z",
-      "summary": "Micron Technology gik mod den ellers fortsættende optimisme omkring aktierne i USA fredag, hvor der var fremgang at spore for tredje handelsdag i træk.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Syv brandmænd dømt for dødsbrande i Chile",
-      "url": "https://www.dr.dk/nyheder/seneste/syv-brandmaend-doemt-doedsbrande-i-chile",
-      "source": "DR",
-      "published_at": "2026-12-18T21:05:42Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Professor: Danfoss-produkter i Rusland bør få myndigheder til at reagere",
-      "url": "https://borsen.dk/nyheder/virksomheder/professor-danfoss-produkter-i-rusland-bor-fa-myndigheder-til-at-reagere",
-      "source": "Børsen",
-      "published_at": "2026-12-18T20:23:28Z",
-      "summary": "Erhvervsstyrelsen kan ikke sidde det overhørig, at tusindvis af sanktionerede varer fra Danfoss er havnet i Rusland. Det vurderer juraprofessor ved Aarhus Universitet Nicolaj Sivan Holst i et interview med DR.",
-      "category": "økonomi"
-    },
-    {
-      "title": "USA betegner NVE-netværk som terrororganisation",
-      "url": "https://www.dr.dk/nyheder/seneste/usa-betegner-nve-netvaerk-som-terrororganisation",
-      "source": "DR",
-      "published_at": "2026-12-18T19:03:11Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Fire varetægtsfængslet for millionkup mod guldsmed",
-      "url": "https://www.dr.dk/nyheder/seneste/fire-varetaegtsfaengslet-millionkup-mod-guldsmed",
-      "source": "DR",
-      "published_at": "2026-12-18T16:53:04Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Teenagere dømt for voldtægt af mindreårige",
-      "url": "https://www.dr.dk/nyheder/seneste/teenagere-doemt-voldtaegt-af-mindreaarige",
-      "source": "DR",
-      "published_at": "2026-12-18T15:59:08Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Tre varetægtsfængslet for knivstikkeri i Nysted",
-      "url": "https://www.dr.dk/nyheder/seneste/tre-varetaegtsfaengslet-knivstikkeri-i-nysted",
-      "source": "DR",
-      "published_at": "2026-12-18T14:57:49Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Te tilbagekaldes",
-      "url": "https://www.dr.dk/nyheder/seneste/te-tilbagekaldes",
-      "source": "DR",
-      "published_at": "2026-12-18T14:55:13Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Carlsberg sælger sin canadiske forretning",
-      "url": "https://www.dr.dk/nyheder/seneste/carlsberg-saelger-sin-canadiske-forretning",
-      "source": "DR",
-      "published_at": "2026-12-18T14:13:16Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Eksperter vil se på muligt forbud mod AfD",
-      "url": "https://www.dr.dk/nyheder/udland/eksperter-vil-se-paa-muligt-forbud-mod-afd",
-      "source": "DR",
-      "published_at": "2026-12-18T13:17:00Z",
-      "summary": "Tyske politikere har besluttet, at eksperter skal undersøge mulighederne for at forbyde det tyske højreparti.",
-      "category": "samfund"
-    },
-    {
-      "title": "Tortillabrød tilbagekaldes efter fund af dyrelort",
-      "url": "https://www.dr.dk/nyheder/seneste/tortillabroed-tilbagekaldes-efter-fund-af-dyrelort",
-      "source": "DR",
-      "published_at": "2026-12-18T12:54:37Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Elbil-mål nået tre år før tid: »Danskerne har overhalet vores forventninger indenom«",
-      "url": "https://www.version2.dk/artikel/elbil-maal-naaet-tre-aar-foer-tid-danskerne-har-overhalet-vores-forventninger-indenom",
-      "source": "Version2",
-      "published_at": "2026-12-18T11:21:32Z",
-      "summary": "Danmark har gennem længere tid toppet europæiske lister, når det kommer til salg af elbiler. Nu er det også kommet tal på, hvor elbilerne befinder sig i landet pr. 1000 indbyggere.",
-      "category": "samfund"
-    },
-    {
-      "title": "Mangel på salt kan bremse udviklingen af atomdrevne skibe",
-      "url": "https://www.version2.dk/artikel/mangel-paa-salt-kan-bremse-udviklingen-af-atomdrevne-skibe",
-      "source": "Version2",
-      "published_at": "2026-12-18T11:03:29Z",
-      "summary": "Tidsplanen for atomdrevne LNG-skibe afhænger af Googles planer, lyder det fra professor.",
-      "category": "samfund"
-    },
-    {
-      "title": "Volvo-spareplan møder hård kritik: »Det kan blive katastrofalt«",
-      "url": "https://www.version2.dk/artikel/volvo-spareplan-moeder-haard-kritik-det-kan-blive-katastrofalt",
-      "source": "Version2",
-      "published_at": "2026-12-18T10:00:23Z",
-      "summary": "Volvo Cars er under hårdt pres. For at skære ned på omkostningerne skal konsulenterne ofres. »Katastrofalt«, siger en erfaren softwareudvikler, der har haft opgaver hos bilgiganten.",
-      "category": "teknik"
-    },
-    {
-      "title": "»Krænkerbrillen« til debat i Sverige: Skal de forbydes i den offentlige sektor?",
-      "url": "https://www.version2.dk/artikel/kraenkerbrillen-til-debat-i-sverige-skal-de-forbydes-i-den-offentlige-sektor",
-      "source": "Version2",
-      "published_at": "2026-12-18T09:07:32Z",
-      "summary": "Brillerne gør det nemt at tage billeder og optage videoer af mennesker uden deres viden. Nu vil Datatilsynet i Sverige undersøge muligheden for et forbud i blandt andet skoler, sundhedssektoren og den offentlige transport.",
       "category": "samfund"
     }
   ]
