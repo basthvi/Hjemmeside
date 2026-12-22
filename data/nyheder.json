@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:30:08Z",
+  "generated_at": "2026-12-22T21:13:12Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,126 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Over 50 personer tiltalt for drab efter eksplosion i Beirut i 2020",
+      "url": "https://www.dr.dk/nyheder/seneste/over-50-personer-tiltalt-drab-efter-eksplosion-i-beirut-i-2020",
+      "source": "DR",
+      "published_at": "2026-12-22T20:48:02Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "16.000 danske Volkswagen-biler tilbagekaldes efter livsfarlig airbagfejl",
+      "url": "https://borsen.dk/nyheder/virksomheder/16000-danske-volkswagen-biler-tilbagekaldes-efter-livsfarlig-airbagfejl",
+      "source": "Børsen",
+      "published_at": "2026-12-22T20:08:39Z",
+      "summary": "Fejl i airbag kan slynge metaldele ind i kabinen. Omkring 16.000 VW-biler i Danmark er omfattet, skriver JP.",
+      "category": "samfund"
+    },
+    {
+      "title": "Trumps biblioteksfond underskriver køb af Røde Kors-bygning",
+      "url": "https://borsen.dk/nyheder/udland/trumps-biblioteksfond-underskriver-kob-af-rode-kors-bygning",
+      "source": "Børsen",
+      "published_at": "2026-12-22T19:15:00Z",
+      "summary": "Donald Trumps biblioteksfond har købt Røde Kors' hovedkvarter for at kunne udvide Det Hvide Hus",
+      "category": "samfund"
+    },
+    {
+      "title": "Finlands præsident: Europa er stærkere, end vi tror",
+      "url": "https://borsen.dk/nyheder/proeconomist/finlands-praesident-europa-er-staerkere-end-vi-tror",
+      "source": "Børsen",
+      "published_at": "2026-12-22T19:00:00Z",
+      "summary": "Hold op med at tale Europa ned, lyder opfordringen fra Finlands præsident, Alexander Stubb. Kontinentet står stærkt og er på rette vej",
+      "category": "samfund"
+    },
+    {
+      "title": "Intel overhaler Nvidia indenom i kinesisk chipsalg",
+      "url": "https://borsen.dk/nyheder/virksomheder/intel-overhaler-nvidia-indenom-i-kinesisk-chipsalg",
+      "source": "Børsen",
+      "published_at": "2026-12-22T18:42:01Z",
+      "summary": "Intel har landet en række større købsordrer på sine nye chips til brug i kunstig intelligens. Det skriver Reuters med henvisning til tre unavngivne kilder.",
+      "category": "teknik"
+    },
+    {
+      "title": "Lunar har brændt milliarder af: Ekspert kalder ny pengeindsprøjtning nødvendig",
+      "url": "https://borsen.dk/nyheder/finans/lunar-har-braendt-milliarder-af-ekspert-kalder-ny-pengeindsprojtning-nodvendig",
+      "source": "Børsen",
+      "published_at": "2026-12-22T18:00:00Z",
+      "summary": "Lunar vil bruge nye millioner på vækst i Norden. Men ifølge bankekspert Lars Krull har banken først og fremmest brug for at få fyldt pengekassen op igen",
+      "category": "økonomi"
+    },
+    {
+      "title": "Efter “væsentlige svagheder”: Nvidias kreditvurdering sænkes af S&P",
+      "url": "https://borsen.dk/nyheder/virksomheder/efter-vaesentlige-svagheder-nvidias-kreditvurdering-saenkes-af-sp",
+      "source": "Børsen",
+      "published_at": "2026-12-22T17:37:21Z",
+      "summary": "Nvidias langsigtede kreditvurdering er tirsdag blevet sat ned til “AA-” fra “AA” hos S&P, og samtidig sættes udsigterne for vurderingen til “negative” mod førhen på “negativ overvågning”.",
+      "category": "samfund"
+    },
+    {
+      "title": "Aktiestatus i USA: Nye strikse eksportregler sænker Nvidia, Broadcom, AMD og Micron",
+      "url": "https://borsen.dk/nyheder/markedsberetninger/aktiestatus-i-usa-nye-strikse-eksportregler-saenker-nvidia-broadcom-amd-og-micron",
+      "source": "Børsen",
+      "published_at": "2026-12-22T17:23:45Z",
+      "summary": "Efter fire dage med fremgang, der ellers igen sendte det amerikanske aktiemarked en smule i plus for december, falder aktierne tilbage tirsdag.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Aktier i Europa: Teknologiaktier led i ellers grønt marked",
+      "url": "https://borsen.dk/nyheder/markedsberetninger/aktier-i-europa-teknologiaktier-led-i-ellers-gront-marked",
+      "source": "Børsen",
+      "published_at": "2026-12-22T17:06:08Z",
+      "summary": "Der var atter medvind på de europæiske børser tirsdag, hvor de fleste brancher vandt frem med teknologiaktierne, som en væsentlig undtagelse.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Privatinvestor har tjent 80 pct. på Anthropic: Nu har han solgt",
+      "url": "https://borsen.dk/nyheder/investor/privatinvestor-har-tjent-80-pct-pa-anthropic-nu-har-han-solgt",
+      "source": "Børsen",
+      "published_at": "2026-12-22T17:00:00Z",
+      "summary": "Anthropic-aktien er braget i vejret, men efter den markante kursoptur står investorerne over for et svært spørgsmål: Hvornår er det tid til at sælge?",
+      "category": "økonomi"
+    },
+    {
+      "title": "Spilplatformen Roblox sagsøgt af amerikansk forbrugermyndighed",
+      "url": "https://borsen.dk/nyheder/udland/spilplatformen-roblox-sagsogt-af-amerikansk-forbrugermyndighed",
+      "source": "Børsen",
+      "published_at": "2026-12-22T16:51:00Z",
+      "summary": "Millioner bruger dagligt spilplatformen Roblox, som anklages for ikke at gøre nok for børns sikkerhed",
+      "category": "økonomi"
+    },
+    {
+      "title": "Nvidia har udarbejdet plan for efterfølger ved nødssituationer",
+      "url": "https://borsen.dk/nyheder/virksomheder/nvidia-har-udarbejdet-plan-for-efterfolger-ved-nodssituationer",
+      "source": "Børsen",
+      "published_at": "2026-12-22T16:30:43Z",
+      "summary": "Nvidias bestyrelse har sammen med administrerende direktør Jensen Huang udarbejdet en plan, så der er styr på udskiftninger på flere vigtige poster, skulle det være nødvendigt. Det fortæller Jensen Huang i en podcast ifølge Bloomberg News.",
+      "category": "ledelse"
+    },
+    {
+      "title": "Kampe i Hormuzstrædet sender oliepriserne op",
+      "url": "https://borsen.dk/nyheder/okonomi/kampe-i-hormuzstraedet-sender-oliepriserne-op",
+      "source": "Børsen",
+      "published_at": "2026-12-22T16:23:01Z",
+      "summary": "Stridigheder omkring Hormuzstrædet er tirsdag med til at sende oliepriserne op. Nær strædet skulle der ifølge Bloomberg News være skudt efter olietankere. Fire af dem skulle ifølge Iran være sat i brand.",
+      "category": "samfund"
+    },
+    {
+      "title": "C25 lukker i grønt for femte dag i træk: Her er aktierne i fokus",
+      "url": "https://borsen.dk/nyheder/marketreports/c25-lukker-i-gront-for-femte-dag-i-traek-her-er-aktierne-i-fokus",
+      "source": "Børsen",
+      "published_at": "2026-12-22T16:06:35Z",
+      "summary": "Københavns Fondsbørs har smækket dørene i efter tirsdagens aktiehandel, hvor C25-indekset lukker med et plus på 0,96 pct. Det danske eliteindeks lukker dermed for femte dag i træk med grønne tal og er nu steget 8,82 pct. i år.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Opfinder af kugler mod “russerdroner” frygter ikke Rusland: “Jeg er kold som jordbæris”",
+      "url": "https://borsen.dk/nyheder/virksomheder/opfinder-af-kugler-mod-russerdroner-frygter-ikke-rusland-jeg-er-kold-som-jordbaeris",
+      "source": "Børsen",
+      "published_at": "2026-12-22T15:31:43Z",
+      "summary": "I Rask Mølle udvikles ny ammunition. I Hedehusene produceres både patroner og geværer til nedskydning af droner. I Vestjylland er man klar med en helt ny militærriffel – Danmarks forsvarsindustri har fart på, og har ifølge en CBS-lektor et kæmpe uudnyttet potentiale",
+      "category": "samfund"
+    },
     {
       "title": "USA: Forbrugertilliden styrtdykker i december",
       "url": "https://borsen.dk/nyheder/udland/usa-forbrugertilliden-styrtdykker-i-december",
@@ -376,43 +496,11 @@
       "category": "økonomi"
     },
     {
-      "title": "Årets julegave fra Netflix er en helt ny film med Brad Pitt",
-      "url": "https://borsen.dk/nyheder/pleasure/arets-julegave-fra-netflix-er-en-helt-ny-film-med-brad-pitt",
+      "title": "Årets julegave fra Netflix er en spritny film med Brad Pitt. Og den er femstjernet",
+      "url": "https://borsen.dk/nyheder/pleasure/arets-julegave-fra-netflix-er-en-spritny-film-med-brad-pitt-og-den-er-femstjernet",
       "source": "Børsen",
       "published_at": "2026-12-22T06:23:33Z",
       "summary": "David Fincher instruerer, Quentin Tarantino har skrevet manuskriptet, og Brad Pitt er tilbage som stuntmanden Cliff Booth. Det er Hollywood anno 1977 med humor, coolness og naturligvis vold i de helt rette mængder",
-      "category": "samfund"
-    },
-    {
-      "title": "Asiens aktier falder – tech trækker ned",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/asiens-aktier-falder-tech-traekker-ned",
-      "source": "Børsen",
-      "published_at": "2026-12-22T05:44:02Z",
-      "summary": "De asiatiske aktiemarkeder ligger tirsdag morgen lavere. Investorerne roterer ud af halvlederaktier og ind i andre sektorer. Dermed spejler de et tilsvarende skift i den amerikanske handel mandag, skriver Bloomberg.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Kongressen strammer eksportkontrol med mikrochips efter Nvidia-skandale",
-      "url": "https://borsen.dk/nyheder/virksomheder/kongressen-strammer-eksportkontrol-med-mikrochips-efter-nvidia-skandale",
-      "source": "Børsen",
-      "published_at": "2026-12-22T05:25:54Z",
-      "summary": "Kongressen i USA har godkendt lovforslag, der kan optrappe konflikt med Kina. EU-formand er kritisk",
-      "category": "økonomi"
-    },
-    {
-      "title": "FN-diplomat fra Guyana kan afløse Guterres midlertidigt",
-      "url": "https://borsen.dk/nyheder/generelt/fn-diplomat-fra-guyana-kan-aflose-guterres-midlertidigt",
-      "source": "Børsen",
-      "published_at": "2026-12-22T05:20:09Z",
-      "summary": "Sikkerhedsrådet kan ikke enes om en efterfølger til Guterres. Nu kan der komme en midlertidig FN-chef",
-      "category": "ledelse"
-    },
-    {
-      "title": "Her er de otte favoritter til at afløse Trump",
-      "url": "https://borsen.dk/nyheder/udland/her-er-de-otte-favoritter-til-at-aflose-trump",
-      "source": "Børsen",
-      "published_at": "2026-12-22T05:00:00Z",
-      "summary": "Der er knap to år til præsidentvalget i USA, men hos både Demokraterne og Republikanerne er positioneringen allerede i gang",
       "category": "samfund"
     },
     {
@@ -429,86 +517,6 @@
       "source": "DR",
       "published_at": "2026-12-21T21:29:26Z",
       "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Bank of America ser stor vækst inden for cybersikkerhed",
-      "url": "https://borsen.dk/nyheder/udland/bank-of-america-ser-stor-vaekst-inden-for-cybersikkerhed",
-      "source": "Børsen",
-      "published_at": "2026-12-21T21:26:42Z",
-      "summary": "Dønningerne fra de senere års gennembrud for kunstig intelligens fortsætter med at sprede sig fra sektor til sektor, og det skaber store muligheder for virksomhederne, som investerer tungt i den hurtigtudviklende teknologi.",
-      "category": "teknik"
-    },
-    {
-      "title": "Aktieluk i USA: Wall Street forlængede rallyet mandag - Anthropic dykkede",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-wall-street-forlaengede-rallyet-mandag-anthropic-dykkede",
-      "source": "Børsen",
-      "published_at": "2026-12-21T21:07:01Z",
-      "summary": "Efter en af de dårligste starter på december siden 1950 vendte de amerikanske aktier i den grad rundt i sidste uge, og mandag fortsatte julerallyet.",
-      "category": "økonomi"
-    },
-    {
-      "title": "“I 2027 er alle aktiescenarier skrøbelige som glas”",
-      "url": "https://borsen.dk/nyheder/opinion/i-2027-er-alle-aktiescenarier-skrobelige-som-glas",
-      "source": "Børsen",
-      "published_at": "2026-12-21T19:59:14Z",
-      "summary": "Investorerne går ind i et år, hvor geopolitik, gældsrisici og AI-investeringer kan vælte selv de mest velunderbyggede forventninger til aktiemarkedet",
-      "category": "økonomi"
-    },
-    {
-      "title": "Jensen Huang til Nvidias ansatte: Jeg svigtede jer",
-      "url": "https://borsen.dk/nyheder/udland/jensen-huang-til-nvidias-ansatte-jeg-svigtede-jer",
-      "source": "Børsen",
-      "published_at": "2026-12-21T19:23:08Z",
-      "summary": "I en nytårshilsen til de ansatte skriver Nvidias topchef, at han vil bestræbe sig på at være en bedre leder",
-      "category": "ledelse"
-    },
-    {
-      "title": "X-Energy løftes af atomaftale med Amazon",
-      "url": "https://borsen.dk/nyheder/virksomheder/x-energy-loftes-af-atomaftale-med-amazon",
-      "source": "Børsen",
-      "published_at": "2026-12-21T19:21:41Z",
-      "summary": "Aktien i X-Energy stiger mandag med 8,2 pct. efter at bekræftet planer om at levere 12 atomreaktorer, der skal sikre energi til Amazons AI-udbygning, til et kraftværk drevet af Vistra. De 12 små reaktorer skal indgå i Beaver Valley-faciliteten i Pennsylvania.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Udsigt til ny global rekordlåntagning i 2027",
-      "url": "https://borsen.dk/nyheder/investor/udsigt-til-ny-global-rekordlantagning-i-2027",
-      "source": "Børsen",
-      "published_at": "2026-12-21T19:03:51Z",
-      "summary": "Det ser ikke ud til, at alverdens låntagere vil moderere sig til næste år. Faktisk ventes den eksisterende udvikling med øget låntagning fra staters og virksomheders side, så det igen i 2027 vil nå et rekordomfang. Det skriver Reuters.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Spadronningen: “Normalt kommer jeg ikke i Nyhavn, men …”",
-      "url": "https://borsen.dk/nyheder/pleasure/spadronningen-normalt-kommer-jeg-ikke-i-nyhavn-men",
-      "source": "Børsen",
-      "published_at": "2026-12-21T19:01:02Z",
-      "summary": "Laura Bonné, der står bag skønhedsmærket Amazing Space med spa på Hotel d’Angleterre, bruger sine smykker fra Rebekka Notkin igen og igen, så her skal hun forbi på sin decemberrute. På den ligger også et havbad med panoramaudsigt og sild foran pejsen på en restaurant, som hun normalt ikke kommer på",
-      "category": "samfund"
-    },
-    {
-      "title": "S-politiker vil ramme Ecco med nye sanktioner",
-      "url": "https://borsen.dk/nyheder/politik/s-politiker-vil-ramme-ecco-med-nye-sanktioner",
-      "source": "Børsen",
-      "published_at": "2026-12-21T18:55:07Z",
-      "summary": "Socialdemokratiets EU-ordfører vil presse virksomheder ud af Rusland, heriblandt Ecco",
-      "category": "samfund"
-    },
-    {
-      "title": "Plesner skrotter lange e-læringsforløb: Nu skal kolleger lære hinanden at bruge AI",
-      "url": "https://borsen.dk/nyheder/ai/plesner-skrotter-lange-e-laeringsforlob-nu-skal-kolleger-laere-hinanden-at-bruge-ai",
-      "source": "Børsen",
-      "published_at": "2026-12-21T18:02:54Z",
-      "summary": "Advokatfirmaet Plesner vil skabe en kultur, hvor medarbejderne åbent deler deres erfaringer med kunstig intelligens på tværs af faglighed og anciennitet",
-      "category": "teknik"
-    },
-    {
-      "title": "Analyse: Marine Le Pen og Alice Weidel vil rive EU fra hinanden",
-      "url": "https://borsen.dk/nyheder/udland/analyse-marine-le-pen-og-alice-weidel-vil-rive-eu-fra-hinanden",
-      "source": "Børsen",
-      "published_at": "2026-12-21T17:48:49Z",
-      "summary": "I EU er der næste år tilsammen knap et dusin valg, der tilsammen vil blive afgørende for, hvor langt den europæiske højredrejning strækker sig",
       "category": "samfund"
     },
     {
@@ -556,14 +564,6 @@
       "url": "https://www.dr.dk/nyheder/seneste/serbisk-eks-premierminister-er-anholdt-i-sag-om-korruption",
       "source": "DR",
       "published_at": "2026-12-21T11:17:03Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Efter skandaler: Pave Leo kommer med opfordring til kardinaler",
-      "url": "https://www.dr.dk/nyheder/seneste/efter-skandaler-pave-leo-kommer-med-opfordring-til-kardinaler",
-      "source": "DR",
-      "published_at": "2026-12-21T09:34:13Z",
       "summary": "",
       "category": "samfund"
     },
