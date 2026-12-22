@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:42:58Z",
+  "generated_at": "2026-12-22T05:15:44Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,46 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Kampen om at afløse Trump er begyndt: Her er de otte favoritter",
+      "url": "https://borsen.dk/nyheder/udland/kampen-om-at-aflose-trump-er-begyndt-her-er-de-otte-favoritter",
+      "source": "Børsen",
+      "published_at": "2026-12-22T05:00:00Z",
+      "summary": "Der er knap to år til præsidentvalget i USA, men hos både Demokraterne og Republikanerne er positioneringen allerede i gang",
+      "category": "samfund"
+    },
+    {
+      "title": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
+      "url": "https://www.dr.dk/nyheder/seneste/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait",
+      "source": "DR",
+      "published_at": "2026-12-22T00:43:54Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "FN peger på ny midlertidig generalsekretær",
+      "url": "https://www.dr.dk/nyheder/seneste/fn-udpeger-ny-midlertidig-generalsekretaer",
+      "source": "DR",
+      "published_at": "2026-12-21T21:29:26Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Bank of America ser stor vækst inden for cybersikkerhed",
+      "url": "https://borsen.dk/nyheder/udland/bank-of-america-ser-stor-vaekst-inden-for-cybersikkerhed",
+      "source": "Børsen",
+      "published_at": "2026-12-21T21:26:42Z",
+      "summary": "Dønningerne fra de senere års gennembrud for kunstig intelligens fortsætter med at sprede sig fra sektor til sektor, og det skaber store muligheder for virksomhederne, som investerer tungt i den hurtigtudviklende teknologi.",
+      "category": "teknik"
+    },
+    {
+      "title": "Aktieluk i USA: Wall Street forlængede rallyet mandag - Anthropic dykkede",
+      "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-wall-street-forlaengede-rallyet-mandag-anthropic-dykkede",
+      "source": "Børsen",
+      "published_at": "2026-12-21T21:07:01Z",
+      "summary": "Efter en af de dårligste starter på december siden 1950 vendte de amerikanske aktier i den grad rundt i sidste uge, og mandag fortsatte julerallyet.",
+      "category": "økonomi"
+    },
     {
       "title": "“I 2027 er alle aktiescenarier skrøbelige som glas”",
       "url": "https://borsen.dk/nyheder/opinion/i-2027-er-alle-aktiescenarier-skrobelige-som-glas",
@@ -448,22 +488,6 @@
       "category": "økonomi"
     },
     {
-      "title": "Mette Frederiksen chokerede topchefer på lukket møde",
-      "url": "https://borsen.dk/nyheder/opinion/mette-frederiksen-chokerede-topchefer-pa-lukket-mode",
-      "source": "Børsen",
-      "published_at": "2026-12-21T08:01:37Z",
-      "summary": "Der var lagt op til et eksklusivt og oplysende netværksevent, da en del af Socialdemokratiets pengemænd mødtes første fredag i december. Kredsen af deltagere kom fra partiets egen erhvervsklub, og softwarevirksomheden Systematic lagde hus til på Nørrevoldgade i København.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Forsikringskæmpe registrerer markant færre vandskader i 2026",
-      "url": "https://borsen.dk/nyheder/finans/forsikringskaempe-registrerer-markant-faerre-vandskader-i-2026",
-      "source": "Børsen",
-      "published_at": "2026-12-21T07:52:56Z",
-      "summary": "Antallet af vandskader hos danske boligejere er faldet markant i 2026. Det viser tal fra forsikringsselskabet Alm. Brand. I årets første 11 måneder har forsikringsselskabet registreret 1173 skader som følge af skybrud, indtrængende vand eller kloakvand.",
-      "category": "samfund"
-    },
-    {
       "title": "Forbrugertilliden er i fremgang, men stadig i minus",
       "url": "https://www.dr.dk/nyheder/seneste/forbrugertilliden-er-i-fremgang-men-stadig-i-minus",
       "source": "DR",
@@ -477,14 +501,6 @@
       "source": "DR",
       "published_at": "2026-12-21T07:45:01Z",
       "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Wegovy-pillen er her: Læger mærker høj efterspørgsel",
-      "url": "https://borsen.dk/nyheder/virksomheder/wegovy-pillen-er-her-laeger-maerker-hoj-eftersporgsel",
-      "source": "Børsen",
-      "published_at": "2026-12-21T07:21:03Z",
-      "summary": "Novos vægttabspille kan fra i dag købes i Danmark. Læger venter markant efterspørgsel, men ser prisen som en barriere",
       "category": "samfund"
     },
     {
@@ -565,22 +581,6 @@
       "source": "Version2",
       "published_at": "2026-12-20T11:11:49Z",
       "summary": "Julefrokosten er overstået og det er tid til en personlig årsrapport om Datamuseum.dk og vores pladsproblemer.At mangle plads er et fundamentalt vilkår for museer, jeg har endnu aldrig hørt nogen i museumsverdenen klage over at have for meget plads. (Spatium non nobis satis est; quam ob rem museum sumus. ?)Da vi startede for over tyve år siden, stillede Ballerup Kommune en dejlig stor kælder til rådighed for os.",
-      "category": "samfund"
-    },
-    {
-      "title": "Jordan henretter flere terrordømte",
-      "url": "https://www.dr.dk/nyheder/seneste/jordan-henretter-flere-terrordoemte",
-      "source": "DR",
-      "published_at": "2026-12-20T05:49:20Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Nye sammenstød i Bangladesh koster mindst fem livet",
-      "url": "https://www.dr.dk/nyheder/seneste/nye-sammenstoed-i-bangladesh-koster-mindst-fem-livet",
-      "source": "DR",
-      "published_at": "2026-12-19T18:59:40Z",
-      "summary": "",
       "category": "samfund"
     }
   ]
