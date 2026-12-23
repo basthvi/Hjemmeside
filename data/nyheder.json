@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:27:04Z",
+  "generated_at": "2026-12-23T21:00:49Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,198 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "FN's Generalforsamling udpeger midlertidig afløser for Guterres",
+      "url": "https://www.dr.dk/nyheder/seneste/fn-s-generalforsamling-udpeger-midlertidig-afloeser-guterres",
+      "source": "DR",
+      "published_at": "2026-12-23T20:50:16Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Medie: Zelensky advarede Trump om russisk storangreb før jul",
+      "url": "https://borsen.dk/nyheder/udland/medie-zelensky-advarede-trump-om-russisk-storangreb-for-jul",
+      "source": "Børsen",
+      "published_at": "2026-12-23T20:31:16Z",
+      "summary": "Ukraines præsident, Volodymyr Zelensky, advarede ifølge et interview med det amerikanske medie Axios USA's præsident, Donald Trump, om et forestående russisk storangreb mod Ukraine inden en planlagt julevåbenhvile.",
+      "category": "samfund"
+    },
+    {
+      "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
+      "url": "https://borsen.dk/nyheder/udland/tidligere-centralbankchef-skal-forsoge-at-danne-regering-i-serbien",
+      "source": "Børsen",
+      "published_at": "2026-12-23T19:26:59Z",
+      "summary": "To måneder efter valget - og to uger efter enorm eksplosion - får Dejan Soskic til opgave at danne regering",
+      "category": "samfund"
+    },
+    {
+      "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
+      "url": "https://www.dr.dk/nyheder/seneste/tidligere-centralbankchef-skal-forsoege-danne-regering-i-serbien",
+      "source": "DR",
+      "published_at": "2026-12-23T19:24:28Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Hackerangreb rammer 32.000 kunder hos Sunset Boulevard",
+      "url": "https://www.dr.dk/nyheder/seneste/hackerangreb-rammer-32-000-kunder-hos-sunset-boulevard",
+      "source": "DR",
+      "published_at": "2026-12-23T19:15:37Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Wall Street venter stærkt comeback til guldet i 2027",
+      "url": "https://borsen.dk/nyheder/udland/wall-street-venter-staerkt-comeback-til-guldet-i-2027",
+      "source": "Børsen",
+      "published_at": "2026-12-23T19:13:56Z",
+      "summary": "Efter en hård medfart til guldet i 2026 regner de store investeringsbanker med et comeback i 2027. Det skriver Yahoo Finance. Prisen på guld satte i starten af 2026 rekord, men sidenhen er den faldet kraftigt, efterhånden som alverdens centralbanker har hævet renteniveauerne.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Sikkerhedsbrud hos IT-leverandør rammer 32.000 Sunset Boulevard-kunder",
+      "url": "https://borsen.dk/nyheder/virksomheder/sikkerhedsbrud-hos-it-leverandor-rammer-32000-sunset-boulevard-kunder",
+      "source": "Børsen",
+      "published_at": "2026-12-23T19:09:21Z",
+      "summary": "Sunset Boulevard advarer 32.000 berørte kunder mod falske mails efter hacking. Ingen betalingsdata er ramt",
+      "category": "samfund"
+    },
+    {
+      "title": "Frankrig kan stå foran et historisk magtskifte: Le Pen udfordrer den gamle orden",
+      "url": "https://borsen.dk/nyheder/proeconomist/frankrig-kan-sta-foran-et-historisk-magtskifte-le-pen-udfordrer-den-gamle-orden",
+      "source": "Børsen",
+      "published_at": "2026-12-23T19:01:42Z",
+      "summary": "Frankrig kan for første gang få en højrepopulistisk præsident",
+      "category": "samfund"
+    },
+    {
+      "title": "Russisk angreb rammer Røde Kors-hovedkvarter i Kyiv",
+      "url": "https://borsen.dk/nyheder/udland/russisk-angreb-rammer-rode-kors-hovedkvarter-i-kyiv",
+      "source": "Børsen",
+      "published_at": "2026-12-23T18:50:40Z",
+      "summary": "Røde Kors' kontor i Ukraines hovedstad er brudt i brand efter russisk angreb, meddeler udenrigsminister",
+      "category": "samfund"
+    },
+    {
+      "title": "Flere end 50 døde efter mudderskred i Peru",
+      "url": "https://www.dr.dk/nyheder/seneste/flere-end-50-doede-efter-mudderskred-i-peru",
+      "source": "DR",
+      "published_at": "2026-12-23T18:43:20Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Røde Kors uddeler julehjælp til rekordmange",
+      "url": "https://www.dr.dk/nyheder/seneste/roede-kors-uddeler-julehjaelp-til-rekordmange",
+      "source": "DR",
+      "published_at": "2026-12-23T18:19:26Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Særligt én ting bekymrer Vattenfalls topchef: “Vi taler ikke om det i samme omfang”",
+      "url": "https://borsen.dk/nyheder/baeredygtig/saerligt-en-ting-bekymrer-vattenfalls-topchef-vi-taler-ikke-om-det-i-samme-omfang",
+      "source": "Børsen",
+      "published_at": "2026-12-23T18:00:00Z",
+      "summary": "Europa er nødt til at sætte tempoet op på flere områder, mener topchef for den svenske energikæmpe Vattenfall. Båndene skal kappes til fossile brændsler, mens vedvarende energiformer og konkurrencedygtige selskaber skal sikres endnu hurtigere",
+      "category": "ledelse"
+    },
+    {
+      "title": "Space X belønnes for historisk førstegangsbedrift",
+      "url": "https://borsen.dk/nyheder/udland/space-x-belonnes-for-historisk-forstegangsbedrift",
+      "source": "Børsen",
+      "published_at": "2026-12-23T17:54:24Z",
+      "summary": "Space X lykkedes tirsdag for første gang med en historisk teknisk succes, hvilket onsdag sender aktien op med 4,4 pct. til 156,92 dollar. Det skete, da rumskibet Starship 43 efter genindtræden i atmosfæren vendte tilbage til sin opsendelsesrampe i Texas.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Aktiestatus i USA: Nvidia og Broadcom trækker aktier i plus - SpaceX belønnes",
+      "url": "https://borsen.dk/nyheder/markedsberetninger/aktiestatus-i-usa-nvidia-og-broadcom-traekker-aktier-i-plus-spacex-belonnes",
+      "source": "Børsen",
+      "published_at": "2026-12-23T17:22:00Z",
+      "summary": "Dagen før jul tikker de amerikanske aktier let opad, selv om flere af de store teknologinavne kæmper med tilbagefald.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Hun blev kåret til verdens smukkeste – så blandede Trump og Elon Musk sig",
+      "url": "https://borsen.dk/nyheder/pleasure/hun-blev-karet-til-verdens-smukkeste-sa-blandede-trump-og-elon-musk-sig",
+      "source": "Børsen",
+      "published_at": "2026-12-23T17:06:13Z",
+      "summary": "Victoria Kjær Theilvig tvang sig ud af sin skal og overvandt ikke bare sin egen generthed, men et helt felt med kandidater fra hele verden til Miss Universe. Hun blev den første danske vinder nogensinde, men også den første blondine i mange år. Og så stak det ellers af",
+      "category": "samfund"
+    },
+    {
+      "title": "Aktieluk i Europa: Lukrativt bud sendte Imperial Brands til tops i grønt marked",
+      "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-europa-lukrativt-bud-sendte-imperial-brands-til-tops-i-gront-marked",
+      "source": "Børsen",
+      "published_at": "2026-12-23T17:05:04Z",
+      "summary": "Et femte og sidste bud på Imperial Brands sendte onsdag den britiske tobaksproducent til vejrs i et højgrønt Stoxx 600. Her gjorde franske Alstom følge efter en brasiliansk ordre på metrotog.",
+      "category": "samfund"
+    },
+    {
+      "title": "Bejlere forsøger igen: Hæver milliardbud på Imperial efter fire afvisninger",
+      "url": "https://borsen.dk/nyheder/udland/bejlere-forsoger-igen-haever-milliardbud-pa-imperial-efter-fire-afvisninger",
+      "source": "Børsen",
+      "published_at": "2026-12-23T16:57:26Z",
+      "summary": "Nu er det altså sidste gang, at makkerparret Altria Group og Japan Tobacco løfter budprisen for Imperial Brands. Det slår selskaberne ifølge Bloomberg News fast, efter at have hævet budprisen til den nette sum af 30 mia. pund eller cirka 268 mia. kr.",
+      "category": "samfund"
+    },
+    {
+      "title": "Frankrig rykker præsidentvalg for at undgå 1. maj-uro",
+      "url": "https://www.dr.dk/nyheder/seneste/frankrig-rykker-praesidentvalg-undgaa-1-maj-uro",
+      "source": "DR",
+      "published_at": "2026-12-23T16:53:30Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Medie: AfD-minister ansætter dømt mand som kontorchef",
+      "url": "https://borsen.dk/nyheder/udland/medie-afd-minister-ansaetter-domt-mand-som-kontorchef",
+      "source": "Børsen",
+      "published_at": "2026-12-23T16:19:57Z",
+      "summary": "Den tidligere AfD-ungdomspolitiker er dømt for grov vold og får nu en central post i den tyske delstatsregering - og dermed adgang til potentielt fortrolige juridiske oplysninger",
+      "category": "samfund"
+    },
+    {
+      "title": "Novo spås positiv overraskelse – Demant sætter rekord",
+      "url": "https://borsen.dk/nyheder/marketreports/novo-spas-positiv-overraskelse-demant-saetter-rekord",
+      "source": "Børsen",
+      "published_at": "2026-12-23T16:04:58Z",
+      "summary": "C25-indekset steg 0,8 pct. på årets sidste handelsdag inden jul",
+      "category": "samfund"
+    },
+    {
+      "title": "\"Tåbelig beslutning\": Ryanair stopper alle flyvninger fra Oslo",
+      "url": "https://borsen.dk/nyheder/udland/tabelig-beslutning-ryanair-stopper-alle-flyvninger-fra-oslo",
+      "source": "Børsen",
+      "published_at": "2026-12-23T15:52:11Z",
+      "summary": "Flyselskabet Ryanair har taget en drastisk beslutning, efter at lufthavnsafgifterne er blevet hævet i Oslo. Det irske selskab har nemlig besluttet at indstille alle flyvningerne fra Oslos lufthavn fra udgangen af marts næste år, skriver det norske nyhedsbureau NTB ifølge Finansavisen .",
+      "category": "økonomi"
+    },
+    {
+      "title": "USA: Olielagre steg overraskende i sidste uge",
+      "url": "https://borsen.dk/nyheder/udland/usa-olielagre-steg-overraskende-i-sidste-uge",
+      "source": "Børsen",
+      "published_at": "2026-12-23T15:48:49Z",
+      "summary": "De amerikanske råolielagre steg overraskende med 828.000 tønder i den forgangne uge, viser en opgørelse fra det amerikanske energiministerium onsdag eftermiddag. Det følger et dyk på 2,1 mio. tønder igen før.",
+      "category": "samfund"
+    },
+    {
+      "title": "Frankrig rykker præsidentvalg og styrer uden om potentiel 1. maj-uro",
+      "url": "https://borsen.dk/nyheder/udland/frankrig-rykker-praesidentvalg-og-styrer-uden-om-potentiel-1-maj-uro",
+      "source": "Børsen",
+      "published_at": "2026-12-23T15:45:58Z",
+      "summary": "Med oprindelige valgdatoer skulle præsidentvalgets anden runde afholdes i kølvandet på 1. maj-demonstrationer",
+      "category": "samfund"
+    },
+    {
+      "title": "Unge mænd stoppet med 73 kilo nytårskrudt i bilen",
+      "url": "https://www.dr.dk/nyheder/seneste/unge-maend-stoppet-med-73-kilo-nytaarskrudt-i-bilen",
+      "source": "DR",
+      "published_at": "2026-12-23T15:28:27Z",
+      "summary": "",
+      "category": "samfund"
+    },
     {
       "title": "Offentligt toilet sprængt i småstykker",
       "url": "https://www.dr.dk/nyheder/seneste/offentligt-toilet-spraengt-i-smaastykker",
@@ -328,70 +520,6 @@
       "category": "økonomi"
     },
     {
-      "title": "F1 overhaler fodbold: Her er verdens mest værdifulde sportshold",
-      "url": "https://borsen.dk/nyheder/pleasure/f1-overhaler-fodbold-her-er-verdens-mest-vaerdifulde-sportshold",
-      "source": "Børsen",
-      "published_at": "2026-12-23T06:33:32Z",
-      "summary": "Amerikanske fodboldhold præger Forbes’ liste over de mest værdifulde sportshold, som samlet set er 458 mia. kr. værd. Der er kun tre europæiske fodboldklubber blandt top 50, og de taber terræn til NBA og Formel 1",
-      "category": "samfund"
-    },
-    {
-      "title": "Investor vælger tre aktiefa­vo­ritter til 2027: Har lige købt den ene",
-      "url": "https://borsen.dk/nyheder/investor/investor-vaelger-tre-aktiefavoritter-til-2027-har-lige-kobt-den-ene",
-      "source": "Børsen",
-      "published_at": "2026-12-23T06:00:00Z",
-      "summary": "Michelle Nørgaard har udset sig tre aktier, som hun tror, kan få medvind i 2027. Én har hun allerede købt, en anden står øverst på ønskelisten, mens den tredje rummer både store muligheder og betydelige risici",
-      "category": "økonomi"
-    },
-    {
-      "title": "Trump efter Israel-møde: Der er ingen konkrete planer om Iran",
-      "url": "https://borsen.dk/nyheder/udland/trump-efter-israel-mode-der-er-ingen-konkrete-planer-om-iran",
-      "source": "Børsen",
-      "published_at": "2026-12-23T05:45:00Z",
-      "summary": "USA's præsident, Donald Trump, siger, at der ikke er nogen konkrete planer om Iran, efter at han tirsdag har holdt sit første møde med Israels nye premierminister, Gadi Eisenkot. “Vi må se, hvad der sker. Der er ingen umiddelbare planer. Vi er ikke ude efter at gøre noget nu og her.",
-      "category": "samfund"
-    },
-    {
-      "title": "Aktier i Asien: Bekymringer om chiprestriktioner trykker aktiestemningen",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/aktier-i-asien-bekymringer-om-chiprestriktioner-trykker-aktiestemningen",
-      "source": "Børsen",
-      "published_at": "2026-12-23T05:37:49Z",
-      "summary": "De asiatiske aktier falder onsdag da bekymringer om skærpede restriktioner på den amerikanske eksport af AI-chips vejer tungere end meldinger om, at den amerikanske præsident, Donald Trump, har udtrykt skepsis over for lovforslaget.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Flávio Bolsonaro er mål for ransagninger i hvidvaskningssag",
-      "url": "https://borsen.dk/nyheder/udland/flavio-bolsonaro-er-mal-for-ransagninger-i-hvidvaskningssag",
-      "source": "Børsen",
-      "published_at": "2026-12-23T05:28:00Z",
-      "summary": "Politiet i Brasilien har tirsdag foretaget ransagninger rettet mod senator Flávio Bolsonaro som led i en efterforskning af mistanke om hvidvaskning af penge og ulovlige valutaoverførsler. Det skriver nyhedsbureauet Reuters.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Clint Eastwood er død",
-      "url": "https://borsen.dk/nyheder/udland/clint-eastwood-er-dod",
-      "source": "Børsen",
-      "published_at": "2026-12-23T05:12:25Z",
-      "summary": "Clint Eastwood slog igennem som cowboy i westernfilm fra 1960'erne. Tirsdag døde han i sit hjem i Californien",
-      "category": "samfund"
-    },
-    {
-      "title": "Trump er skeptisk over for lovforslag om kontrol af mikrochip",
-      "url": "https://borsen.dk/nyheder/udland/trump-er-skeptisk-over-for-lovforslag-om-kontrol-af-mikrochip",
-      "source": "Børsen",
-      "published_at": "2026-12-23T05:03:14Z",
-      "summary": "Trump har ikke taget stilling til, om han vil nedlægge veto mod lovforslag, der kan skabe konflikt med Kina",
-      "category": "samfund"
-    },
-    {
-      "title": "Sådan gør Novo comeback",
-      "url": "https://borsen.dk/nyheder/podcast/sadan-gor-novo-comeback",
-      "source": "Børsen",
-      "published_at": "2026-12-23T05:00:00Z",
-      "summary": "Aktiechef Lars Hytting, Arthascope, mener, at markedet undervurderer Novos nye middel Glemway. Investor og adm. direktør i Otto Mønsted A/S Nina Movin er enig i, at resultaterne bliver afgørende. Hun venter et uroligt første halvår, hvor investorerne skal følge deres investeringer tæt",
-      "category": "økonomi"
-    },
-    {
       "title": "Han har trukket, Apple, Google og Meta i retten: Nu går topadvokat efter ChatGPT med en sag fra Vordingborg",
       "url": "https://www.version2.dk/artikel/han-har-trukket-apple-google-og-meta-i-retten-nu-gaar-topadvokat-efter-chatgpt-med-en-sag-fra",
       "source": "Version2",
@@ -416,84 +544,12 @@
       "category": "samfund"
     },
     {
-      "title": "Aktieluk i USA: Nedtur til Nvidia og AMD tyngede aktierne",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-nedtur-til-nvidia-og-amd-tyngede-aktierne",
-      "source": "Børsen",
-      "published_at": "2026-12-22T21:20:42Z",
-      "summary": "Efter fire dage med fremgang, der ellers igen sendte det amerikanske aktiemarked en smule i plus for december, faldt aktierne tilbage tirsdag.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Space X gennemfører historisk landing med genanvendelig raket",
-      "url": "https://borsen.dk/nyheder/virksomheder/space-x-gennemforer-historisk-landing-med-genanvendelig-raket",
-      "source": "Børsen",
-      "published_at": "2026-12-22T21:15:49Z",
-      "summary": "Space X’s Starship-raket er tirsdag vendt tilbage til sit opsendelsestårn i Texas efter at have været i kredsløb om Jorden. Det skriver Reuters. Det er en stor milepæl i Space X-grundlægger Elon Musks bestræbelser på at gøre rumopsendelser billigere ved hjælp af genanvendelige rumfartøjer.",
-      "category": "samfund"
-    },
-    {
       "title": "Over 50 personer tiltalt for drab efter eksplosion i Beirut i 2020",
       "url": "https://www.dr.dk/nyheder/seneste/over-50-personer-tiltalt-drab-efter-eksplosion-i-beirut-i-2020",
       "source": "DR",
       "published_at": "2026-12-22T20:48:02Z",
       "summary": "",
       "category": "samfund"
-    },
-    {
-      "title": "16.000 danske VW-biler tilbagekaldes efter livsfarlig fejl",
-      "url": "https://borsen.dk/nyheder/virksomheder/16000-danske-vw-biler-tilbagekaldes-efter-livsfarlig-fejl",
-      "source": "Børsen",
-      "published_at": "2026-12-22T20:08:39Z",
-      "summary": "Fejl i airbag kan slynge metaldele ind i kabinen. Omkring 16.000 VW-biler i Danmark er omfattet, skriver JP.",
-      "category": "samfund"
-    },
-    {
-      "title": "Trumps biblioteksfond underskriver køb af Røde Kors-bygning",
-      "url": "https://borsen.dk/nyheder/udland/trumps-biblioteksfond-underskriver-kob-af-rode-kors-bygning",
-      "source": "Børsen",
-      "published_at": "2026-12-22T19:15:00Z",
-      "summary": "Donald Trumps biblioteksfond har købt Røde Kors' hovedkvarter for at kunne udvide Det Hvide Hus",
-      "category": "samfund"
-    },
-    {
-      "title": "Finlands præsident: Europa er stærkere, end vi tror",
-      "url": "https://borsen.dk/nyheder/proeconomist/finlands-praesident-europa-er-staerkere-end-vi-tror",
-      "source": "Børsen",
-      "published_at": "2026-12-22T19:00:00Z",
-      "summary": "Hold op med at tale Europa ned, lyder opfordringen fra Finlands præsident, Alexander Stubb. Kontinentet står stærkt og er på rette vej",
-      "category": "samfund"
-    },
-    {
-      "title": "Intel overhaler Nvidia indenom i kinesisk chipsalg",
-      "url": "https://borsen.dk/nyheder/virksomheder/intel-overhaler-nvidia-indenom-i-kinesisk-chipsalg",
-      "source": "Børsen",
-      "published_at": "2026-12-22T18:42:01Z",
-      "summary": "Intel har landet en række større købsordrer på sine nye chips til brug i kunstig intelligens. Det skriver Reuters med henvisning til tre unavngivne kilder.",
-      "category": "teknik"
-    },
-    {
-      "title": "Lunar har brugt 4 mia. og tabt over 1 mia.: Nu kommer 200 mio. mere",
-      "url": "https://borsen.dk/nyheder/finans/lunar-har-brugt-4-mia-og-tabt-over-1-mia-nu-kommer-200-mio-mere",
-      "source": "Børsen",
-      "published_at": "2026-12-22T18:00:00Z",
-      "summary": "Lunar vil bruge nye millioner på vækst i Norden. Men ifølge bankekspert Lars Krull har banken først og fremmest brug for at få fyldt pengekassen op igen",
-      "category": "økonomi"
-    },
-    {
-      "title": "Efter “væsentlige svagheder”: Nvidias kreditvurdering sænkes af S&P",
-      "url": "https://borsen.dk/nyheder/virksomheder/efter-vaesentlige-svagheder-nvidias-kreditvurdering-saenkes-af-sp",
-      "source": "Børsen",
-      "published_at": "2026-12-22T17:37:21Z",
-      "summary": "Nvidias langsigtede kreditvurdering er tirsdag blevet sat ned til “AA-” fra “AA” hos S&P, og samtidig sættes udsigterne for vurderingen til “negative” mod førhen på “negativ overvågning”.",
-      "category": "samfund"
-    },
-    {
-      "title": "Aktiestatus i USA: Nye strikse eksportregler sænker Nvidia, Broadcom, AMD og Micron",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/aktiestatus-i-usa-nye-strikse-eksportregler-saenker-nvidia-broadcom-amd-og-micron",
-      "source": "Børsen",
-      "published_at": "2026-12-22T17:23:45Z",
-      "summary": "Efter fire dage med fremgang, der ellers igen sendte det amerikanske aktiemarked en smule i plus for december, falder aktierne tilbage tirsdag.",
-      "category": "økonomi"
     },
     {
       "title": "Efter Nordic Waste-jordskred: Det går fremad for naturen i Alling Å",
@@ -516,62 +572,6 @@
       "url": "https://www.dr.dk/nyheder/seneste/groenland-faar-adgang-til-europaeisk-finansiering",
       "source": "DR",
       "published_at": "2026-12-22T14:23:40Z",
-      "summary": "",
-      "category": "økonomi"
-    },
-    {
-      "title": "To unge drenge sigtet for at have produceret syrebomber",
-      "url": "https://www.dr.dk/nyheder/seneste/unge-drenge-sigtet-have-produceret-syrebomber",
-      "source": "DR",
-      "published_at": "2026-12-22T12:31:09Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Tre mænd tilstår i Danmarks største lattergassag",
-      "url": "https://www.dr.dk/nyheder/seneste/tre-maend-tilstaar-i-danmarks-stoerste-lattergassag",
-      "source": "DR",
-      "published_at": "2026-12-22T12:27:53Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Mangler du et juletræ? Så kan du hente et gratis i Kolding",
-      "url": "https://www.dr.dk/nyheder/seneste/mangler-du-et-juletrae-saa-kan-du-hente-et-gratis-i-kolding",
-      "source": "DR",
-      "published_at": "2026-12-22T10:56:04Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "To mænd tiltalt for seks drabsforsøg efter skud med panserværnsraket",
-      "url": "https://www.dr.dk/nyheder/seneste/maend-tiltalt-seks-drabsforsoeg-efter-skud-med-panservaernsraket",
-      "source": "DR",
-      "published_at": "2026-12-22T09:48:48Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Mette-Marit er fraværende på den norske kongefamilies julefoto",
-      "url": "https://www.dr.dk/nyheder/seneste/mette-marit-er-fravaerende-paa-den-norske-kongefamilies-julefoto",
-      "source": "DR",
-      "published_at": "2026-12-22T09:40:42Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Danske dopingsager får nyt uafhængigt system fra 2027",
-      "url": "https://www.dr.dk/nyheder/seneste/danske-dopingsager-faar-nyt-uafhaengigt-system-fra-2027",
-      "source": "DR",
-      "published_at": "2026-12-22T09:33:43Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Medicinalindustrien drev bnp-vækst i tredje kvartal",
-      "url": "https://www.dr.dk/nyheder/seneste/medicinalindustrien-drev-bnp-vaekst-i-tredje-kvartal",
-      "source": "DR",
-      "published_at": "2026-12-22T07:21:21Z",
       "summary": "",
       "category": "økonomi"
     },
