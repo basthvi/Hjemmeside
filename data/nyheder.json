@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:13:12Z",
+  "generated_at": "2026-12-23T04:32:29Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,46 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Han har trukket, Apple, Google og Meta i retten: Nu går topadvokat efter ChatGPT med en sag fra Vordingborg",
+      "url": "https://www.version2.dk/artikel/han-har-trukket-apple-google-og-meta-i-retten-nu-gaar-topadvokat-efter-chatgpt-med-en-sag-fra",
+      "source": "Version2",
+      "published_at": "2026-12-23T04:00:00Z",
+      "summary": "En 60-årig mand fra Vordingborg fulgte ChatGPTs juridiske rådgivning i en konflikt om husleje. Nu er han blevet smidt ud af sin lejlighed, og ifølge hans amerikanske advokat bør selskabet bag AI-assistenten holdes ansvarligt.",
+      "category": "teknik"
+    },
+    {
+      "title": "35 minearbejdere er fanget i oversvømmet guldmine i Bolivia",
+      "url": "https://www.dr.dk/nyheder/seneste/35-minearbejdere-er-fanget-i-oversvoemmet-guldmine-i-bolivia",
+      "source": "DR",
+      "published_at": "2026-12-23T00:48:35Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Russiske missilangreb rammer boliger i Kyiv og dræber mindst én",
+      "url": "https://www.dr.dk/nyheder/seneste/russiske-missilangreb-rammer-boliger-i-kyiv-og-draeber-mindst-en",
+      "source": "DR",
+      "published_at": "2026-12-22T22:54:07Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Aktieluk i USA: Nedtur til Nvidia og AMD tyngede aktierne",
+      "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-nedtur-til-nvidia-og-amd-tyngede-aktierne",
+      "source": "Børsen",
+      "published_at": "2026-12-22T21:20:42Z",
+      "summary": "Efter fire dage med fremgang, der ellers igen sendte det amerikanske aktiemarked en smule i plus for december, faldt aktierne tilbage tirsdag.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Space X gennemfører historisk landing med genanvendelig raket",
+      "url": "https://borsen.dk/nyheder/virksomheder/space-x-gennemforer-historisk-landing-med-genanvendelig-raket",
+      "source": "Børsen",
+      "published_at": "2026-12-22T21:15:49Z",
+      "summary": "Space X's Starship-raket er tirsdag vendt tilbage til dens opsendelsestårn i Texas efter at have været i kredsløb om Jorden. Det skriver Reuters. Det er en stor milepæl i Space X-grundlægger Elon Musks bestræbelser på at gøre rumopsendelser billigere ved hjælp at genanvendelige rumfartøjer.",
+      "category": "samfund"
+    },
     {
       "title": "Over 50 personer tiltalt for drab efter eksplosion i Beirut i 2020",
       "url": "https://www.dr.dk/nyheder/seneste/over-50-personer-tiltalt-drab-efter-eksplosion-i-beirut-i-2020",
@@ -488,22 +528,6 @@
       "category": "samfund"
     },
     {
-      "title": "Storbanker misser deadline: Tusindvis af kunder mangler penge i gældssag",
-      "url": "https://borsen.dk/nyheder/finans/storbanker-misser-deadline-tusindvis-af-kunder-mangler-penge-i-gaeldssag",
-      "source": "Børsen",
-      "published_at": "2026-12-22T06:27:27Z",
-      "summary": "På snart syvende år venter tusindvis af kunder fortsat på penge fra Danske Bank og Nordea. Minister er klar til at stramme lovgivningen yderligere, hvis det bliver nødvendigt for at få bankerne til at rydde op i gældssager",
-      "category": "økonomi"
-    },
-    {
-      "title": "Årets julegave fra Netflix er en spritny film med Brad Pitt. Og den er femstjernet",
-      "url": "https://borsen.dk/nyheder/pleasure/arets-julegave-fra-netflix-er-en-spritny-film-med-brad-pitt-og-den-er-femstjernet",
-      "source": "Børsen",
-      "published_at": "2026-12-22T06:23:33Z",
-      "summary": "David Fincher instruerer, Quentin Tarantino har skrevet manuskriptet, og Brad Pitt er tilbage som stuntmanden Cliff Booth. Det er Hollywood anno 1977 med humor, coolness og naturligvis vold i de helt rette mængder",
-      "category": "samfund"
-    },
-    {
       "title": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
       "url": "https://www.dr.dk/nyheder/seneste/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait",
       "source": "DR",
@@ -548,22 +572,6 @@
       "url": "https://www.dr.dk/nyheder/seneste/tusinder-var-uden-stroem-i-vaerloese-og-ballerup",
       "source": "DR",
       "published_at": "2026-12-21T12:30:42Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Seks mænd kendt skyldige i drabsforsøg",
-      "url": "https://www.dr.dk/nyheder/seneste/seks-maend-kendt-skyldige-i-drabsforsoeg",
-      "source": "DR",
-      "published_at": "2026-12-21T11:47:01Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Serbisk eks-premierminister er anholdt i sag om korruption",
-      "url": "https://www.dr.dk/nyheder/seneste/serbisk-eks-premierminister-er-anholdt-i-sag-om-korruption",
-      "source": "DR",
-      "published_at": "2026-12-21T11:17:03Z",
       "summary": "",
       "category": "samfund"
     },
