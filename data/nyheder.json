@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:21:00Z",
+  "generated_at": "2026-12-24T20:59:20Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,22 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Politiet efterlyser 83-årig kvinde i Sorø",
+      "url": "https://www.dr.dk/nyheder/seneste/politiet-efterlyser-83-aarig-kvinde-i-soroe",
+      "source": "DR",
+      "published_at": "2026-12-24T17:50:46Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Norsk politi stopper 'julenisse' i kørestol på E6",
+      "url": "https://www.dr.dk/nyheder/seneste/norsk-politi-stopper-julenisse-i-koerestol-paa-e6",
+      "source": "DR",
+      "published_at": "2026-12-24T17:36:08Z",
+      "summary": "",
+      "category": "samfund"
+    },
     {
       "title": "Macron giver Irans præsident røffel over køle- og frysediske",
       "url": "https://www.dr.dk/nyheder/seneste/macron-giver-irans-praesident-roeffel-over-koele-og-frysediske",
@@ -558,22 +574,6 @@
       "published_at": "2026-12-23T12:48:00Z",
       "summary": "Efter at flere eksperter har udpeget problemer og kritiseret Novos kampagne, der går under navnet 'Få det tjekket, mand', går selskabets danske topchef nu i rette med kritikken. Det skriver Medwatch , der har interviewet medicinalselskabets danske landechef, Mads W. Ø. Larsen.",
       "category": "ledelse"
-    },
-    {
-      "title": "Ingen opdaterede influenzatal op til juleaften",
-      "url": "https://www.dr.dk/nyheder/seneste/ingen-opdaterede-influenzatal-op-til-juleaften",
-      "source": "DR",
-      "published_at": "2026-12-23T12:05:13Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Uefa-præsident stiller spørgsmål til Rusland-boykot",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13093276#liveblog-embed",
-      "source": "DR",
-      "published_at": "2026-12-23T09:47:49Z",
-      "summary": "",
-      "category": "samfund"
     },
     {
       "title": "Han har trukket, Apple, Google og Meta i retten: Nu går topadvokat efter ChatGPT med en sag fra Vordingborg",
