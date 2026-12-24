@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:00:49Z",
+  "generated_at": "2026-12-24T04:39:09Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,30 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Aktieluk i USA: Aktier steg solidt med Nvidia og Broadcom i front",
+      "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-aktier-steg-solidt-med-nvidia-og-broadcom-i-front",
+      "source": "Børsen",
+      "published_at": "2026-12-23T21:11:23Z",
+      "summary": "Dagen før jul tikkede de amerikanske aktier opad, selv om flere af de store teknologinavne måtte notere sig tilbagefald.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Julen begynder med våbenhvile i Ukraine og Rusland",
+      "url": "https://borsen.dk/nyheder/udland/julen-begynder-med-vabenhvile-i-ukraine-og-rusland",
+      "source": "Børsen",
+      "published_at": "2026-12-23T21:09:04Z",
+      "summary": "Sent onsdag er en våbenhvile mellem Ukraine og Rusland officielt trådt i kraft. Våbenhvilen begyndte klokken 22.01 dansk tid og skal efter planen sikre en periode på 48 timer uden angreb.",
+      "category": "samfund"
+    },
+    {
+      "title": "USA og Kina enige om forlængelse af handelsvåbenhvile i seks måneder",
+      "url": "https://borsen.dk/nyheder/udland/usa-og-kina-enige-om-forlaengelse-af-handelsvabenhvile-i-seks-maneder",
+      "source": "Børsen",
+      "published_at": "2026-12-23T21:03:01Z",
+      "summary": "USA og Kina er blevet enige om at forlænge den eksisterende våbenhvile i handelskrigen i seks måneder. Det fortæller den amerikanske finansminister, Scott Bessent, ifølge Bloomberg News. Det er den såkaldte \"Busan-aftale\", som er blevet forlænget til den 10. juli næste år.",
+      "category": "økonomi"
+    },
     {
       "title": "FN's Generalforsamling udpeger midlertidig afløser for Guterres",
       "url": "https://www.dr.dk/nyheder/seneste/fn-s-generalforsamling-udpeger-midlertidig-afloeser-guterres",
@@ -494,30 +518,6 @@
       "published_at": "2026-12-23T07:25:04Z",
       "summary": "",
       "category": "samfund"
-    },
-    {
-      "title": "Pas og kørekort blev lækket: Lunar-hack kan omfatte flere end først antaget",
-      "url": "https://borsen.dk/nyheder/finans/pas-og-korekort-blev-laekket-lunar-hack-kan-omfatte-flere-end-forst-antaget",
-      "source": "Børsen",
-      "published_at": "2026-12-23T07:21:13Z",
-      "summary": "En fejl i Lunars egen netværksopsætning gjorde det muligt for uvedkommende at få adgang til fortrolige kundeoplysninger",
-      "category": "samfund"
-    },
-    {
-      "title": "Novo, Coloplast og Demant løftes: Her er de nyeste kursmål",
-      "url": "https://borsen.dk/nyheder/investor/novo-coloplast-og-demant-loftes-her-er-de-nyeste-kursmal",
-      "source": "Børsen",
-      "published_at": "2026-12-23T07:14:52Z",
-      "summary": "Her kan du hver dag følge med i aktieanalytikernes anbefalinger og kursmål på 35 af de største danske aktier",
-      "category": "økonomi"
-    },
-    {
-      "title": "Europæiske aktier stiger – chipaktier ramt af nye fald",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/europaeiske-aktier-stiger-chipaktier-ramt-af-nye-fald",
-      "source": "Børsen",
-      "published_at": "2026-12-23T07:05:46Z",
-      "summary": "Europæiske aktiefutures stiger i onsdagens handel, hvor der ellers er udsigt til kursfald i USA. “Investorerne roterer over i andre sektorer og har således ikke tabt tilliden til aktierne.",
-      "category": "økonomi"
     },
     {
       "title": "Han har trukket, Apple, Google og Meta i retten: Nu går topadvokat efter ChatGPT med en sag fra Vordingborg",
