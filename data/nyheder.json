@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:25:30Z",
+  "generated_at": "2026-12-25T21:03:39Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,62 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Udbrud af fugleinfluenza: Kvart million kyllinger skal aflives i Tyskland",
+      "url": "https://www.dr.dk/nyheder/seneste/udbrud-af-fugleinfluenza-kvart-million-kyllinger-skal-aflives-i-tyskland",
+      "source": "DR",
+      "published_at": "2026-12-25T20:31:53Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Ny regering på Cypern går ind for genforening",
+      "url": "https://www.dr.dk/nyheder/seneste/ny-regering-paa-cypern-gaar-ind-genforening",
+      "source": "DR",
+      "published_at": "2026-12-25T19:52:59Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Soloulykke på Sydfyn: Bil væltet om på taget",
+      "url": "https://www.dr.dk/nyheder/seneste/soloulykke-paa-sydfyn-bil-vaeltet-om-paa-taget",
+      "source": "DR",
+      "published_at": "2026-12-25T18:42:58Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "19 mast ihjel under uddeling af mad til jul i Nigeria",
+      "url": "https://www.dr.dk/nyheder/seneste/19-mast-ihjel-under-uddeling-af-mad-til-jul",
+      "source": "DR",
+      "published_at": "2026-12-25T17:47:08Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Der er fejl i landbrugsstøtten for 61 millioner - det kommer vandløb og vådområder til at betale for",
+      "url": "https://www.dr.dk/nyheder/seneste/fejl-i-landbrugsstoetten-61-millioner-kroner",
+      "source": "DR",
+      "published_at": "2026-12-25T17:33:37Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Teleselskab: Vi ringer mindre til jul, men bruger meget mere data",
+      "url": "https://www.dr.dk/nyheder/seneste/teleselskab-vi-ringer-mindre-til-jul-men-bruger-meget-mere-data",
+      "source": "DR",
+      "published_at": "2026-12-25T16:17:17Z",
+      "summary": "",
+      "category": "teknik"
+    },
+    {
+      "title": "Bakkens tidligere Pjerrot gennem 20 år er død",
+      "url": "https://www.dr.dk/nyheder/seneste/bakkens-tidligere-pjerrot-gennem-20-aar-er-doed",
+      "source": "DR",
+      "published_at": "2026-12-25T15:26:57Z",
+      "summary": "",
+      "category": "samfund"
+    },
     {
       "title": "Nye magtforhold i Mellemøsten",
       "url": "https://borsen.dk/nyheder/proeconomist/nye-magtforhold-i-mellemosten",
@@ -320,30 +376,6 @@
       "category": "samfund"
     },
     {
-      "title": "Domstol forbyder salg af Metas 'smarte' briller",
-      "url": "https://www.dr.dk/nyheder/seneste/domstol-forbyder-salg-af-metas-smarte-briller",
-      "source": "DR",
-      "published_at": "2026-12-24T11:59:59Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "27 dræbt i mistænkt selvmordsangreb i Pakistan",
-      "url": "https://www.dr.dk/nyheder/seneste/27-draebt-i-mistaenkt-selvmordsangreb-i-pakistan",
-      "source": "DR",
-      "published_at": "2026-12-24T11:51:54Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Saunaer ved havnebad i Aarhus i brand torsdag morgen",
-      "url": "https://www.dr.dk/nyheder/seneste/saunaer-ved-havnebad-i-aarhus-i-brand-torsdag-morgen",
-      "source": "DR",
-      "published_at": "2026-12-24T11:49:47Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "Carlsbergs indiske datterselskab får flyvende børsdebut",
       "url": "https://borsen.dk/nyheder/investor/carlsbergs-indiske-datterselskab-far-flyvende-borsdebut",
       "source": "Børsen",
@@ -373,14 +405,6 @@
       "source": "Børsen",
       "published_at": "2026-12-24T09:16:59Z",
       "summary": "Ukraines præsident, Volodymyr Zelenskyj, ønsker at forlænge den igangværende våbenhvile med Rusland, så den fortsætter uafbrudt frem til begyndelsen af januar. Det skriver han torsdag morgen i et opslag på X.",
-      "category": "samfund"
-    },
-    {
-      "title": "Strømafbrydelser flere steder i hovedstadsområdet",
-      "url": "https://www.dr.dk/nyheder/seneste/stroemafbrydelser-flere-steder-i-hovedstadsomraadet",
-      "source": "DR",
-      "published_at": "2026-12-24T09:09:31Z",
-      "summary": "",
       "category": "samfund"
     },
     {
@@ -472,14 +496,6 @@
       "category": "økonomi"
     },
     {
-      "title": "FN's Generalforsamling udpeger midlertidig afløser for Guterres",
-      "url": "https://www.dr.dk/nyheder/seneste/fn-s-generalforsamling-udpeger-midlertidig-afloeser-guterres",
-      "source": "DR",
-      "published_at": "2026-12-23T20:50:16Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "Medie: Zelensky advarede Trump om russisk storangreb før jul",
       "url": "https://borsen.dk/nyheder/udland/medie-zelensky-advarede-trump-om-russisk-storangreb-for-jul",
       "source": "Børsen",
@@ -493,22 +509,6 @@
       "source": "Børsen",
       "published_at": "2026-12-23T19:26:59Z",
       "summary": "To måneder efter valget - og to uger efter enorm eksplosion - får Dejan Soskic til opgave at danne regering",
-      "category": "samfund"
-    },
-    {
-      "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
-      "url": "https://www.dr.dk/nyheder/seneste/tidligere-centralbankchef-skal-forsoege-danne-regering-i-serbien",
-      "source": "DR",
-      "published_at": "2026-12-23T19:24:28Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Hackerangreb rammer 32.000 kunder hos Sunset Boulevard",
-      "url": "https://www.dr.dk/nyheder/seneste/hackerangreb-rammer-32-000-kunder-hos-sunset-boulevard",
-      "source": "DR",
-      "published_at": "2026-12-23T19:15:37Z",
-      "summary": "",
       "category": "samfund"
     },
     {
