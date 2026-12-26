@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:38:08Z",
+  "generated_at": "2026-12-26T19:53:19Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,110 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Polen: Russisk drone har krænket vores luftrum",
+      "url": "https://borsen.dk/nyheder/udland/polen-russisk-drone-har-kraenket-vores-luftrum",
+      "source": "Børsen",
+      "published_at": "2026-12-26T19:44:31Z",
+      "summary": "(Opdateres) Polsk luftrum er lørdag aften blevet krænket af en russisk drone. Det oplyser polsk militær på X ifølge Reuters. De foreløbige undersøgelser tyder på, at dronen er endt i polsk luftrum som følge af militære elektroniske tiltag fra Ukraine, oplyser det polske militær.",
+      "category": "samfund"
+    },
+    {
+      "title": "Har populismen toppet?",
+      "url": "https://borsen.dk/nyheder/proeconomist/har-populismen-toppet",
+      "source": "Børsen",
+      "published_at": "2026-12-26T19:00:00Z",
+      "summary": "Fire faktorer styrker populisternes indflydelse i Europa og resten af verden, skriver Adam Roberts, udenrigsredaktør, The Economist",
+      "category": "samfund"
+    },
+    {
+      "title": "Norsk efterretningschef: Vi vil sandsynligvis se et farligere Rusland næste år",
+      "url": "https://www.dr.dk/nyheder/seneste/norsk-efterretningschef-vi-vil-sandsynligvis-se-et-farligere-rusland-naeste-aar",
+      "source": "DR",
+      "published_at": "2026-12-26T18:59:56Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "“Tre ting, julen kan lære os om konflikter”",
+      "url": "https://borsen.dk/nyheder/opinion/tre-ting-julen-kan-laere-os-om-konflikter",
+      "source": "Børsen",
+      "published_at": "2026-12-26T18:00:00Z",
+      "summary": "Julen er ikke kun hjerternes tid. Det er også konflikternes tid, som mange af os måske er blevet mindet om de seneste dage. Heldigvis er konflikter noget, vi kan blive dygtige til.",
+      "category": "samfund"
+    },
+    {
+      "title": "Mand er kommet alvorligt til skade på skib i Esbjerg Havn",
+      "url": "https://www.dr.dk/nyheder/seneste/mand-er-kommet-alvorligt-til-skade-paa-skib-i-esbjerg-havn",
+      "source": "DR",
+      "published_at": "2026-12-26T17:59:53Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Lektor: Krænkelser af luftrum sker ikke ved en fejl",
+      "url": "https://borsen.dk/nyheder/samfund/lektor-kraenkelser-af-luftrum-sker-ikke-ved-en-fejl",
+      "source": "Børsen",
+      "published_at": "2026-12-26T17:17:57Z",
+      "summary": "Via radiokommunikation og kampfly i luften vil piloter typisk blive advaret, hvis de er ved at krænke luftrummet i et land, hvor de ikke er velkomne. En krænkelse af luftrummet er altså ikke noget, der sker ved en fejl.",
+      "category": "samfund"
+    },
+    {
+      "title": "Medie: Finske og russiske grænsemyndigheder skal mødes om missil",
+      "url": "https://borsen.dk/nyheder/udland/medie-finske-og-russiske-graensemyndigheder-skal-modes-om-missil",
+      "source": "Børsen",
+      "published_at": "2026-12-26T17:15:49Z",
+      "summary": "Der er ifølge Yle planlagt et fysisk møde mellem Ruslands og Finlands grænsemyndigheder",
+      "category": "samfund"
+    },
+    {
+      "title": "“Megaudbud skulle give større effektivitet – men ender med at forringe konkurrencen”",
+      "url": "https://borsen.dk/nyheder/opinion/megaudbud-skulle-give-storre-effektivitet-men-ender-med-at-forringe-konkurrencen",
+      "source": "Børsen",
+      "published_at": "2026-12-26T17:00:00Z",
+      "summary": "Konkurrence- og Forbrugerstyrelsen peger i Status for offentlig konkurrence 2025 på, at prisen på en offentlig opgave er 10-13 pct. lavere, når et udbud modtager fire tilbud frem for ét. Samtidig modtog omkring en tredjedel af de offentlige kontrakter i 2022 og 2023 kun ét tilbud.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Opfordring efter husbrand: Opbevar fyrværkeri forsvarligt",
+      "url": "https://www.dr.dk/nyheder/seneste/opfordring-efter-husbrand-opbevar-fyrvaerkeri-forsvarligt",
+      "source": "DR",
+      "published_at": "2026-12-26T16:58:37Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Svært at rekruttere: Efter 80 år i Viborg rykkede designhandelshus hovedsædet østpå",
+      "url": "https://borsen.dk/nyheder/virksomheder/svaert-at-rekruttere-efter-80-ar-i-viborg-rykkede-designhandelshus-hovedsaedet-ostpa",
+      "source": "Børsen",
+      "published_at": "2026-12-26T16:04:01Z",
+      "summary": "F&H Group og en række andre virksomheder har på det seneste rykket deres hovedsæder med centrale funktioner fra vest mod øst. Koncernchef Bo Lybæk, milliardkoncernen GPV gjorde det med succes allerede for syv år siden – fra vestjyske Tarm til østjyske Vejle",
+      "category": "økonomi"
+    },
+    {
+      "title": "Lokale fiskere kan blive del af nyoprettet forsvarsenhed i Grønland",
+      "url": "https://borsen.dk/nyheder/udland/lokale-fiskere-kan-blive-del-af-nyoprettet-forsvarsenhed-i-gronland",
+      "source": "Børsen",
+      "published_at": "2026-12-26T15:57:59Z",
+      "summary": "Der oprettes en ny enhed under Forsvaret, der skal styrke det lokale beredskab i Grønland. Der er tale om en enhed af grønlandske \"rangers\", der skal bidrage til Forsvarets overvågning. Det oplyser Forsvarsministeriet lørdag i en pressemeddelelse.",
+      "category": "samfund"
+    },
+    {
+      "title": "Fra læbestift til spa: Sådan forkæler vi os selv i krisetider",
+      "url": "https://borsen.dk/nyheder/proeconomist/fra-laebestift-til-spa-sadan-forkaeler-vi-os-selv-i-krisetider",
+      "source": "Børsen",
+      "published_at": "2026-12-26T15:00:00Z",
+      "summary": "Når pengene er små, skærer forbrugerne ned på luksus. Men spabehandlinger er en undtagelse",
+      "category": "økonomi"
+    },
+    {
+      "title": "20 meldes dræbt i ny kaotisk maduddeling i Nigeria",
+      "url": "https://www.dr.dk/nyheder/seneste/20-meldes-draebt-i-ny-kaotisk-maduddeling-i-nigeria",
+      "source": "DR",
+      "published_at": "2026-12-26T14:35:46Z",
+      "summary": "",
+      "category": "samfund"
+    },
     {
       "title": "Medie: To fintechbanker fylder i britiske svindelklager",
       "url": "https://borsen.dk/nyheder/finans/medie-to-fintechbanker-fylder-i-britiske-svindelklager",
@@ -360,14 +464,6 @@
       "category": "samfund"
     },
     {
-      "title": "Mand kørt ihjel ved Ranum - bilist er anholdt",
-      "url": "https://www.dr.dk/nyheder/seneste/mand-koert-ihjel-ved-ranum-bilist-er-anholdt",
-      "source": "DR",
-      "published_at": "2026-12-25T08:58:42Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "Trump vil afklare mulig militæraktion i Cuba inden for få uger",
       "url": "https://borsen.dk/nyheder/udland/trump-vil-afklare-mulig-militaeraktion-i-cuba-inden-for-fa-uger",
       "source": "Børsen",
@@ -392,14 +488,6 @@
       "category": "økonomi"
     },
     {
-      "title": "Sydkorea undersøger muligt datalæk",
-      "url": "https://www.dr.dk/nyheder/seneste/sydkorea-undersoeger-muligt-datalaek",
-      "source": "DR",
-      "published_at": "2026-12-25T07:13:02Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "Minister tog »første skridt« mod Microsoft-uafhængighed: Nu er projektet i al stilhed skrottet",
       "url": "https://www.version2.dk/artikel/minister-tog-foerste-skridt-mod-microsoft-uafhaengighed-nu-er-projektet-i-al-stilhed-skrottet-0",
       "source": "Version2",
@@ -413,22 +501,6 @@
       "source": "Børsen",
       "published_at": "2026-12-25T06:00:00Z",
       "summary": "HBO Max tager sig god tid på turen fra pulterrummet under trappen til Hogwarts. Det giver plads til afskeden på perronen, det mystiske slik i toget og en ny Harry Potter, som denne anmelder allerede har fidus til",
-      "category": "samfund"
-    },
-    {
-      "title": "Politiet efterlyser 83-årig kvinde i Sorø",
-      "url": "https://www.dr.dk/nyheder/seneste/politiet-efterlyser-83-aarig-kvinde-i-soroe",
-      "source": "DR",
-      "published_at": "2026-12-24T17:50:46Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Norsk politi stopper 'julenisse' i kørestol på E6",
-      "url": "https://www.dr.dk/nyheder/seneste/norsk-politi-stopper-julenisse-i-koerestol-paa-e6",
-      "source": "DR",
-      "published_at": "2026-12-24T17:36:08Z",
-      "summary": "",
       "category": "samfund"
     },
     {
@@ -502,78 +574,6 @@
       "published_at": "2026-12-24T11:24:27Z",
       "summary": "Carlsbergs indiske datterselskab, Carlsberg India, har torsdag fået en flyvende start på børsen i Indien. Aktien sluttede sin første handelsdag i kurs 503,80 rupier, hvilket er en stigning på 18,5 pct. i forhold til udbudskursen på 425 rupier pr. aktie, fremgår det af CNBC.",
       "category": "økonomi"
-    },
-    {
-      "title": "Global formuerådgiver ser aktier stige 20 pct.: Her hendes scenarier for 2027",
-      "url": "https://borsen.dk/nyheder/investor/global-formueradgiver-ser-aktier-stige-20-pct-her-hendes-scenarier-for-2027",
-      "source": "Børsen",
-      "published_at": "2026-12-24T10:58:03Z",
-      "summary": "Madison Faller, global investeringsstrateg i J.P. Morgan Private Bank, har regnet på tre scenarier for 2027. Nu fortæller hun, hvordan investorer kan rykke rundt i porteføljen for at være bedst positioneret til det nye år",
-      "category": "økonomi"
-    },
-    {
-      "title": "Her laver de 80 pct. af hele verdens julepynt",
-      "url": "https://borsen.dk/nyheder/okonomi/her-laver-de-80-pct-af-hele-verdens-julepynt",
-      "source": "Børsen",
-      "published_at": "2026-12-24T10:00:10Z",
-      "summary": "Julemandens rigtige værksted? Glem Grønland. Det ligger i en enorm klynge af fabrikker i kinesiske Yiwu",
-      "category": "samfund"
-    },
-    {
-      "title": "Zelenskyj vil forlænge våbenhvile – Rusland melder om hundredvis af brud",
-      "url": "https://borsen.dk/nyheder/udland/zelenskyj-vil-forlaenge-vabenhvile-rusland-melder-om-hundredvis-af-brud",
-      "source": "Børsen",
-      "published_at": "2026-12-24T09:16:59Z",
-      "summary": "Ukraines præsident, Volodymyr Zelenskyj, ønsker at forlænge den igangværende våbenhvile med Rusland, så den fortsætter uafbrudt frem til begyndelsen af januar. Det skriver han torsdag morgen i et opslag på X.",
-      "category": "samfund"
-    },
-    {
-      "title": "De har forvandlet snuskede øvelokaler til en ren forretning – nu satser de internationalt",
-      "url": "https://borsen.dk/nyheder/ledelse/de-har-forvandlet-snuskede-ovelokaler-til-en-ren-forretning-nu-satser-de-internationalt",
-      "source": "Børsen",
-      "published_at": "2026-12-24T08:57:44Z",
-      "summary": "Tre jyske iværksættere har gjort en forretning ud af noget, de færreste har betragtet som et seriøst marked: øvelokaler til musikere. Nu vil de tage deres koncept til udlandet",
-      "category": "ledelse"
-    },
-    {
-      "title": "Overblik: Her er analytikernes syn på de største danske aktier",
-      "url": "https://borsen.dk/nyheder/investor/overblik-her-er-analytikernes-syn-pa-de-storste-danske-aktier",
-      "source": "Børsen",
-      "published_at": "2026-12-24T08:36:52Z",
-      "summary": "Her kan du hver dag følge med i aktieanalytikernes anbefalinger og kursmål på 35 af de største danske aktier",
-      "category": "økonomi"
-    },
-    {
-      "title": "Finske myndigheder har fundet nedskudt objekt",
-      "url": "https://borsen.dk/nyheder/udland/finske-myndigheder-har-fundet-nedskudt-objekt",
-      "source": "Børsen",
-      "published_at": "2026-12-24T08:35:00Z",
-      "summary": "Dele af det objekt, der onsdag blev skudt ned over det centrale Finland, er blevet fundet. Det oplyser finske myndigheder torsdag morgen. Et kampfly fulgte onsdag det flyvende objekt, inden det blev skudt ned klokken 10.55 dansk tid.",
-      "category": "samfund"
-    },
-    {
-      "title": "Space X erkender hastighedsbegrænsninger på Ukraines brug af Starlink",
-      "url": "https://borsen.dk/nyheder/udland/space-x-erkender-hastighedsbegraensninger-pa-ukraines-brug-af-starlink",
-      "source": "Børsen",
-      "published_at": "2026-12-24T08:23:00Z",
-      "summary": "Elon Musks teknologiselskab Space X indførte i oktober hastighedsbegrænsninger på Ukraines brug af satellitnetværket Starlink. Det erkender selskabet i en meddelelse på sin hjemmeside onsdag.",
-      "category": "teknik"
-    },
-    {
-      "title": "Rusland melder om angreb efter julevåbenhvile er påbegyndt",
-      "url": "https://borsen.dk/nyheder/udland/rusland-melder-om-angreb-efter-julevabenhvile-er-pabegyndt",
-      "source": "Børsen",
-      "published_at": "2026-12-24T08:13:07Z",
-      "summary": "Ukrainske droneangreb har dræbt to personer og såret yderligere seks i den sydlige russiske region Rostov. Det melder guvernør i Rostov, Yuri Slyusar, på beskedtjenesten Telegram torsdag ifølge nyhedsbureauet Reuters. Mere end 20 droner var ifølge Slyusar involveret.",
-      "category": "teknik"
-    },
-    {
-      "title": "Trump forventer overholdelse af våbenhvile mellem Ukraine og Rusland",
-      "url": "https://borsen.dk/nyheder/udland/trump-forventer-overholdelse-af-vabenhvile-mellem-ukraine-og-rusland",
-      "source": "Børsen",
-      "published_at": "2026-12-24T08:10:00Z",
-      "summary": "USA's præsident, Donald Trump, forventer, at våbenhvilen mellem Rusland og Ukraine, som trådte i kraft sent onsdag dansk tid, vil blive overholdt fuldt ud. Det skriver præsidenten i et opslag på sit sociale medie, Truth Social, natten til torsdag dansk tid.",
-      "category": "samfund"
     },
     {
       "title": "Sådan blev open source hverdag for 16.000 ansatte i Østrigs militær: »Vi skal fungere, når intet andet gør«",
