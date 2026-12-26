@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:18:23Z",
+  "generated_at": "2026-12-26T14:38:08Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,158 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Medie: To fintechbanker fylder i britiske svindelklager",
+      "url": "https://borsen.dk/nyheder/finans/medie-to-fintechbanker-fylder-i-britiske-svindelklager",
+      "source": "Børsen",
+      "published_at": "2026-12-26T14:30:00Z",
+      "summary": "Klagerne handler især om kunder, der er blevet narret til at overføre penge til svindlere eller har fået penge trukket fra kontoen uden deres viden",
+      "category": "samfund"
+    },
+    {
+      "title": "Investeringsstrateg venter techoptur i 2027, men én risiko kan ramme hele markedet",
+      "url": "https://borsen.dk/nyheder/investor/investeringsstrateg-venter-techoptur-i-2027-men-en-risiko-kan-ramme-hele-markedet",
+      "source": "Børsen",
+      "published_at": "2026-12-26T14:00:00Z",
+      "summary": "Techaktierne står til endnu et år med kursstigninger, vurderer Danske Banks investeringsstrateg Lars Skovgaard Andersen.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Finsk grænsepoliti: Russisk fragtfly krænkede luftrum i to minutter",
+      "url": "https://borsen.dk/nyheder/udland/finsk-graensepoliti-russisk-fragtfly-kraenkede-luftrum-i-to-minutter",
+      "source": "Børsen",
+      "published_at": "2026-12-26T13:49:01Z",
+      "summary": "Det var angiveligt et større russisk fragtfly af typen AN-124 tilhørende det russiske militær, der ifølge Finland krænkede finsk luftrum over Den Finske Bugt fredag aften.",
+      "category": "samfund"
+    },
+    {
+      "title": "“Når AI fjerner friktionen, bliver vi dummere”",
+      "url": "https://borsen.dk/nyheder/opinion/nar-ai-fjerner-friktionen-bliver-vi-dummere",
+      "source": "Børsen",
+      "published_at": "2026-12-26T12:55:00Z",
+      "summary": "Kunstig intelligens gør os i stand til at effektivisere mange af de mentale mellemregninger væk, som hidtil har gjort os fagligt dygtigere. Det kan blive en dyr besparelse.",
+      "category": "teknik"
+    },
+    {
+      "title": "Mand i kritisk tilstand efter skyderi i tysk kurbad",
+      "url": "https://www.dr.dk/nyheder/seneste/mand-i-kritisk-tilstand-efter-skyderi-i-tysk-kurbad",
+      "source": "DR",
+      "published_at": "2026-12-26T12:54:50Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Boko Haram har dræbt 56 soldater i Tchad",
+      "url": "https://www.dr.dk/nyheder/seneste/boko-haram-har-draebt-56-soldater-i-tchad",
+      "source": "DR",
+      "published_at": "2026-12-26T12:43:30Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Dagens prisoverblik: Tjek prisen på el, gas og brændstof",
+      "url": "https://borsen.dk/nyheder/generelt/dagens-prisoverblik-tjek-prisen-pa-el-gas-og-braendstof",
+      "source": "Børsen",
+      "published_at": "2026-12-26T12:14:14Z",
+      "summary": "På denne side kan du dag for dag følge med i, hvordan priserne på el, gas, benzin og diesel udvikler sig",
+      "category": "samfund"
+    },
+    {
+      "title": "Over 7.000 er døde af ebola i DR Congo",
+      "url": "https://www.dr.dk/nyheder/seneste/over-7-000-er-doede-af-ebola-i-dr-congo",
+      "source": "DR",
+      "published_at": "2026-12-26T12:12:17Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Krig og sanktioner ryster Iran – men regimet fortsætter som hidtil",
+      "url": "https://borsen.dk/nyheder/proeconomist/krig-og-sanktioner-ryster-iran-men-regimet-fortsaetter-som-hidtil",
+      "source": "Børsen",
+      "published_at": "2026-12-26T11:51:00Z",
+      "summary": "Militæret vil få lidt større indflydelse på landets ledelse",
+      "category": "ledelse"
+    },
+    {
+      "title": "Se listen: Her er årets største bolighandler",
+      "url": "https://borsen.dk/nyheder/okonomi/se-listen-her-er-arets-storste-bolighandler",
+      "source": "Børsen",
+      "published_at": "2026-12-26T10:45:34Z",
+      "summary": "Se de fem dyreste handler med henholdsvis huse, lejligheder og sommerhuse i løbet af 2026",
+      "category": "samfund"
+    },
+    {
+      "title": "Dansk model hjælper New Yorks elite med at finde den eneste ene – for 385.000 kr.",
+      "url": "https://borsen.dk/nyheder/pleasure/dansk-model-hjaelper-new-yorks-elite-med-at-finde-den-eneste-ene-for-385000-kr",
+      "source": "Børsen",
+      "published_at": "2026-12-26T09:30:05Z",
+      "summary": "Danske Regitze Rollins har skiftet catwalken ud med et kontor på Manhattan for at skabe Ethos + Eros, en eksklusiv kærlighedsforretning for verdens mest succesfulde mænd",
+      "category": "samfund"
+    },
+    {
+      "title": "En person er dræbt og 13 er såret i russiske missilangreb på Kyiv",
+      "url": "https://borsen.dk/nyheder/udland/en-person-er-draebt-og-13-er-saret-i-russiske-missilangreb-pa-kyiv",
+      "source": "Børsen",
+      "published_at": "2026-12-26T08:59:11Z",
+      "summary": "Kort efter afslutning på våbenhvile angreb Rusland Ukraines hovedstad med ballistiske missiler og droner",
+      "category": "samfund"
+    },
+    {
+      "title": "Sydkorea frygter stort datalæk efter muligt AI-angreb",
+      "url": "https://borsen.dk/nyheder/udland/sydkorea-frygter-stort-datalaek-efter-muligt-ai-angreb",
+      "source": "Børsen",
+      "published_at": "2026-12-26T08:35:31Z",
+      "summary": "Personoplysninger på op mod 860.000 rejsende kan være blevet lækket i et formodet hackerangreb på de sydkoreanske toldmyndigheder. Det oplyste de sydkoreanske toldmyndigheder fredag, skriver Reuters . Myndigheden mistænker, at angrebet er sket ved brug af AI.",
+      "category": "teknik"
+    },
+    {
+      "title": "Chipaktier i store kursdyk: Analytikere ser potentiale på op til 110 pct.",
+      "url": "https://borsen.dk/nyheder/investor/chipaktier-i-store-kursdyk-analytikere-ser-potentiale-pa-op-til-110-pct",
+      "source": "Børsen",
+      "published_at": "2026-12-26T07:55:10Z",
+      "summary": "Trods voldsomme kursfald har analytikerne overvejende skruet op for chipaktiernes indtjeningsforventninger, viser en Børsen-analyse. Men på længere sigt er der stor usikkerhed om holdbarheden af den høje vækst",
+      "category": "teknik"
+    },
+    {
+      "title": "“Det skal kunne betale sig at holde danskerne raske”",
+      "url": "https://borsen.dk/nyheder/opinion/det-skal-kunne-betale-sig-at-holde-danskerne-raske",
+      "source": "Børsen",
+      "published_at": "2026-12-26T07:30:00Z",
+      "summary": "Otte kroniske sygdomme holder i dag omkring 74.500 fuldtidspersoner ude af arbejdsstyrken. Mere end en million danskere lever med mindst én af dem. Det er et tab for den enkelte, og det er et tab for et samfund, der i forvejen mangler hænder.",
+      "category": "samfund"
+    },
+    {
+      "title": "Russisk militærfly mistænkt for at krænke finsk luftrum",
+      "url": "https://borsen.dk/nyheder/udland/russisk-militaerfly-mistaenkt-for-at-kraenke-finsk-luftrum",
+      "source": "Børsen",
+      "published_at": "2026-12-26T06:50:28Z",
+      "summary": "Et russisk militærfly mistænkes for at have krænket finsk luftrum over Den Finske Bugt fredag aften. Det meddeler Finlands forsvarsministerium.",
+      "category": "samfund"
+    },
+    {
+      "title": "Eksplosioner lyder i Kyiv efter udløb af julevåbenhvile",
+      "url": "https://borsen.dk/nyheder/udland/eksplosioner-lyder-i-kyiv-efter-udlob-af-julevabenhvile",
+      "source": "Børsen",
+      "published_at": "2026-12-26T06:39:25Z",
+      "summary": "Kort efter en midlertidig våbenhvile mellem Rusland og Ukraine udløb fredag aften, kunne der høres eksplosioner over Ukraines hovedstad, Kyiv. Det rapporterer journalister fra nyhedsbureauet AFP. Våbenhvilen udløb natten til lørdag klokken 00.01 Moskva-tid – eller fredag klokken 22.01 dansk tid.",
+      "category": "samfund"
+    },
+    {
+      "title": "De første 48 timers våbenhvile i Ukraine og Rusland er slut",
+      "url": "https://borsen.dk/nyheder/udland/de-forste-48-timers-vabenhvile-i-ukraine-og-rusland-er-slut",
+      "source": "Børsen",
+      "published_at": "2026-12-26T06:36:07Z",
+      "summary": "Den første af tre våbenhviler på hver 48 timer mellem Rusland og Ukraine er udløbet natten til lørdag klokken 00.01 Moskva-tid – eller fredag klokken 22.01 dansk tid. Begge sider beskylder hinanden for at have brudt våbenhvilen i juledagene.",
+      "category": "samfund"
+    },
+    {
+      "title": "To vidt forskellige arbejdsliv viser, hvad ATP betyder i alderdommen",
+      "url": "https://borsen.dk/nyheder/finans/to-vidt-forskellige-arbejdsliv-viser-hvad-atp-betyder-i-alderdommen",
+      "source": "Børsen",
+      "published_at": "2026-12-26T06:00:00Z",
+      "summary": "Et langt arbejdsliv med obligatoriske indbetalinger til ATP har vidt forskellig betydning for to danske pensionister. Mens pengene giver Inge Meagher luft i økonomien, er de for Kurt Kristensen et mindre supplement til en langt større pensionsindtægt.",
+      "category": "økonomi"
+    },
     {
       "title": "Udbrud af fugleinfluenza: Kvart million kyllinger skal aflives i Tyskland",
       "url": "https://www.dr.dk/nyheder/seneste/udbrud-af-fugleinfluenza-kvart-million-kyllinger-skal-aflives-i-tyskland",
@@ -109,14 +261,6 @@
       "source": "DR",
       "published_at": "2026-12-25T12:40:26Z",
       "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Dagens prisoverblik: Følg elprisen time for time",
-      "url": "https://borsen.dk/nyheder/generelt/dagens-prisoverblik-folg-elprisen-time-for-time",
-      "source": "Børsen",
-      "published_at": "2026-12-25T12:18:14Z",
-      "summary": "På denne side kan du dag for dag følge med i, hvordan priserne på el, gas, benzin og diesel udvikler sig",
       "category": "samfund"
     },
     {
@@ -288,14 +432,6 @@
       "category": "samfund"
     },
     {
-      "title": "Macron giver Irans præsident røffel over køle- og frysediske",
-      "url": "https://www.dr.dk/nyheder/seneste/macron-giver-irans-praesident-roeffel-over-koele-og-frysediske",
-      "source": "DR",
-      "published_at": "2026-12-24T15:07:10Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "Nordea har finansieret grønne projekter for 16 mia. kr. – og ser nye muligheder",
       "url": "https://borsen.dk/nyheder/baeredygtig/nordea-har-finansieret-gronne-projekter-for-16-mia-kr-og-ser-nye-muligheder",
       "source": "Børsen",
@@ -312,28 +448,12 @@
       "category": "samfund"
     },
     {
-      "title": "Lynnedslag dræber seks under fodboldkamp i Sydafrika",
-      "url": "https://www.dr.dk/nyheder/seneste/lynnedslag-draeber-seks-under-fodboldkamp-i-sydafrika",
-      "source": "DR",
-      "published_at": "2026-12-24T14:17:22Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "Snart kan AI forbedre sig selv. Det gør det sværere at holde teknologien under kontrol",
       "url": "https://borsen.dk/nyheder/proeconomist/snart-kan-ai-forbedre-sig-selv-det-gor-det-svaerere-at-holde-teknologien-under-kontrol",
       "source": "Børsen",
       "published_at": "2026-12-24T14:10:00Z",
       "summary": "Det kommende år bliver afgørende for den kunstige intelligens’ fremtid",
       "category": "teknik"
-    },
-    {
-      "title": "Bevæbnede mænd på motorcykler dræber mindst 30 civile i Burkina Faso",
-      "url": "https://www.dr.dk/nyheder/seneste/bevaebnede-maend-paa-motorcykler-draeber-mindst-30-civile-i-burkina-faso",
-      "source": "DR",
-      "published_at": "2026-12-24T13:55:47Z",
-      "summary": "",
-      "category": "samfund"
     },
     {
       "title": "Medicin mod aldring får nyt liv",
@@ -462,126 +582,6 @@
       "published_at": "2026-12-24T07:00:00Z",
       "summary": "Redaktionens favoritter: Frygten for at blive tvunget over i tech-giganternes cloud-miljøer har fået det østrigske militær til at marchere mod open source.",
       "category": "teknik"
-    },
-    {
-      "title": "Ingen gider eje AL Sydbanks juletræer – heller ikke banken selv",
-      "url": "https://borsen.dk/nyheder/finans/ingen-gider-eje-al-sydbanks-juletraeer-heller-ikke-banken-selv",
-      "source": "Børsen",
-      "published_at": "2026-12-24T06:00:00Z",
-      "summary": "AL Sydbanks juletræsproducent står til endnu et underskud, men formanden tror nu på, at banken kan komme af med selskabet inden for to år",
-      "category": "økonomi"
-    },
-    {
-      "title": "Aktieluk i USA: Aktier steg solidt med Nvidia og Broadcom i front",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-aktier-steg-solidt-med-nvidia-og-broadcom-i-front",
-      "source": "Børsen",
-      "published_at": "2026-12-23T21:11:23Z",
-      "summary": "Dagen før jul tikkede de amerikanske aktier opad, selv om flere af de store teknologinavne måtte notere sig tilbagefald.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Julen begynder med våbenhvile i Ukraine og Rusland",
-      "url": "https://borsen.dk/nyheder/udland/julen-begynder-med-vabenhvile-i-ukraine-og-rusland",
-      "source": "Børsen",
-      "published_at": "2026-12-23T21:09:04Z",
-      "summary": "Sent onsdag er en våbenhvile mellem Ukraine og Rusland officielt trådt i kraft. Våbenhvilen begyndte klokken 22.01 dansk tid og skal efter planen sikre en periode på 48 timer uden angreb.",
-      "category": "samfund"
-    },
-    {
-      "title": "USA og Kina enige om forlængelse af handelsvåbenhvile i seks måneder",
-      "url": "https://borsen.dk/nyheder/udland/usa-og-kina-enige-om-forlaengelse-af-handelsvabenhvile-i-seks-maneder",
-      "source": "Børsen",
-      "published_at": "2026-12-23T21:03:01Z",
-      "summary": "USA og Kina er blevet enige om at forlænge den eksisterende våbenhvile i handelskrigen i seks måneder. Det fortæller den amerikanske finansminister, Scott Bessent, ifølge Bloomberg News. Det er den såkaldte \"Busan-aftale\", som er blevet forlænget til den 10. juli næste år.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Medie: Zelensky advarede Trump om russisk storangreb før jul",
-      "url": "https://borsen.dk/nyheder/udland/medie-zelensky-advarede-trump-om-russisk-storangreb-for-jul",
-      "source": "Børsen",
-      "published_at": "2026-12-23T20:31:16Z",
-      "summary": "Ukraines præsident, Volodymyr Zelensky, advarede ifølge et interview med det amerikanske medie Axios USA's præsident, Donald Trump, om et forestående russisk storangreb mod Ukraine inden en planlagt julevåbenhvile.",
-      "category": "samfund"
-    },
-    {
-      "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
-      "url": "https://borsen.dk/nyheder/udland/tidligere-centralbankchef-skal-forsoge-at-danne-regering-i-serbien",
-      "source": "Børsen",
-      "published_at": "2026-12-23T19:26:59Z",
-      "summary": "To måneder efter valget - og to uger efter enorm eksplosion - får Dejan Soskic til opgave at danne regering",
-      "category": "samfund"
-    },
-    {
-      "title": "Wall Street venter stærkt comeback til guldet i 2027",
-      "url": "https://borsen.dk/nyheder/udland/wall-street-venter-staerkt-comeback-til-guldet-i-2027",
-      "source": "Børsen",
-      "published_at": "2026-12-23T19:13:56Z",
-      "summary": "Efter en hård medfart til guldet i 2026 regner de store investeringsbanker med et comeback i 2027. Det skriver Yahoo Finance. Prisen på guld satte i starten af 2026 rekord, men sidenhen er den faldet kraftigt, efterhånden som alverdens centralbanker har hævet renteniveauerne.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Sikkerhedsbrud hos IT-leverandør rammer 32.000 Sunset Boulevard-kunder",
-      "url": "https://borsen.dk/nyheder/virksomheder/sikkerhedsbrud-hos-it-leverandor-rammer-32000-sunset-boulevard-kunder",
-      "source": "Børsen",
-      "published_at": "2026-12-23T19:09:21Z",
-      "summary": "Sunset Boulevard advarer 32.000 berørte kunder mod falske mails efter hacking. Ingen betalingsdata er ramt",
-      "category": "samfund"
-    },
-    {
-      "title": "Frankrig kan stå foran et historisk magtskifte: Le Pen udfordrer den gamle orden",
-      "url": "https://borsen.dk/nyheder/proeconomist/frankrig-kan-sta-foran-et-historisk-magtskifte-le-pen-udfordrer-den-gamle-orden",
-      "source": "Børsen",
-      "published_at": "2026-12-23T19:01:42Z",
-      "summary": "Frankrig kan for første gang få en højrepopulistisk præsident",
-      "category": "samfund"
-    },
-    {
-      "title": "Russisk angreb rammer Røde Kors-hovedkvarter i Kyiv",
-      "url": "https://borsen.dk/nyheder/udland/russisk-angreb-rammer-rode-kors-hovedkvarter-i-kyiv",
-      "source": "Børsen",
-      "published_at": "2026-12-23T18:50:40Z",
-      "summary": "Røde Kors' kontor i Ukraines hovedstad er brudt i brand efter russisk angreb, meddeler udenrigsminister",
-      "category": "samfund"
-    },
-    {
-      "title": "Særligt én ting bekymrer Vattenfalls topchef: “Vi taler ikke om det i samme omfang”",
-      "url": "https://borsen.dk/nyheder/baeredygtig/saerligt-en-ting-bekymrer-vattenfalls-topchef-vi-taler-ikke-om-det-i-samme-omfang",
-      "source": "Børsen",
-      "published_at": "2026-12-23T18:00:00Z",
-      "summary": "Europa er nødt til at sætte tempoet op på flere områder, mener topchef for den svenske energikæmpe Vattenfall. Båndene skal kappes til fossile brændsler, mens vedvarende energiformer og konkurrencedygtige selskaber skal sikres endnu hurtigere",
-      "category": "ledelse"
-    },
-    {
-      "title": "Space X belønnes for historisk førstegangsbedrift",
-      "url": "https://borsen.dk/nyheder/udland/space-x-belonnes-for-historisk-forstegangsbedrift",
-      "source": "Børsen",
-      "published_at": "2026-12-23T17:54:24Z",
-      "summary": "Space X lykkedes tirsdag for første gang med en historisk teknisk succes, hvilket onsdag sender aktien op med 4,4 pct. til 156,92 dollar. Det skete, da rumskibet Starship 43 efter genindtræden i atmosfæren vendte tilbage til sin opsendelsesrampe i Texas.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Aktiestatus i USA: Nvidia og Broadcom trækker aktier i plus - SpaceX belønnes",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/aktiestatus-i-usa-nvidia-og-broadcom-traekker-aktier-i-plus-spacex-belonnes",
-      "source": "Børsen",
-      "published_at": "2026-12-23T17:22:00Z",
-      "summary": "Dagen før jul tikker de amerikanske aktier let opad, selv om flere af de store teknologinavne kæmper med tilbagefald.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Hun blev kåret til verdens smukkeste – så blandede Trump og Elon Musk sig",
-      "url": "https://borsen.dk/nyheder/pleasure/hun-blev-karet-til-verdens-smukkeste-sa-blandede-trump-og-elon-musk-sig",
-      "source": "Børsen",
-      "published_at": "2026-12-23T17:06:13Z",
-      "summary": "Victoria Kjær Theilvig tvang sig ud af sin skal og overvandt ikke bare sin egen generthed, men et helt felt med kandidater fra hele verden til Miss Universe. Hun blev den første danske vinder nogensinde, men også den første blondine i mange år. Og så stak det ellers af",
-      "category": "samfund"
-    },
-    {
-      "title": "Aktieluk i Europa: Lukrativt bud sendte Imperial Brands til tops i grønt marked",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-europa-lukrativt-bud-sendte-imperial-brands-til-tops-i-gront-marked",
-      "source": "Børsen",
-      "published_at": "2026-12-23T17:05:04Z",
-      "summary": "Et femte og sidste bud på Imperial Brands sendte onsdag den britiske tobaksproducent til vejrs i et højgrønt Stoxx 600. Her gjorde franske Alstom følge efter en brasiliansk ordre på metrotog.",
-      "category": "samfund"
     }
   ]
 }
