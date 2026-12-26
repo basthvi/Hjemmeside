@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:53:19Z",
+  "generated_at": "2026-12-26T23:20:26Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -8,11 +8,27 @@
   "source_errors": [],
   "items": [
     {
+      "title": "City-træner vil 'hvile' Donarumma efter gentagne fejl",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105434#liveblog-embed",
+      "source": "DR",
+      "published_at": "2026-12-26T22:33:14Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Haaland scorer nok engang og sikrer vigtig City-sejr trods nyt stort målmandskoks",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105360#liveblog-embed",
+      "source": "DR",
+      "published_at": "2026-12-26T22:02:45Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
       "title": "Polen: Russisk drone har krænket vores luftrum",
       "url": "https://borsen.dk/nyheder/udland/polen-russisk-drone-har-kraenket-vores-luftrum",
       "source": "Børsen",
       "published_at": "2026-12-26T19:44:31Z",
-      "summary": "(Opdateres) Polsk luftrum er lørdag aften blevet krænket af en russisk drone. Det oplyser polsk militær på X ifølge Reuters. De foreløbige undersøgelser tyder på, at dronen er endt i polsk luftrum som følge af militære elektroniske tiltag fra Ukraine, oplyser det polske militær.",
+      "summary": "Polsk luftrum er lørdag aften blevet krænket af en russisk drone. Det oplyser polsk militær på X ifølge Reuters. De foreløbige undersøgelser tyder på, at dronen er endt i polsk luftrum som følge af militære elektroniske tiltag fra Ukraine, oplyser det polske militær.",
       "category": "samfund"
     },
     {
@@ -424,14 +440,6 @@
       "category": "samfund"
     },
     {
-      "title": "Færre skyderier i Sverige",
-      "url": "https://www.dr.dk/nyheder/seneste/faerre-skyderier-i-sverige",
-      "source": "DR",
-      "published_at": "2026-12-25T10:17:57Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "Japan godkender rekordstort budgetforslag",
       "url": "https://borsen.dk/nyheder/udland/japan-godkender-rekordstort-budgetforslag",
       "source": "Børsen",
@@ -454,14 +462,6 @@
       "published_at": "2026-12-25T09:07:00Z",
       "summary": "Frankrigs præsident, Emmanuel Macron, har i en telefonsamtale med Irans præsident, Masoud Pezeshkian, bedt Iran om at stoppe fjendtlige handlinger rettet mod Frankrig.",
       "category": "teknik"
-    },
-    {
-      "title": "Ild i juletræ: Beboere i Hobro evakueres",
-      "url": "https://www.dr.dk/nyheder/seneste/ild-i-juletrae-beboere-i-hobro-evakueres",
-      "source": "DR",
-      "published_at": "2026-12-25T09:03:01Z",
-      "summary": "",
-      "category": "samfund"
     },
     {
       "title": "Trump vil afklare mulig militæraktion i Cuba inden for få uger",
