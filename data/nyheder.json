@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:43:16Z",
+  "generated_at": "2026-12-27T23:26:19Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,110 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Thomas Frank føler sig bortdømt mod Arsenal: 'Tydeligt hånd på bolden'",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110804#liveblog-embed",
+      "source": "DR",
+      "published_at": "2026-12-27T21:43:43Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Thomas Franks Crystal Palace tager point mod Arsenal",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110698#liveblog-embed",
+      "source": "DR",
+      "published_at": "2026-12-27T21:03:23Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Anmeldelser om ulovlig affyring af fyrværkeri tikker ind",
+      "url": "https://www.dr.dk/nyheder/seneste/anmeldelser-om-ulovlig-affyring-af-fyrvaerkeri-tikker-ind",
+      "source": "DR",
+      "published_at": "2026-12-27T20:58:09Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Brand i elbil udvikler farlig røg",
+      "url": "https://www.dr.dk/nyheder/seneste/brand-i-elbil-udvikler-farlig-roeg",
+      "source": "DR",
+      "published_at": "2026-12-27T20:57:34Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Kemiprofessor står til storsejr i serbisk valg overskygget af eksplosion",
+      "url": "https://borsen.dk/nyheder/udland/kemiprofessor-star-til-storsejr-i-serbisk-valg-overskygget-af-eksplosion",
+      "source": "Børsen",
+      "published_at": "2026-12-27T20:41:08Z",
+      "summary": "65-årig kandidat, der støttes af serbiske studenter, står ifølge organisation til sikker sejr i præsidentvalg",
+      "category": "samfund"
+    },
+    {
+      "title": "Zelenskyj: Ukraine bruger nye ballistiske missiler mod russisk fabrik",
+      "url": "https://borsen.dk/nyheder/udland/zelenskyj-ukraine-bruger-nye-ballistiske-missiler-mod-russisk-fabrik",
+      "source": "Børsen",
+      "published_at": "2026-12-27T20:03:23Z",
+      "summary": "Zelenskyj siger, at Ukraine har opnået sit mål om at bruge egenproducerede missiler operationelt mod Rusland",
+      "category": "samfund"
+    },
+    {
+      "title": "Russiske fly krænkede norsk luftrum to gange i år",
+      "url": "https://www.dr.dk/nyheder/seneste/russiske-fly-kraenkede-norsk-luftrum-gange-i-aar",
+      "source": "DR",
+      "published_at": "2026-12-27T20:02:08Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Voksende statsgæld kan udløse markedsuro",
+      "url": "https://borsen.dk/nyheder/proeconomist/voksende-statsgaeld-kan-udlose-markedsuro",
+      "source": "Børsen",
+      "published_at": "2026-12-27T19:00:00Z",
+      "summary": "Markederne vil holde nøje øje med den politiske udvikling i Frankrig og USA, skriver Archie Hall, fungerende økonomiredaktør, The Economist",
+      "category": "økonomi"
+    },
+    {
+      "title": "Ladebokse til elbiler kan blive dyrere fra nytår",
+      "url": "https://borsen.dk/nyheder/okonomi/ladebokse-til-elbiler-kan-blive-dyrere-fra-nytar",
+      "source": "Børsen",
+      "published_at": "2026-12-27T18:57:38Z",
+      "summary": "Skal man købe en ladeboks til at hænge op i sin garage, kan det være en idé at købe en inden nytår, siger FDM",
+      "category": "samfund"
+    },
+    {
+      "title": "“Politikerne vil fremme grøn industri – men glemmer den, vi allerede har”",
+      "url": "https://borsen.dk/nyheder/opinion/politikerne-vil-fremme-gron-industri-men-glemmer-den-vi-allerede-har",
+      "source": "Børsen",
+      "published_at": "2026-12-27T18:30:00Z",
+      "summary": "Med finanslovsaftalen for 2027 vil politikerne sætte fart på elektrificeringen og understøtte lokale energifællesskaber. Men midt i begejstringen for det nye risikerer vi at glemme den industri, vi allerede har.",
+      "category": "samfund"
+    },
+    {
+      "title": "Organisation byder sig til som mægler mellem USA og Cuba",
+      "url": "https://borsen.dk/nyheder/udland/organisation-byder-sig-til-som-maegler-mellem-usa-og-cuba",
+      "source": "Børsen",
+      "published_at": "2026-12-27T18:27:09Z",
+      "summary": "Caribiske lande vil skabe en diplomatisk proces, mens spekulationer om militæroperation i Cuba tager til",
+      "category": "samfund"
+    },
+    {
+      "title": "Her er ordene, du skal kende i 2027",
+      "url": "https://borsen.dk/nyheder/proeconomist/her-er-ordene-du-skal-kende-i-2027",
+      "source": "Børsen",
+      "published_at": "2026-12-27T18:22:56Z",
+      "summary": "Coolcation? Slopulisme? Nye ord afspejler tidsånden. Lane Greene, digital redaktør og sprogkorrespondent, The Economist, giver en guide til, hvordan man opfinder dem",
+      "category": "teknik"
+    },
+    {
+      "title": "12 døde i laviner og jordskred i Himalaya",
+      "url": "https://www.dr.dk/nyheder/seneste/12-doede-i-laviner-og-jordskred-i-himalaya",
+      "source": "DR",
+      "published_at": "2026-12-27T18:07:12Z",
+      "summary": "",
+      "category": "samfund"
+    },
     {
       "title": "“Vi skal passe på vores huse – men ikke bevare dem for enhver pris”",
       "url": "https://borsen.dk/nyheder/opinion/vi-skal-passe-pa-vores-huse-men-ikke-bevare-dem-for-enhver-pris",
@@ -360,14 +464,6 @@
       "category": "økonomi"
     },
     {
-      "title": "20 meldes dræbt i ny kaotisk maduddeling i Nigeria",
-      "url": "https://www.dr.dk/nyheder/seneste/20-meldes-draebt-i-ny-kaotisk-maduddeling-i-nigeria",
-      "source": "DR",
-      "published_at": "2026-12-26T14:35:46Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "Medie: To fintechbanker fylder i britiske svindelklager",
       "url": "https://borsen.dk/nyheder/finans/medie-to-fintechbanker-fylder-i-britiske-svindelklager",
       "source": "Børsen",
@@ -398,30 +494,6 @@
       "published_at": "2026-12-26T12:55:00Z",
       "summary": "Kunstig intelligens gør os i stand til at effektivisere mange af de mentale mellemregninger væk, som hidtil har gjort os fagligt dygtigere. Det kan blive en dyr besparelse.",
       "category": "teknik"
-    },
-    {
-      "title": "Mand i kritisk tilstand efter skyderi i tysk kurbad",
-      "url": "https://www.dr.dk/nyheder/seneste/mand-i-kritisk-tilstand-efter-skyderi-i-tysk-kurbad",
-      "source": "DR",
-      "published_at": "2026-12-26T12:54:50Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Boko Haram har dræbt 56 soldater i Tchad",
-      "url": "https://www.dr.dk/nyheder/seneste/boko-haram-har-draebt-56-soldater-i-tchad",
-      "source": "DR",
-      "published_at": "2026-12-26T12:43:30Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Over 7.000 er døde af ebola i DR Congo",
-      "url": "https://www.dr.dk/nyheder/seneste/over-7-000-er-doede-af-ebola-i-dr-congo",
-      "source": "DR",
-      "published_at": "2026-12-26T12:12:17Z",
-      "summary": "",
-      "category": "samfund"
     },
     {
       "title": "Krig og sanktioner ryster Iran – men regimet fortsætter som hidtil",
@@ -510,78 +582,6 @@
       "published_at": "2026-12-26T06:00:00Z",
       "summary": "Et langt arbejdsliv med obligatoriske indbetalinger til ATP har vidt forskellig betydning for to danske pensionister. Mens pengene giver Inge Meagher luft i økonomien, er de for Kurt Kristensen et mindre supplement til en langt større pensionsindtægt.",
       "category": "økonomi"
-    },
-    {
-      "title": "Udbrud af fugleinfluenza: Kvart million kyllinger skal aflives i Tyskland",
-      "url": "https://www.dr.dk/nyheder/seneste/udbrud-af-fugleinfluenza-kvart-million-kyllinger-skal-aflives-i-tyskland",
-      "source": "DR",
-      "published_at": "2026-12-25T20:31:53Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Ny regering på Cypern går ind for genforening",
-      "url": "https://www.dr.dk/nyheder/seneste/ny-regering-paa-cypern-gaar-ind-genforening",
-      "source": "DR",
-      "published_at": "2026-12-25T19:52:59Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Nye magtforhold i Mellemøsten",
-      "url": "https://borsen.dk/nyheder/proeconomist/nye-magtforhold-i-mellemosten",
-      "source": "Børsen",
-      "published_at": "2026-12-25T15:07:33Z",
-      "summary": "Der bliver færre kamphandlinger i Mellemøsten i det kommende år – men ikke meget reel fred, skriver Josie Delap, Mellemøstredaktør, The Economist",
-      "category": "samfund"
-    },
-    {
-      "title": "Formodet russisk missil skudt ned i Finland – få overblikket og reaktionerne her",
-      "url": "https://borsen.dk/nyheder/udland/formodet-russisk-missil-skudt-ned-i-finland-fa-overblikket-og-reaktionerne-her",
-      "source": "Børsen",
-      "published_at": "2026-12-25T14:46:51Z",
-      "summary": "Forsvarsminister Jeppe Bruus (S) understreger, at Danmark har kapacitet og udstyr til at nedskyde lignende missil, hvis en lignende situation skulle opstå",
-      "category": "samfund"
-    },
-    {
-      "title": "Dansker arbejdede otte år under Elon Musk: “Jeg var længst om at opdage, at jeg havde solgt ud”",
-      "url": "https://borsen.dk/nyheder/virksomheder/dansker-arbejdede-otte-ar-under-elon-musk-jeg-var-laengst-om-at-opdage-at-jeg-havde-solgt-ud",
-      "source": "Børsen",
-      "published_at": "2026-12-25T14:00:00Z",
-      "summary": "Fra hotellobbyer og med egne computere var Esben Pedersen og Craig Davis med til at lægge fundamentet for Teslas europæiske eventyr. Nu fortæller de om mennesket bag milliarderne, prisen for at arbejde under Elon Musk og kunsten at få virkeligheden til at indhente hans løfter",
-      "category": "teknik"
-    },
-    {
-      "title": "En drone koster 50.000 dollar – missilet koster 5 mio. dollar. Nu kommer de billige alternativer",
-      "url": "https://borsen.dk/nyheder/proeconomist/en-drone-koster-50000-dollar-missilet-koster-5-mio-dollar-nu-kommer-de-billige-alternativer",
-      "source": "Børsen",
-      "published_at": "2026-12-25T13:08:00Z",
-      "summary": "Det kan koste 100 gange så meget at skyde en drone ned, som det koster at fremstille den. Men nye droner, missiler og laservåben kan ændre regnestykket i 2027",
-      "category": "samfund"
-    },
-    {
-      "title": "“Du vil klare dig,” mumlede moren. Minuttet efter døde hun, slidt op af alkohol. Og han klarede sig",
-      "url": "https://borsen.dk/nyheder/pleasure/du-vil-klare-dig-mumlede-moren-minuttet-efter-dode-hun-slidt-op-af-alkohol-og-han-klarede-sig",
-      "source": "Børsen",
-      "published_at": "2026-12-25T12:01:14Z",
-      "summary": "Casper Kirketerp-Møller er både medstifter af Clever, adm. direktør i et nyt energiselskab, tidligere investment banker, danmarksmester i standarddans og Årets Don på Herlufsholm. Men både hans mor og mormor døde tidligt af druk, pengene var små i barndomshjemmet, og faren var væk.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Open AI-topchef efterlyser statsligt indgreb mod farerne ved AI",
-      "url": "https://borsen.dk/nyheder/virksomheder/open-ai-topchef-efterlyser-statsligt-indgreb-mod-farerne-ved-ai",
-      "source": "Børsen",
-      "published_at": "2026-12-25T11:34:00Z",
-      "summary": "Adm. direktør i Open AI, Sam Altman, advarer om, at avancerede AI-modeller har nået et niveau, der gør dem klogere end mennesker på flere vigtige parametre. Derfor opfordrer han nu USA's regering til at gribe ind og tage større ansvar for at beskytte mennesker mod teknologiens hurtige udvikling.",
-      "category": "teknik"
-    },
-    {
-      "title": "Rusland: Våbenhvile holder stadig trods brud",
-      "url": "https://borsen.dk/nyheder/udland/rusland-vabenhvile-holder-stadig-trods-brud",
-      "source": "Børsen",
-      "published_at": "2026-12-25T11:19:22Z",
-      "summary": "Russisk præsidenttalsmand siger, at han ikke håber, at våbenhvilebrud får konsekvenser for fremtidige aftaler",
-      "category": "samfund"
     },
     {
       "title": "Minister tog »første skridt« mod Microsoft-uafhængighed: Nu er projektet i al stilhed skrottet",
