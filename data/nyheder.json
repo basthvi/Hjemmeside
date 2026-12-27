@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:58:30Z",
+  "generated_at": "2026-12-27T17:43:16Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,118 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "“Vi skal passe på vores huse – men ikke bevare dem for enhver pris”",
+      "url": "https://borsen.dk/nyheder/opinion/vi-skal-passe-pa-vores-huse-men-ikke-bevare-dem-for-enhver-pris",
+      "source": "Børsen",
+      "published_at": "2026-12-27T17:04:10Z",
+      "summary": "Nedrivningsdebatten er blevet for følelsesladet. Vi skal passe på vores bygningsarv, men også anerkende, at der kan være gode økonomiske, byggetekniske og klimamæssige grunde til at bygge nyt.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Kendt stormagasin i Paris lukker efter 170 år",
+      "url": "https://www.dr.dk/nyheder/seneste/kendt-stormagasin-i-paris-lukker-efter-170-aar",
+      "source": "DR",
+      "published_at": "2026-12-27T17:02:23Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Hun gik ind i politik for at protestere mod krig. Nu skal hun ruste Danmark til en mere usikker verden",
+      "url": "https://borsen.dk/nyheder/portraet/hun-gik-ind-i-politik-for-at-protestere-mod-krig-nu-skal-hun-ruste-danmark-til-en-mere-usikker-verden",
+      "source": "Børsen",
+      "published_at": "2026-12-27T16:00:00Z",
+      "summary": "Efter 15 år på Christiansborg har Lisbeth Bech-Nielsen fået sin første ministerpost. Undervejs har hun oplevet SF's regeringskollaps indefra, været med til at genrejse partiet og i årevis kritiseret skiftende regeringer for at forsømme Danmarks digitale sikkerhed",
+      "category": "samfund"
+    },
+    {
+      "title": "Hizbollah om drab på leder: Får alvorlige konsekvenser for Mellemøsten",
+      "url": "https://borsen.dk/nyheder/udland/hizbollah-om-drab-pa-leder-far-alvorlige-konsekvenser-for-mellemosten",
+      "source": "Børsen",
+      "published_at": "2026-12-27T15:14:46Z",
+      "summary": "Israels angreb, der dræbte Hizbollah-chef, åbner for en helt ny fase i konflikten, lyder det ved begravelse",
+      "category": "ledelse"
+    },
+    {
+      "title": "To kvinder dræbt af missilrester i Riyadh",
+      "url": "https://www.dr.dk/nyheder/seneste/kvinder-draebt-af-missilrester-i-riyadh",
+      "source": "DR",
+      "published_at": "2026-12-27T15:06:51Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Den mest hypede løsning på elnettets krise virker allerede i Holstebro",
+      "url": "https://borsen.dk/nyheder/baeredygtig/den-mest-hypede-losning-pa-elnettets-krise-virker-allerede-i-holstebro",
+      "source": "Børsen",
+      "published_at": "2026-12-27T15:03:58Z",
+      "summary": "Jernstøberiet Birn ved Holstebro skruer ned for ovnene, når elnettet har brug for det. Netop den løsning fremhæver Energinet og eksperter som løsningen for at sikre, at flere kan kobles på elnettet på kort sigt",
+      "category": "samfund"
+    },
+    {
+      "title": "Ny måling: Blå blok står uden en oplagt leder",
+      "url": "https://borsen.dk/nyheder/politik/ny-maling-bla-blok-star-uden-en-oplagt-leder",
+      "source": "Børsen",
+      "published_at": "2026-12-27T14:00:00Z",
+      "summary": "Blå vælgere er splittet om, hvem der er blokkens naturlige leder, viser ny måling. Der er ikke én oplagt kandidat, mener analytiker",
+      "category": "samfund"
+    },
+    {
+      "title": "“Palantirs topchef opstiller et falsk dilemma for Europa”",
+      "url": "https://borsen.dk/nyheder/opinion/palantirs-topchef-opstiller-et-falsk-dilemma-for-europa",
+      "source": "Børsen",
+      "published_at": "2026-12-27T13:00:00Z",
+      "summary": "Da Palantirs topchef, Alex Karp, for nylig i Børsen slog fast, at Europas forsøg på at bygge egne teknologiske alternativer er en “livsløgn”, og at kontinentet “ikke er i en position, hvor det kan vælge” sine teknologipartnere, satte han fingeren på en af Europas store strategiske udfordringer.",
+      "category": "ledelse"
+    },
+    {
+      "title": "Bauhaus advarer kunder efter datalæk",
+      "url": "https://www.dr.dk/nyheder/seneste/bauhaus-advarer-kunder-efter-datalaek",
+      "source": "DR",
+      "published_at": "2026-12-27T12:40:58Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Motionsfradrag koster Skattestyrelsen to årsværk",
+      "url": "https://borsen.dk/nyheder/politik/motionsfradrag-koster-skattestyrelsen-to-arsvaerk",
+      "source": "Børsen",
+      "published_at": "2026-12-27T12:30:00Z",
+      "summary": "Regeringens motionsfradrag kræver ekstra ressourcer i Skattestyrelsen, som også har ansat vikarer",
+      "category": "økonomi"
+    },
+    {
+      "title": "Dagens prisoverblik: Følg elprisen time for time",
+      "url": "https://borsen.dk/nyheder/generelt/dagens-prisoverblik-folg-elprisen-time-for-time",
+      "source": "Børsen",
+      "published_at": "2026-12-27T12:17:14Z",
+      "summary": "På denne side kan du dag for dag følge med i, hvordan priserne på el, gas, benzin og diesel udvikler sig",
+      "category": "samfund"
+    },
+    {
+      "title": "Nyt motionsfradrag kræver ekstra ressourcer i Skattestyrelsen",
+      "url": "https://www.dr.dk/nyheder/seneste/nyt-motionsfradrag-kraever-ekstra-ressourcer-i-skattestyrelsen",
+      "source": "DR",
+      "published_at": "2026-12-27T12:10:15Z",
+      "summary": "",
+      "category": "økonomi"
+    },
+    {
+      "title": "Nu undersøges elektronik fra missil for svar om rute og mål",
+      "url": "https://borsen.dk/nyheder/udland/nu-undersoges-elektronik-fra-missil-for-svar-om-rute-og-mal",
+      "source": "Børsen",
+      "published_at": "2026-12-27T12:00:36Z",
+      "summary": "Onsdag blev formodet russisk missil skudt ned over Finland. Elektronik fra missilet skal hjælpe i opklaringen",
+      "category": "teknik"
+    },
+    {
+      "title": "Han er spået en stor fremtid som topleder – men har mest travlt med at besøge butikker",
+      "url": "https://borsen.dk/nyheder/ledelse/han-er-spaet-en-stor-fremtid-som-topleder-men-har-mest-travlt-med-at-besoge-butikker",
+      "source": "Børsen",
+      "published_at": "2026-12-27T11:30:00Z",
+      "summary": "Nettos adm. direktør, Braw Bakir, har i år fået stor opmærksomhed som ledertalent. Men hverken hæder eller nye karrieremuligheder har ændret hans fokus: at skabe energi uden at uddele reprimander",
+      "category": "ledelse"
+    },
     {
       "title": "Grønlands regeringsleder har afvist Trump fire gange",
       "url": "https://borsen.dk/nyheder/politik/gronlands-regeringsleder-har-afvist-trump-fire-gange",
@@ -64,7 +176,7 @@
       "category": "samfund"
     },
     {
-      "title": "Mindst ni dræbt i kaos ved koncert i Cameroun",
+      "title": "Mindst 21 dræbt i kaos ved koncert i Cameroun",
       "url": "https://www.dr.dk/nyheder/seneste/mindst-ni-draebt-i-kaos-ved-koncert-i-cameroun",
       "source": "DR",
       "published_at": "2026-12-27T08:08:22Z",
@@ -304,14 +416,6 @@
       "category": "samfund"
     },
     {
-      "title": "Dagens prisoverblik: Tjek prisen på el, gas og brændstof",
-      "url": "https://borsen.dk/nyheder/generelt/dagens-prisoverblik-tjek-prisen-pa-el-gas-og-braendstof",
-      "source": "Børsen",
-      "published_at": "2026-12-26T12:14:14Z",
-      "summary": "På denne side kan du dag for dag følge med i, hvordan priserne på el, gas, benzin og diesel udvikler sig",
-      "category": "samfund"
-    },
-    {
       "title": "Over 7.000 er døde af ebola i DR Congo",
       "url": "https://www.dr.dk/nyheder/seneste/over-7-000-er-doede-af-ebola-i-dr-congo",
       "source": "DR",
@@ -424,38 +528,6 @@
       "category": "samfund"
     },
     {
-      "title": "Soloulykke på Sydfyn: Bil væltet om på taget",
-      "url": "https://www.dr.dk/nyheder/seneste/soloulykke-paa-sydfyn-bil-vaeltet-om-paa-taget",
-      "source": "DR",
-      "published_at": "2026-12-25T18:42:58Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "19 mast ihjel under uddeling af mad til jul i Nigeria",
-      "url": "https://www.dr.dk/nyheder/seneste/19-mast-ihjel-under-uddeling-af-mad-til-jul",
-      "source": "DR",
-      "published_at": "2026-12-25T17:47:08Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Der er fejl i landbrugsstøtten for 61 millioner - det kommer vandløb og vådområder til at betale for",
-      "url": "https://www.dr.dk/nyheder/seneste/fejl-i-landbrugsstoetten-61-millioner-kroner",
-      "source": "DR",
-      "published_at": "2026-12-25T17:33:37Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Teleselskab: Vi ringer mindre til jul, men bruger meget mere data",
-      "url": "https://www.dr.dk/nyheder/seneste/teleselskab-vi-ringer-mindre-til-jul-men-bruger-meget-mere-data",
-      "source": "DR",
-      "published_at": "2026-12-25T16:17:17Z",
-      "summary": "",
-      "category": "teknik"
-    },
-    {
       "title": "Nye magtforhold i Mellemøsten",
       "url": "https://borsen.dk/nyheder/proeconomist/nye-magtforhold-i-mellemosten",
       "source": "Børsen",
@@ -512,84 +584,12 @@
       "category": "samfund"
     },
     {
-      "title": "Investor forventer comeback til disse to sønderskudte aktier i 2027",
-      "url": "https://borsen.dk/nyheder/investor/investor-forventer-comeback-til-disse-to-sonderskudte-aktier-i-2027",
-      "source": "Børsen",
-      "published_at": "2026-12-25T11:00:00Z",
-      "summary": "Peter Garnry fra Gesda Capital ser stort kurspotentiale i to af årets aktieskuffelser. Én af aktierne ejer han allerede, mens vigtige signaler i første kvartal kan få ham til at investere i den anden",
-      "category": "økonomi"
-    },
-    {
-      "title": "Finland: Nedskudt objekt var formentlig russisk missil",
-      "url": "https://borsen.dk/nyheder/udland/finland-nedskudt-objekt-var-formentlig-russisk-missil",
-      "source": "Børsen",
-      "published_at": "2026-12-25T10:58:32Z",
-      "summary": "Det var formentlig et russisk missil med sprængstoffer, der blev skudt ned over Finland onsdag af et finsk jagerfly. Det siger Finlands præsident, Alexander Stubb, fredag på et pressemøde ifølge nyhedsbureauet Reuters.",
-      "category": "samfund"
-    },
-    {
-      "title": "Japan godkender rekordstort budgetforslag",
-      "url": "https://borsen.dk/nyheder/udland/japan-godkender-rekordstort-budgetforslag",
-      "source": "Børsen",
-      "published_at": "2026-12-25T10:13:00Z",
-      "summary": "Den japanske regering har fredag godkendt et rekordstort budgetforslag for det kommende år. Forslaget lyder på 151.700 milliarder yen, hvilket svarer til omkring 6500 milliarder kroner. Det skriver nyhedsbureauet AFP.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Ny fibertopchef lægger bornholmsk udlandseventyr på hylden",
-      "url": "https://borsen.dk/nyheder/virksomheder/ny-fibertopchef-laegger-bornholmsk-udlandseventyr-pa-hylden",
-      "source": "Børsen",
-      "published_at": "2026-12-25T10:00:00Z",
-      "summary": "Bornfiber har historisk haft udenlandske ambitioner, men dem har selskabets nye topchef nu taget af bordet. I stedet kommer fokus til at være på at få flere kunder til at bruge selskabets eksisterende fibernet",
-      "category": "ledelse"
-    },
-    {
-      "title": "Macron og Irans præsident strides om påståede angreb mod Frankrig",
-      "url": "https://borsen.dk/nyheder/udland/macron-og-irans-praesident-strides-om-pastaede-angreb-mod-frankrig",
-      "source": "Børsen",
-      "published_at": "2026-12-25T09:07:00Z",
-      "summary": "Frankrigs præsident, Emmanuel Macron, har i en telefonsamtale med Irans præsident, Masoud Pezeshkian, bedt Iran om at stoppe fjendtlige handlinger rettet mod Frankrig.",
-      "category": "teknik"
-    },
-    {
-      "title": "Trump vil afklare mulig militæraktion i Cuba inden for få uger",
-      "url": "https://borsen.dk/nyheder/udland/trump-vil-afklare-mulig-militaeraktion-i-cuba-inden-for-fa-uger",
-      "source": "Børsen",
-      "published_at": "2026-12-25T08:18:52Z",
-      "summary": "Den amerikanske udenrigsminister, Marco Rubio, har været i dialog med Cuba. Det fortalte USA's præsident, Donald Trump, torsdag til journalister på sin ejendom Mar-a-Lago i Florida ifølge nyhedsbureauet Reuters.",
-      "category": "samfund"
-    },
-    {
-      "title": "Trump vil underskrive chiplov trods frygt for handelskrig",
-      "url": "https://borsen.dk/nyheder/udland/trump-vil-underskrive-chiplov-trods-frygt-for-handelskrig",
-      "source": "Børsen",
-      "published_at": "2026-12-25T08:07:31Z",
-      "summary": "Kina har varslet et modsvar, hvis USA gennemfører lovgivning om øget kontrol med eksport af mikrochips",
-      "category": "økonomi"
-    },
-    {
-      "title": "Hun tjekkede først sin pension i 40’erne: Nu er hun pensionsdirektør",
-      "url": "https://borsen.dk/nyheder/finans/hun-tjekkede-forst-sin-pension-i-40erne-nu-er-hun-pensionsdirektor",
-      "source": "Børsen",
-      "published_at": "2026-12-25T07:30:00Z",
-      "summary": "Efter 20 år i Nordea har Helene Bløcher skiftet bankverdenen ud med pensionsbranchen. Med skiftet følger også en anden tilgang til ledelse og et mindre behov for at bevise sit værd",
-      "category": "økonomi"
-    },
-    {
       "title": "Minister tog »første skridt« mod Microsoft-uafhængighed: Nu er projektet i al stilhed skrottet",
       "url": "https://www.version2.dk/artikel/minister-tog-foerste-skridt-mod-microsoft-uafhaengighed-nu-er-projektet-i-al-stilhed-skrottet-0",
       "source": "Version2",
       "published_at": "2026-12-25T07:00:00Z",
       "summary": "Redaktionens favoritter: Regeringens første skridt mod et »opgør med vores digitale uafhængighed« er endt med en afbrydelse uden ordentlig evaluering. Professor i digitalisering ærgrer sig.",
       "category": "teknik"
-    },
-    {
-      "title": "Harry Potter er tilbage juledag. De første to afsnit i tv-serien får fem stjerner",
-      "url": "https://borsen.dk/nyheder/pleasure/harry-potter-er-tilbage-juledag-de-forste-to-afsnit-i-tv-serien-far-fem-stjerner",
-      "source": "Børsen",
-      "published_at": "2026-12-25T06:00:00Z",
-      "summary": "HBO Max tager sig god tid på turen fra pulterrummet under trappen til Hogwarts. Det giver plads til afskeden på perronen, det mystiske slik i toget og en ny Harry Potter, som denne anmelder allerede har fidus til",
-      "category": "samfund"
     }
   ]
 }
