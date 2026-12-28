@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:26:19Z",
+  "generated_at": "2026-12-28T04:25:14Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,14 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Singapore sigter selskab bag Nvidia-skandale for to lovovertrædelser",
+      "url": "https://www.dr.dk/nyheder/seneste/singapore-sigter-selskab-bag-nvidia-skandale-lovovertraedelser",
+      "source": "DR",
+      "published_at": "2026-12-28T03:24:15Z",
+      "summary": "",
+      "category": "samfund"
+    },
     {
       "title": "Thomas Frank føler sig bortdømt mod Arsenal: 'Tydeligt hånd på bolden'",
       "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110804#liveblog-embed",
@@ -430,14 +438,6 @@
       "published_at": "2026-12-26T17:00:00Z",
       "summary": "Konkurrence- og Forbrugerstyrelsen peger i Status for offentlig konkurrence 2025 på, at prisen på en offentlig opgave er 10-13 pct. lavere, når et udbud modtager fire tilbud frem for ét. Samtidig modtog omkring en tredjedel af de offentlige kontrakter i 2022 og 2023 kun ét tilbud.",
       "category": "økonomi"
-    },
-    {
-      "title": "Opfordring efter husbrand: Opbevar fyrværkeri forsvarligt",
-      "url": "https://www.dr.dk/nyheder/seneste/opfordring-efter-husbrand-opbevar-fyrvaerkeri-forsvarligt",
-      "source": "DR",
-      "published_at": "2026-12-26T16:58:37Z",
-      "summary": "",
-      "category": "samfund"
     },
     {
       "title": "Svært at rekruttere: Efter 80 år i Viborg rykkede designhandelshus hovedsædet østpå",
