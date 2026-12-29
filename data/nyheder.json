@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:26:51Z",
+  "generated_at": "2026-12-29T02:43:59Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,78 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Mand er fløjet til hospital efter knivstikkeri i park i Skive",
+      "url": "https://www.dr.dk/nyheder/seneste/mand-er-floejet-til-hospital-efter-knivstikkeri-i-park-i-skive",
+      "source": "DR",
+      "published_at": "2026-12-29T00:46:04Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Aktieluk i USA: Beskedent aktiefald mandag trods Nvidia-vending",
+      "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-beskedent-aktiefald-mandag-trods-nvidia-vending",
+      "source": "Børsen",
+      "published_at": "2026-12-28T21:07:34Z",
+      "summary": "De amerikanske aktier tog hul på årets sidste uge med et mindre kursfald, da flere af de store aktienavne på et baggrundstæppe af ny krigsfrygt faldt tilbage.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Kinas investeringer i infrastruktur bakker",
+      "url": "https://borsen.dk/nyheder/udland/kinas-investeringer-i-infrastruktur-bakker",
+      "source": "Børsen",
+      "published_at": "2026-12-28T20:46:23Z",
+      "summary": "For første gang i mange år går det den forkerte vej for investeringerne i infrastruktur i Kina. Det viser data fra landets eget National Bureau of Statistics, skriver Financial Times.",
+      "category": "økonomi"
+    },
+    {
+      "title": "'Svinevalg' kom bag på Mette Frederiksen",
+      "url": "https://www.dr.dk/nyheder/seneste/svinevalg-kom-bag-paa-mette-frederiksen",
+      "source": "DR",
+      "published_at": "2026-12-28T20:15:58Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Tusindvis går på gaden i europæiske lande efter Cuba-angreb",
+      "url": "https://borsen.dk/nyheder/udland/tusindvis-gar-pa-gaden-i-europaeiske-lande-efter-cuba-angreb",
+      "source": "Børsen",
+      "published_at": "2026-12-28T19:57:56Z",
+      "summary": "I en række europæiske lande er folk mandag aften gået på gaden i protest mod det amerikanske angreb i Cuba. Billeder viser protester i blandt andet Rom, London og Paris, mens der også er medlemmer af det græske kommunistparti på gaden i Thessaloniki.",
+      "category": "samfund"
+    },
+    {
+      "title": "Vil Kina invadere Taiwan i 2027?",
+      "url": "https://borsen.dk/nyheder/proeconomist/vil-kina-invadere-taiwan-i-2027",
+      "source": "Børsen",
+      "published_at": "2026-12-28T19:30:00Z",
+      "summary": "Kina har endnu ikke lagt sig fast på en strategi over for Taiwan",
+      "category": "ledelse"
+    },
+    {
+      "title": "Trump kalder Federal Reserve for USA's største fjende",
+      "url": "https://borsen.dk/nyheder/udland/trump-kalder-federal-reserve-for-usas-storste-fjende",
+      "source": "Børsen",
+      "published_at": "2026-12-28T19:16:16Z",
+      "summary": "Den amerikanske præsident, Donald Trump, kalder mandag den amerikanske centralbank, Federal Reserve, for USA's største fjende. \"Federal Reserve, ikke Kina, Rusland eller nogen anden, er vores lands største og farligste fjende,\" skrev Donald Trump mandag på sociale medier.",
+      "category": "samfund"
+    },
+    {
+      "title": "Løkke er dybt bekymret over USA's angreb i Cuba",
+      "url": "https://borsen.dk/nyheder/politik/lokke-er-dybt-bekymret-over-usas-angreb-i-cuba",
+      "source": "Børsen",
+      "published_at": "2026-12-28T19:14:08Z",
+      "summary": "Lars Løkke Rasmussen (M) kritiserer USA's angreb i Cuba og opfordrer de to lande til at indgå i dialog",
+      "category": "samfund"
+    },
+    {
+      "title": "Arbejder natten igennem i kollapset bygning i Tyskland",
+      "url": "https://www.dr.dk/nyheder/seneste/arbejder-natten-igennem-i-kollapset-bygning-i-tyskland",
+      "source": "DR",
+      "published_at": "2026-12-28T18:48:36Z",
+      "summary": "",
+      "category": "samfund"
+    },
     {
       "title": "Nvidia vil konkurrere med AI-kunderne",
       "url": "https://borsen.dk/nyheder/ai/nvidia-vil-konkurrere-med-ai-kunderne",
@@ -480,30 +552,6 @@
       "category": "økonomi"
     },
     {
-      "title": "Demokrater og republikanere advarer mod angreb på Cuba",
-      "url": "https://borsen.dk/nyheder/udland/demokrater-og-republikanere-advarer-mod-angreb-pa-cuba",
-      "source": "Børsen",
-      "published_at": "2026-12-28T05:16:55Z",
-      "summary": "Efter øgede spændinger nær Cuba har flere politikere i USA over weekenden advaret mod mulig militæraktion",
-      "category": "samfund"
-    },
-    {
-      "title": "Trump vil lade lov om AI-chips træde i kraft uden underskrift",
-      "url": "https://borsen.dk/nyheder/udland/trump-vil-lade-lov-om-ai-chips-traede-i-kraft-uden-underskrift",
-      "source": "Børsen",
-      "published_at": "2026-12-28T05:12:58Z",
-      "summary": "Eksportrestriktioner står til at træde i kraft uden underskrift fra Trump, som vil lade lov “gå videre”",
-      "category": "teknik"
-    },
-    {
-      "title": "Efterforsk­ning kan ende med billigere forsik­ringer",
-      "url": "https://borsen.dk/nyheder/finans/efterforskning-kan-ende-med-billigere-forsikringer",
-      "source": "Børsen",
-      "published_at": "2026-12-28T05:00:00Z",
-      "summary": "En granskning af konkurrencen kan tvinge forsikringsselskaberne til at ændre deres prispraksis. Det kan betyde billigere forsikringsregninger til danskerne",
-      "category": "samfund"
-    },
-    {
       "title": "Singapore sigter selskab bag Nvidia-skandale for to lovovertrædelser",
       "url": "https://www.dr.dk/nyheder/seneste/singapore-sigter-selskab-bag-nvidia-skandale-lovovertraedelser",
       "source": "DR",
@@ -518,54 +566,6 @@
       "published_at": "2026-12-27T21:43:43Z",
       "summary": "",
       "category": "samfund"
-    },
-    {
-      "title": "Thomas Franks Crystal Palace tager point mod Arsenal",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110698#liveblog-embed",
-      "source": "DR",
-      "published_at": "2026-12-27T21:03:23Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Anmeldelser om ulovlig affyring af fyrværkeri tikker ind",
-      "url": "https://www.dr.dk/nyheder/seneste/anmeldelser-om-ulovlig-affyring-af-fyrvaerkeri-tikker-ind",
-      "source": "DR",
-      "published_at": "2026-12-27T20:58:09Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Brand i elbil udvikler farlig røg",
-      "url": "https://www.dr.dk/nyheder/seneste/brand-i-elbil-udvikler-farlig-roeg",
-      "source": "DR",
-      "published_at": "2026-12-27T20:57:34Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Kemiprofessor står til storsejr i serbisk valg overskygget af eksplosion",
-      "url": "https://borsen.dk/nyheder/udland/kemiprofessor-star-til-storsejr-i-serbisk-valg-overskygget-af-eksplosion",
-      "source": "Børsen",
-      "published_at": "2026-12-27T20:41:08Z",
-      "summary": "65-årig kandidat, der støttes af serbiske studenter, står ifølge organisation til sikker sejr i præsidentvalg",
-      "category": "samfund"
-    },
-    {
-      "title": "Zelenskyj: Ukraine bruger nye ballistiske missiler mod russisk fabrik",
-      "url": "https://borsen.dk/nyheder/udland/zelenskyj-ukraine-bruger-nye-ballistiske-missiler-mod-russisk-fabrik",
-      "source": "Børsen",
-      "published_at": "2026-12-27T20:03:23Z",
-      "summary": "Zelenskyj siger, at Ukraine har opnået sit mål om at bruge egenproducerede missiler operationelt mod Rusland",
-      "category": "samfund"
-    },
-    {
-      "title": "Voksende statsgæld kan udløse markedsuro",
-      "url": "https://borsen.dk/nyheder/proeconomist/voksende-statsgaeld-kan-udlose-markedsuro",
-      "source": "Børsen",
-      "published_at": "2026-12-27T19:00:00Z",
-      "summary": "Markederne vil holde nøje øje med den politiske udvikling i Frankrig og USA, skriver Archie Hall, fungerende økonomiredaktør, The Economist",
-      "category": "økonomi"
     },
     {
       "title": "Blogindlæg: PHloggens 2027 Quiz",
