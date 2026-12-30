@@ -1,13 +1,36 @@
 {
-  "generated_at": "2026-12-29T19:40:19Z",
+  "generated_at": "2026-12-30T01:08:02Z",
   "sources_ok": [
+    "DR",
     "Børsen",
     "Version2"
   ],
-  "source_errors": [
-    "DR"
-  ],
+  "source_errors": [],
   "items": [
+    {
+      "title": "Aktieluk i USA: Renter og chipfald sendte aktier en smule ned",
+      "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-renter-og-chipfald-sendte-aktier-en-smule-ned",
+      "source": "Børsen",
+      "published_at": "2026-12-29T21:14:17Z",
+      "summary": "De amerikanske aktier faldt tirsdag igen let tilbage med røde tal ud for langt flertallet af store selskabsnavne.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Techgiganter skal lukke græske børns konti på sociale medier fra nytår",
+      "url": "https://borsen.dk/nyheder/udland/techgiganter-skal-lukke-graeske-borns-konti-pa-sociale-medier-fra-nytar",
+      "source": "Børsen",
+      "published_at": "2026-12-29T20:00:26Z",
+      "summary": "Græske børn under 15 år vil fra 1. januar 2027 ikke kunne tilgå sociale medier. Initiativet går under navnet GEN FREE, og formålet er at beskytte børn mod de risici, der er forbundet med et overdrevent forbrug af sociale medier. Det skriver Euronews .",
+      "category": "økonomi"
+    },
+    {
+      "title": "Apoteker og Matas stopper salg af øjendråber med PFAS-stof",
+      "url": "https://www.dr.dk/nyheder/seneste/apoteker-og-matas-stopper-salg-af-oejendraaber-med-pfas-stof",
+      "source": "DR",
+      "published_at": "2026-12-29T19:31:31Z",
+      "summary": "",
+      "category": "samfund"
+    },
     {
       "title": "“2027 kan blive endnu et uroligt år med gode aktieafkast”",
       "url": "https://borsen.dk/nyheder/opinion/2027-kan-blive-endnu-et-uroligt-ar-med-gode-aktieafkast",
@@ -30,6 +53,14 @@
       "source": "Børsen",
       "published_at": "2026-12-29T17:59:53Z",
       "summary": "TCM Group har i kølvandet af en konkurs hos en franchisepartner hos Svane indgået en aftale om at overtage aktiverne og fortsætte driften i to af de ramte Svane-butikker i Køge og Næstved, ligesom køkkenkoncernen også har indgået en betinget aftale, som fortsat forudsætter kurators godkendelse, om…",
+      "category": "samfund"
+    },
+    {
+      "title": "Anholdt for at opbevare over 1.000 kanonslag og krysantemumbomber i varebil",
+      "url": "https://www.dr.dk/nyheder/seneste/anholdt-opbevare-over-1-000-kanonslag-og-krysantemumbomber-i-varebil",
+      "source": "DR",
+      "published_at": "2026-12-29T17:34:26Z",
+      "summary": "",
       "category": "samfund"
     },
     {
@@ -63,6 +94,14 @@
       "published_at": "2026-12-29T16:53:45Z",
       "summary": "De europæiske aktiebørser skiftede flere gange i løbet af tirsdagen mellem små fald og ligeså små stigninger, men det endte med et marginalt plus til det brede Stoxx 600-indeks. I London, Paris og Frankfurt sluttede de ledende indeks også næsten uændret. “Det er på mange måder stille og roligt.",
       "category": "økonomi"
+    },
+    {
+      "title": "Større tyveri af ladekabler i Nordjylland",
+      "url": "https://www.dr.dk/nyheder/seneste/stoerre-tyveri-af-ladekabler-i-nordjylland",
+      "source": "DR",
+      "published_at": "2026-12-29T16:36:57Z",
+      "summary": "",
+      "category": "samfund"
     },
     {
       "title": "Holger Rune har tjent 100 mio. kr. i præmiepenge: Sådan investerer han og familien",
@@ -129,12 +168,36 @@
       "category": "ledelse"
     },
     {
+      "title": "Trump: 1.400 krigsfanger bliver udvekslet inden nytår",
+      "url": "https://www.dr.dk/nyheder/seneste/trump-1-400-krigsfanger-bliver-udvekslet-inden-nytaar",
+      "source": "DR",
+      "published_at": "2026-12-29T14:59:31Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Systemkritiker meldes tilbageholdt i Cuba efter USA's angreb",
+      "url": "https://www.dr.dk/nyheder/seneste/systemkritiker-meldes-tilbageholdt-i-cuba-efter-usa-s-angreb",
+      "source": "DR",
+      "published_at": "2026-12-29T14:58:31Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
       "title": "Aktieåbning i USA: Ferietyndt marked holder skansen trods Cuba-uro",
       "url": "https://borsen.dk/nyheder/markedsberetninger/aktieabning-i-usa-ferietyndt-marked-holder-skansen-trods-cuba-uro",
       "source": "Børsen",
       "published_at": "2026-12-29T14:50:39Z",
       "summary": "Det er meget små udsving, der præger aktieåbningen i USA tirsdag. Der er fortsat fokus på Cuba, efter at USA mandag angreb mål i og omkring havnen i Havana i Cuba.",
       "category": "økonomi"
+    },
+    {
+      "title": "Spaniens konge udpeger formelt Feijóo som premierministerkandidat",
+      "url": "https://www.dr.dk/nyheder/seneste/spaniens-konge-udpeger-formelt-feijoo-som-premierministerkandidat",
+      "source": "DR",
+      "published_at": "2026-12-29T14:34:34Z",
+      "summary": "",
+      "category": "samfund"
     },
     {
       "title": "USA kræver ret til brug af beskyttede navne på danske oste",
@@ -257,6 +320,14 @@
       "category": "samfund"
     },
     {
+      "title": "DSB lukker billetautomater over nytår",
+      "url": "https://www.dr.dk/nyheder/seneste/dsb-lukker-billetautomater-over-nytaar",
+      "source": "DR",
+      "published_at": "2026-12-29T10:19:41Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
       "title": "Forlig sender 1,6 mia. kr. i statskassen",
       "url": "https://borsen.dk/nyheder/okonomi/forlig-sender-16-mia-kr-i-statskassen",
       "source": "Børsen",
@@ -305,11 +376,27 @@
       "category": "økonomi"
     },
     {
+      "title": "Kosmetiktyv rev vagt i skægget",
+      "url": "https://www.dr.dk/nyheder/seneste/kosmetiktyv-rev-vagt-i-skaegget",
+      "source": "DR",
+      "published_at": "2026-12-29T08:58:53Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
       "title": "Vestas fører sig frem i grønt indeks: Sådan åbner markedet",
       "url": "https://borsen.dk/nyheder/markedsberetninger/vestas-forer-sig-frem-i-gront-indeks-sadan-abner-markedet",
       "source": "Børsen",
       "published_at": "2026-12-29T08:42:47Z",
       "summary": "Vestas starter årets næstsidste handelsdag i front blandt eliteaktierne efterfulgt af transportaktierne Torm, Mærsk og DSV. Samlet bliver det til et plus til eliteindekset på 0,1 pct. til 2027,41 med stigninger til 12 selskaber og fald til 13.",
+      "category": "samfund"
+    },
+    {
+      "title": "Finland anskaffer nyt radarsystem",
+      "url": "https://www.dr.dk/nyheder/seneste/finland-anskaffer-nyt-radarsystem",
+      "source": "DR",
+      "published_at": "2026-12-29T08:23:30Z",
+      "summary": "",
       "category": "samfund"
     },
     {
@@ -319,6 +406,14 @@
       "published_at": "2026-12-29T08:10:00Z",
       "summary": "Danskerne har gennem mange års hårdt arbejde opsparet en pensionsformue på over 5300 mia. kr. Alligevel må vores dygtigste iværksættere ofte gå forgæves, når de skal skaffe kapital herhjemme. Desværre søger kapitalen en anden vej.",
       "category": "ledelse"
+    },
+    {
+      "title": "Politi overvåger igen torv i Aarhus til nytår",
+      "url": "https://www.dr.dk/nyheder/seneste/politi-overvaager-igen-torv-i-aarhus-til-nytaar",
+      "source": "DR",
+      "published_at": "2026-12-29T08:03:08Z",
+      "summary": "",
+      "category": "samfund"
     },
     {
       "title": "Saudisk prins sælger aktier for 14 mia. kr.",
@@ -401,6 +496,14 @@
       "category": "samfund"
     },
     {
+      "title": "Mand er fløjet til hospital efter knivstikkeri i park i Skive",
+      "url": "https://www.dr.dk/nyheder/seneste/mand-er-floejet-til-hospital-efter-knivstikkeri-i-park-i-skive",
+      "source": "DR",
+      "published_at": "2026-12-29T00:46:04Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
       "title": "Aktieluk i USA: Beskedent aktiefald mandag trods Nvidia-vending",
       "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-beskedent-aktiefald-mandag-trods-nvidia-vending",
       "source": "Børsen",
@@ -409,19 +512,75 @@
       "category": "økonomi"
     },
     {
-      "title": "Kinas investeringer i infrastruktur bakker",
-      "url": "https://borsen.dk/nyheder/udland/kinas-investeringer-i-infrastruktur-bakker",
-      "source": "Børsen",
-      "published_at": "2026-12-28T20:46:23Z",
-      "summary": "For første gang i mange år går det den forkerte vej for investeringerne i infrastruktur i Kina. Det viser data fra landets eget National Bureau of Statistics, skriver Financial Times.",
-      "category": "økonomi"
+      "title": "'Svinevalg' kom bag på Mette Frederiksen",
+      "url": "https://www.dr.dk/nyheder/seneste/svinevalg-kom-bag-paa-mette-frederiksen",
+      "source": "DR",
+      "published_at": "2026-12-28T20:15:58Z",
+      "summary": "",
+      "category": "samfund"
     },
     {
-      "title": "Tusindvis går på gaden i europæiske lande efter Cuba-angreb",
-      "url": "https://borsen.dk/nyheder/udland/tusindvis-gar-pa-gaden-i-europaeiske-lande-efter-cuba-angreb",
-      "source": "Børsen",
-      "published_at": "2026-12-28T19:57:56Z",
-      "summary": "I en række europæiske lande er folk mandag aften gået på gaden i protest mod det amerikanske angreb i Cuba. Billeder viser protester i blandt andet Rom, London og Paris, mens der også er medlemmer af det græske kommunistparti på gaden i Thessaloniki.",
+      "title": "Arbejder natten igennem i kollapset bygning i Tyskland",
+      "url": "https://www.dr.dk/nyheder/seneste/arbejder-natten-igennem-i-kollapset-bygning-i-tyskland",
+      "source": "DR",
+      "published_at": "2026-12-28T18:48:36Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Slovakiets premierminister opfordrer Putin til flere våbenhviler",
+      "url": "https://www.dr.dk/nyheder/seneste/slovakiets-premierminister-opfordrer-putin-til-flere-vaabenhviler",
+      "source": "DR",
+      "published_at": "2026-12-28T17:33:54Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Magnus Carlsen misser guldet ved VM i hurtigskak",
+      "url": "https://www.dr.dk/sporten/seneste-sport/magnus-carlsen-misser-guldet-ved-vm-i-hurtigskak",
+      "source": "DR",
+      "published_at": "2026-12-28T17:31:41Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Kælderbrand i Brønshøj er muligvis påsat",
+      "url": "https://www.dr.dk/nyheder/seneste/kaelderbrand-i-broenshoej-er-muligvis-paasat",
+      "source": "DR",
+      "published_at": "2026-12-28T16:40:41Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Fem mænd varetægtsfængslet for stor mængde opioid-piller",
+      "url": "https://www.dr.dk/nyheder/seneste/fem-maend-varetaegtsfaengslet-stor-maengde-opioid-piller",
+      "source": "DR",
+      "published_at": "2026-12-28T16:15:13Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "25-årig varetægtsfængslet efter trusler",
+      "url": "https://www.dr.dk/nyheder/seneste/25-aarig-varetaegtsfaengslet-efter-trusler",
+      "source": "DR",
+      "published_at": "2026-12-28T14:39:11Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Rema 1000 og Netto tilbagekalder grønne bønner",
+      "url": "https://www.dr.dk/nyheder/seneste/rema-1000-og-netto-tilbagekalder-groenne-boenner",
+      "source": "DR",
+      "published_at": "2026-12-28T14:11:21Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "31-årig mand tiltalt for drab på 77-årig",
+      "url": "https://www.dr.dk/nyheder/seneste/31-aarig-mand-tiltalt-drab-paa-77-aarig",
+      "source": "DR",
+      "published_at": "2026-12-28T12:43:12Z",
+      "summary": "",
       "category": "samfund"
     },
     {
