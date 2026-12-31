@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:52:05Z",
+  "generated_at": "2026-12-31T19:26:11Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,78 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Mette Frederiksen reagerer på 'krudtkrig' i Odense",
+      "url": "https://www.dr.dk/nyheder/seneste/mette-frederiksen-reagerer-paa-krudtkrig-i-odense",
+      "source": "DR",
+      "published_at": "2026-12-31T17:10:20Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Mindst 65 menes at være døde efter lavine i indisk landsby",
+      "url": "https://www.dr.dk/nyheder/seneste/mindst-65-menes-vaere-doede-efter-lavine-i-indisk-landsby",
+      "source": "DR",
+      "published_at": "2026-12-31T16:09:56Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Putin i nytårstale til russerne: Sammen vil vi vinde",
+      "url": "https://borsen.dk/nyheder/udland/putin-i-nytarstale-til-russerne-sammen-vil-vi-vinde",
+      "source": "Børsen",
+      "published_at": "2026-12-31T15:10:32Z",
+      "summary": "Mens Putin roser Ruslands soldater i sin nytårstale, meldes et barn dræbt i et russisk droneangreb i Kharkiv",
+      "category": "samfund"
+    },
+    {
+      "title": "10 emner, du skal holde øje med i 2027",
+      "url": "https://borsen.dk/nyheder/proeconomist/10-emner-du-skal-holde-oje-med-i-2027",
+      "source": "Børsen",
+      "published_at": "2026-12-31T14:30:00Z",
+      "summary": "Det moderne liv kan føles, som om man befinder sig i en science fiction-fortælling. En raketmagnat, der ønsker at sætte computere op i rummet, er blevet verdens første billionær. Droner har grundlæggende ændret måden at føre krig på. Taxier kører af sig selv.",
+      "category": "teknik"
+    },
+    {
+      "title": "Gucci-koncern kasserede over 150.000 luksusvarer i 2025",
+      "url": "https://borsen.dk/nyheder/virksomheder/gucci-koncern-kasserede-over-150000-luksusvarer-i-2025",
+      "source": "Børsen",
+      "published_at": "2026-12-31T14:04:31Z",
+      "summary": "Reuters estimerer, at luksuskoncernen Kering smed luksusvarer til en værdi af 78,5 mio. dollar ud i 2025",
+      "category": "samfund"
+    },
+    {
+      "title": "USA forbyder salg af kinesiske biler",
+      "url": "https://www.dr.dk/nyheder/seneste/usa-forbyder-salg-af-kinesiske-biler",
+      "source": "DR",
+      "published_at": "2026-12-31T13:52:58Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Guccis moderselskab smed 157.000 luksustasker og sko ud på ét år",
+      "url": "https://www.dr.dk/nyheder/seneste/guccis-moderselskab-smed-157-000-luksustasker-og-sko-ud-paa-et-aar",
+      "source": "DR",
+      "published_at": "2026-12-31T13:31:27Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Disse bukser skal du ikke tage på – og andre gode råd fra modeeksperterne",
+      "url": "https://borsen.dk/nyheder/pleasure/disse-bukser-skal-du-ikke-tage-pa-og-andre-gode-rad-fra-modeeksperterne",
+      "source": "Børsen",
+      "published_at": "2026-12-31T13:00:22Z",
+      "summary": "Kan man have en fodboldtrøje på på arbejde? Og kan man gå i leopard, når man har passeret 40? Vi har stillet alle vores dumme spørgsmål i en modebrevkasse til to mennesker, der går mere end almindeligt op i tøj og også svarer på, hvad du slet ikke skal iføre dig dette efterår",
+      "category": "samfund"
+    },
+    {
+      "title": "Fra månemissioner til datacentre i rummet: Det skal der ske i 2027",
+      "url": "https://borsen.dk/nyheder/proeconomist/fra-manemissioner-til-datacentre-i-rummet-det-skal-der-ske-i-2027",
+      "source": "Børsen",
+      "published_at": "2026-12-31T12:12:55Z",
+      "summary": "Rummissionerne, der er værd at holde øje med i det kommende år",
+      "category": "samfund"
+    },
     {
       "title": "Iran er klar til krig efter mediemelding om Trumps angrebsovervejelser",
       "url": "https://borsen.dk/nyheder/udland/iran-er-klar-til-krig-efter-mediemelding-om-trumps-angrebsovervejelser",
@@ -440,14 +512,6 @@
       "category": "økonomi"
     },
     {
-      "title": "Emiraterne stiller pilot for retten i sag om flykapring",
-      "url": "https://www.dr.dk/nyheder/seneste/emiraterne-stiller-pilot-retten-i-sag-om-flykapring",
-      "source": "DR",
-      "published_at": "2026-12-30T10:40:19Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "Hvor har Saxo Bank-formand sin formue stående?",
       "url": "https://borsen.dk/nyheder/quiz/hvor-har-saxo-bank-formand-sin-formue-staende",
       "source": "Børsen",
@@ -525,70 +589,6 @@
       "source": "Børsen",
       "published_at": "2026-12-30T07:57:05Z",
       "summary": "Kina har rettet en advarsel mod nabolandet Mongoliet, efter en 11-årig dreng tirsdag blev indsat som landets øverste buddhistiske leder ved en ceremoni i hovedstaden Ulaanbaatar. Det skriver Financial Times .",
-      "category": "samfund"
-    },
-    {
-      "title": "Luksusbutikker er lukket i Københavns Lufthavn",
-      "url": "https://www.dr.dk/nyheder/seneste/luksusbutikker-er-lukket-i-koebenhavns-lufthavn",
-      "source": "DR",
-      "published_at": "2026-12-30T07:53:15Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Han var arving til Danmarks største fodbolddynasti, indtil en sygdom smadrede hans fremtid",
-      "url": "https://borsen.dk/nyheder/pleasure/han-var-arving-til-danmarks-storste-fodbolddynasti-indtil-en-sygdom-smadrede-hans-fremtid",
-      "source": "Børsen",
-      "published_at": "2026-12-30T07:17:58Z",
-      "summary": "Hvem er vi, når det, vi har bygget hele vores liv op omkring, bliver taget fra os? Andreas Laudrup drømte kun om én ting. Indtil hans krop gav op. Ti år senere føler han endelig, at han har fundet sin plads i livet",
-      "category": "samfund"
-    },
-    {
-      "title": "Medarbejder sat til at vogte over Københavns Zoo nytårsaften",
-      "url": "https://www.dr.dk/nyheder/seneste/medarbejder-sat-til-vogte-over-koebenhavns-zoo-nytaarsaften",
-      "source": "DR",
-      "published_at": "2026-12-30T06:50:06Z",
-      "summary": "",
-      "category": "ledelse"
-    },
-    {
-      "title": "Her er seks investorers bud på kursraketter i 2027",
-      "url": "https://borsen.dk/nyheder/investor/her-er-seks-investorers-bud-pa-kursraketter-i-2027",
-      "source": "Børsen",
-      "published_at": "2026-12-30T06:18:55Z",
-      "summary": "To investorer spår comeback til flere danske aktier, mens en tredje ser et fordoblingspotentiale i en svensk aktie. Seks investorer peger på deres aktiefavoritter til 2027",
-      "category": "økonomi"
-    },
-    {
-      "title": "Astronauter færdige med reparation på rumstation",
-      "url": "https://www.dr.dk/nyheder/seneste/astronauter-faerdige-med-reparation-paa-rumstation",
-      "source": "DR",
-      "published_at": "2026-12-30T06:06:29Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Aktier i Asien: AI-bekymringer, Cuba og amerikansk rentereferat tynger",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/aktier-i-asien-ai-bekymringer-cuba-og-amerikansk-rentereferat-tynger",
-      "source": "Børsen",
-      "published_at": "2026-12-30T05:40:04Z",
-      "summary": "De asiatiske markeder stikker i hver sin retning onsdag, da teknologivirksomheder forsat svinger i takt med bekymringer om virkningen af de nye amerikanske eksportkontroller på chips, udsigterne for AI-investeringsboomet og cybersikkerhed.",
-      "category": "teknik"
-    },
-    {
-      "title": "Metas AI-chef beklager udtalelser om menneskers intelligens",
-      "url": "https://borsen.dk/nyheder/virksomheder/metas-ai-chef-beklager-udtalelser-om-menneskers-intelligens",
-      "source": "Børsen",
-      "published_at": "2026-12-30T05:25:27Z",
-      "summary": "Metas AI-chef beklager udtalelser fra sidste år. Ifølge avis kaldte han mennesker for retarderede og dumme",
-      "category": "ledelse"
-    },
-    {
-      "title": "Nordkorea anklages for kryptotyverier for rekordbeløb i 2026",
-      "url": "https://borsen.dk/nyheder/udland/nordkorea-anklages-for-kryptotyverier-for-rekordbelob-i-2026",
-      "source": "Børsen",
-      "published_at": "2026-12-30T05:20:02Z",
-      "summary": "Nordkorea har ifølge Sydkoreas efterretningstjeneste på et år stjålet kryptovaluta for 49 mia. kr.",
       "category": "samfund"
     },
     {
