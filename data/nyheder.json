@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:50:52Z",
+  "generated_at": "2026-12-31T11:52:05Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,142 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Iran er klar til krig efter mediemelding om Trumps angrebsovervejelser",
+      "url": "https://borsen.dk/nyheder/udland/iran-er-klar-til-krig-efter-mediemelding-om-trumps-angrebsovervejelser",
+      "source": "Børsen",
+      "published_at": "2026-12-31T11:25:14Z",
+      "summary": "Eventuelle nye angreb mod Iran vil ifølge landets udenrigsminister ikke kun true landet selv, men regionen",
+      "category": "samfund"
+    },
+    {
+      "title": "870 krysantemumbomber beslaglagt",
+      "url": "https://www.dr.dk/nyheder/seneste/870-krysantemumbomber-beslaglagt",
+      "source": "DR",
+      "published_at": "2026-12-31T11:14:00Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Hvem sagde hvad i dansk politik i 2026?",
+      "url": "https://borsen.dk/nyheder/quiz/hvem-sagde-hvad-i-dansk-politik-i-2026",
+      "source": "Børsen",
+      "published_at": "2026-12-31T10:58:34Z",
+      "summary": "Et folketingsvalg, en langstrakt regeringsdannelse og en skatteaftale med DF. Husker du, hvem der sagde hvad om dansk politik i 2026?",
+      "category": "samfund"
+    },
+    {
+      "title": "Mens trusselsbilledet forværres: Midtjyder vil bygge beskyttelsesrum til private",
+      "url": "https://borsen.dk/nyheder/virksomheder/mens-trusselsbilledet-forvaerres-midtjyder-vil-bygge-beskyttelsesrum-til-private",
+      "source": "Børsen",
+      "published_at": "2026-12-31T10:00:37Z",
+      "summary": "Det offentlige har gennem mange år forsømt at bygge nye beskyttelsesrum, mener midtjysk direktør, som nu sammen med to partnere vil lave modulopbyggede beskyttelsesrum kaldet survival units",
+      "category": "ledelse"
+    },
+    {
+      "title": "Kina udtrykker utilfredshed med amerikansk forbud for kinesiske biler",
+      "url": "https://borsen.dk/nyheder/udland/kina-udtrykker-utilfredshed-med-amerikansk-forbud-for-kinesiske-biler",
+      "source": "Børsen",
+      "published_at": "2026-12-31T09:24:12Z",
+      "summary": "Onsdag underskrev USA's præsident, Donald Trump, en lov, der forbyder salg af kinesiske biler i USA i 15 år",
+      "category": "samfund"
+    },
+    {
+      "title": "Omfattende brand: Flere biler udbrændt",
+      "url": "https://www.dr.dk/nyheder/seneste/omfattende-bilbrand-flere-biler-udbraendt",
+      "source": "DR",
+      "published_at": "2026-12-31T09:18:27Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Mange unge med diagnoser afvises i Forsvaret trods lempede regler",
+      "url": "https://borsen.dk/nyheder/samfund/mange-unge-med-diagnoser-afvises-i-forsvaret-trods-lempede-regler",
+      "source": "Børsen",
+      "published_at": "2026-12-31T09:13:12Z",
+      "summary": "Lempede helbredskrav skulle give flere adgang til at blive en del af Forsvaret",
+      "category": "samfund"
+    },
+    {
+      "title": "Rigmænd, rivegilde og ranglister: Her er årets mest læste finanshistorier",
+      "url": "https://borsen.dk/nyheder/finans/rigmaend-rivegilde-og-ranglister-her-er-arets-mest-laeste-finanshistorier",
+      "source": "Børsen",
+      "published_at": "2026-12-31T09:06:44Z",
+      "summary": "Et særligt fokus på finansvirksomhedernes kamp om at vinde forretning hos de danske velhavere har haft læsernes interesse i løbet af året, der også har budt på priskrig og kamp i finanssektoren",
+      "category": "økonomi"
+    },
+    {
+      "title": "Ny måling: Mette Frederiksen er ubestridt vælgernes foretrukne statsminister",
+      "url": "https://borsen.dk/nyheder/politik/ny-maling-mette-frederiksen-er-ubestridt-vaelgernes-foretrukne-statsminister",
+      "source": "Børsen",
+      "published_at": "2026-12-31T08:30:01Z",
+      "summary": "Der er flest vælgere, der vil have Mette Frederiksen som statsminister. Men hun skal være opmærksom på en ting, der kan udfordre populariteten, vurderer valgforsker",
+      "category": "samfund"
+    },
+    {
+      "title": "USA opfordrer amerikanere til at overveje at forlade Cuba",
+      "url": "https://borsen.dk/nyheder/udland/usa-opfordrer-amerikanere-til-at-overveje-at-forlade-cuba",
+      "source": "Børsen",
+      "published_at": "2026-12-31T08:26:20Z",
+      "summary": "Mandag angreb USA den cubanske hovedstad. Sikkerhedssituation kan ændre sig hurtigt, advarer ambassade",
+      "category": "samfund"
+    },
+    {
+      "title": "Kilder: Trump-rådgivere mødes om Iran og muligvis Cuba",
+      "url": "https://borsen.dk/nyheder/udland/kilder-trump-radgivere-modes-om-iran-og-muligvis-cuba",
+      "source": "Børsen",
+      "published_at": "2026-12-31T08:21:35Z",
+      "summary": "Anonyme kilder siger, at sikkerhedsrådgivere i Florida onsdag drøfter, hvad USA skal gøre i forhold til Iran",
+      "category": "samfund"
+    },
+    {
+      "title": "Her er årets vindere: Fem C25-aktier har givet afkast over 50 pct.",
+      "url": "https://borsen.dk/nyheder/investor/her-er-arets-vindere-fem-c25-aktier-har-givet-afkast-over-50-pct",
+      "source": "Børsen",
+      "published_at": "2026-12-31T06:00:51Z",
+      "summary": "Flere danske aktier har gjort et markant comeback i 2026. Trods de store kursstigninger ser investorer fortsat potentiale i flere af årets vinderaktier",
+      "category": "økonomi"
+    },
+    {
+      "title": "Mindst 23 er dræbt i busulykke i Tyrkiet",
+      "url": "https://www.dr.dk/nyheder/seneste/mindst-23-er-draebt-i-busulykke-i-tyrkiet",
+      "source": "DR",
+      "published_at": "2026-12-31T06:00:39Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Politiet kommer med opfordring: Det er IKKE fyrværkeri",
+      "url": "https://www.dr.dk/nyheder/seneste/politiet-kommer-med-opfordring-det-er-ikke-fyrvaerkeri",
+      "source": "DR",
+      "published_at": "2026-12-31T05:17:46Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Putin og Xi ønsker hinanden godt nytår og vil styrke forholdet i 2027",
+      "url": "https://www.dr.dk/nyheder/seneste/putin-og-xi-oensker-hinanden-godt-nytaar-og-vil-styrke-forholdet-i-2027",
+      "source": "DR",
+      "published_at": "2026-12-31T03:17:56Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Mindst 37 døde under ekstrem hedebølge med op til 55 grader i Argentina",
+      "url": "https://www.dr.dk/nyheder/seneste/mindst-37-doede-under-ekstrem-hedeboelge-med-op-til-55-grader-i-argentina",
+      "source": "DR",
+      "published_at": "2026-12-31T00:56:59Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Blogindlæg: Det er (mere) kompliceret",
+      "url": "https://www.version2.dk/holdning/det-er-mere-kompliceret",
+      "source": "Version2",
+      "published_at": "2026-12-31T00:21:14Z",
+      "summary": "Jeg kom til at se Oppenheimer filmen her til aften.Jeg har læst mere end én hyldemeter om atomvåbnen, fra Richard Rhodes definitive tetralogi til The Leaky Establishment over Nuclear Hostages og derfor kom Oppenheimer filmen aldrig på min TODO liste, for det kan ingen spillefilm forløse.Til sammenligning lavede Peter Jackson lavede seks spillefilm ud af 20cm Tolkien.Men når nu min bedre halvdel alligevel så den, så jeg også med.Som film beset er der absolut ikke noget at klage over.Det er et flot og audiovisuelt genialt kunstværk, som ikke kan efterlade nogen i den vildfarelse at det er en dok",
+      "category": "samfund"
+    },
     {
       "title": "Techgiganter lider nederlag i kamp mod lov om børns brug af sociale medier",
       "url": "https://www.dr.dk/nyheder/seneste/techgiganter-lider-nederlag-i-kamp-mod-lov-om-boerns-brug-af-sociale-medier",
@@ -456,140 +592,12 @@
       "category": "samfund"
     },
     {
-      "title": "Trump: “Rigtig gode samtaler” med Cuba",
-      "url": "https://borsen.dk/nyheder/udland/trump-rigtig-gode-samtaler-med-cuba",
-      "source": "Børsen",
-      "published_at": "2026-12-30T05:10:42Z",
-      "summary": "USA ønsker et frit Cuba, siger Trump. Marco Rubio er i tæt kontakt med cubanske embedsmænd, lyder det",
-      "category": "samfund"
-    },
-    {
-      "title": "Clinton-rådgiver: USA kan stå foran et historisk magtskifte",
-      "url": "https://borsen.dk/nyheder/udland/clinton-radgiver-usa-kan-sta-foran-et-historisk-magtskifte",
-      "source": "Børsen",
-      "published_at": "2026-12-30T05:00:00Z",
-      "summary": "Demokraternes overvældende sejr ved midtvejsvalget kan bane vejen for mange års demokratisk dominans i amerikansk politik, vurderer den tidligere Clinton-rådgiver William A. Galston i et interview med Børsen. Men partiet står over for to afgørende prøver",
-      "category": "samfund"
-    },
-    {
       "title": "Synspunkt: Hvad cyberpakken mangler: Danmarks cybersikkerhed stopper ikke ved statens ressortgrænser",
       "url": "https://www.version2.dk/holdning/hvad-cyberpakken-mangler-danmarks-cybersikkerhed-stopper-ikke-ved-statens-ressortgraenser",
       "source": "Version2",
       "published_at": "2026-12-30T05:00:00Z",
       "summary": "822 millioner kroner til styrket cybersikkerhed er en vigtig og nødvendig investering. Men hvor er støtten til kommunerne, som sikrer det digitale fundament for vores borgernære velfærd?",
       "category": "teknik"
-    },
-    {
-      "title": "Aktieluk i USA: Renter og chipfald sendte aktier en smule ned",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-renter-og-chipfald-sendte-aktier-en-smule-ned",
-      "source": "Børsen",
-      "published_at": "2026-12-29T21:14:17Z",
-      "summary": "De amerikanske aktier faldt tirsdag igen let tilbage med røde tal ud for langt flertallet af store selskabsnavne.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Techgiganter skal lukke græske børns konti på sociale medier fra nytår",
-      "url": "https://borsen.dk/nyheder/udland/techgiganter-skal-lukke-graeske-borns-konti-pa-sociale-medier-fra-nytar",
-      "source": "Børsen",
-      "published_at": "2026-12-29T20:00:26Z",
-      "summary": "Græske børn under 15 år vil fra 1. januar 2027 ikke kunne tilgå sociale medier. Initiativet går under navnet “Gen Free”, og formålet er at beskytte børn mod de risici, der er forbundet med et overdrevent forbrug af sociale medier. Det skriver Euronews .",
-      "category": "økonomi"
-    },
-    {
-      "title": "Apoteker og Matas stopper salg af øjendråber med PFAS-stof",
-      "url": "https://www.dr.dk/nyheder/seneste/apoteker-og-matas-stopper-salg-af-oejendraaber-med-pfas-stof",
-      "source": "DR",
-      "published_at": "2026-12-29T19:31:31Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "“2027 kan blive endnu et uroligt år med gode aktieafkast”",
-      "url": "https://borsen.dk/nyheder/opinion/2027-kan-blive-endnu-et-uroligt-ar-med-gode-aktieafkast",
-      "source": "Børsen",
-      "published_at": "2026-12-29T19:30:00Z",
-      "summary": "Historisk har selv betydelige kursfald undervejs ikke forhindret de fleste investeringsår i at ende positivt. Det er værd at huske, når markederne igen bliver sat på prøve.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Trump vender blikket mod verden efter valgnederlag – og bekymrer USA’s allierede",
-      "url": "https://borsen.dk/nyheder/proeconomist/trump-vender-blikket-mod-verden-efter-valgnederlag-og-bekymrer-usas-allierede",
-      "source": "Børsen",
-      "published_at": "2026-12-29T18:30:00Z",
-      "summary": "USA’s allierede forbereder sig på Donald Trumps sidste to år",
-      "category": "samfund"
-    },
-    {
-      "title": "TCM vil selv fortsætte drift af tre af konkursramt partners butikker",
-      "url": "https://borsen.dk/nyheder/virksomheder/tcm-vil-selv-fortsaette-drift-af-tre-af-konkursramt-partners-butikker",
-      "source": "Børsen",
-      "published_at": "2026-12-29T17:59:53Z",
-      "summary": "TCM Group har i kølvandet af en konkurs hos en franchisepartner hos Svane indgået en aftale om at overtage aktiverne og fortsætte driften i to af de ramte Svane-butikker i Køge og Næstved, ligesom køkkenkoncernen også har indgået en betinget aftale, som fortsat forudsætter kurators godkendelse, om…",
-      "category": "samfund"
-    },
-    {
-      "title": "Anholdt for at opbevare over 1.000 kanonslag og krysantemumbomber i varebil",
-      "url": "https://www.dr.dk/nyheder/seneste/anholdt-opbevare-over-1-000-kanonslag-og-krysantemumbomber-i-varebil",
-      "source": "DR",
-      "published_at": "2026-12-29T17:34:26Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Aktiestatus i USA: Aktier sætter sig igen – Alphabet ramt af Gemini-hack",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/aktiestatus-i-usa-aktier-saetter-sig-igen-alphabet-ramt-af-gemini-hack",
-      "source": "Børsen",
-      "published_at": "2026-12-29T17:33:59Z",
-      "summary": "De amerikanske aktier falder tirsdag igen tilbage med røde tal ud for langt de fleste store selskabsnavne.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Han arbejdede fem år for Palantir: Nu deler han sin historie",
-      "url": "https://borsen.dk/nyheder/virksomheder/han-arbejdede-fem-ar-for-palantir-nu-deler-han-sin-historie",
-      "source": "Børsen",
-      "published_at": "2026-12-29T17:13:08Z",
-      "summary": "Med en fortid i Afghanistan og PET blev Morten Kromann en del af den amerikanske tech-gigant Palantir. Nu fortæller han om en usædvanlig virksomhedskultur, en excentrisk milliardær og en fælles mission mod det onde",
-      "category": "økonomi"
-    },
-    {
-      "title": "Dansk FN-repræsentant: Vi må ikke glemme det cubanske folk",
-      "url": "https://borsen.dk/nyheder/udland/dansk-fn-repraesentant-vi-ma-ikke-glemme-det-cubanske-folk",
-      "source": "Børsen",
-      "published_at": "2026-12-29T17:02:00Z",
-      "summary": "FN-repræsentanten har fremsat danske bekymringer i FN's Sikkerhedsråd i forbindelse med USA's angreb i Cuba",
-      "category": "samfund"
-    },
-    {
-      "title": "Større tyveri af ladekabler i Nordjylland",
-      "url": "https://www.dr.dk/nyheder/seneste/stoerre-tyveri-af-ladekabler-i-nordjylland",
-      "source": "DR",
-      "published_at": "2026-12-29T16:36:57Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Trump: 1.400 krigsfanger bliver udvekslet inden nytår",
-      "url": "https://www.dr.dk/nyheder/seneste/trump-1-400-krigsfanger-bliver-udvekslet-inden-nytaar",
-      "source": "DR",
-      "published_at": "2026-12-29T14:59:31Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Systemkritiker meldes tilbageholdt i Cuba efter USA's angreb",
-      "url": "https://www.dr.dk/nyheder/seneste/systemkritiker-meldes-tilbageholdt-i-cuba-efter-usa-s-angreb",
-      "source": "DR",
-      "published_at": "2026-12-29T14:58:31Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Spaniens konge udpeger formelt Feijóo som premierministerkandidat",
-      "url": "https://www.dr.dk/nyheder/seneste/spaniens-konge-udpeger-formelt-feijoo-som-premierministerkandidat",
-      "source": "DR",
-      "published_at": "2026-12-29T14:34:34Z",
-      "summary": "",
-      "category": "samfund"
     },
     {
       "title": "Anthropic erkender: Høstede data om Claude-bruger med skjult modul",
