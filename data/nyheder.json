@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:57:49Z",
+  "generated_at": "2026-12-31T00:50:52Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,86 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Techgiganter lider nederlag i kamp mod lov om børns brug af sociale medier",
+      "url": "https://www.dr.dk/nyheder/seneste/techgiganter-lider-nederlag-i-kamp-mod-lov-om-boerns-brug-af-sociale-medier",
+      "source": "DR",
+      "published_at": "2026-12-30T22:56:14Z",
+      "summary": "",
+      "category": "teknik"
+    },
+    {
+      "title": "Rødt kort kickstarter Liverpool-comeback, der ender i stor sejr",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13130018#liveblog-embed",
+      "source": "DR",
+      "published_at": "2026-12-30T22:18:12Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Crystal Palace skuffer på hjemmebane",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13129790#liveblog-embed",
+      "source": "DR",
+      "published_at": "2026-12-30T21:35:48Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Nytår begynder med våbenhvile mellem Ukraine og Rusland",
+      "url": "https://borsen.dk/nyheder/udland/nytar-begynder-med-vabenhvile-mellem-ukraine-og-rusland",
+      "source": "Børsen",
+      "published_at": "2026-12-30T21:21:49Z",
+      "summary": "En våbenhvile mellem Rusland og Ukraine er onsdag aften officielt trådt i kraft i anledning af nytåret. Våbenhvilen begyndte kl. 22.01 dansk tid. Den skal efter planen sikre 48 timer uden angreb mellem de to lande. Det er den anden af i alt tre våbenhviler hen over jul og nytår.",
+      "category": "samfund"
+    },
+    {
+      "title": "Aktieluk i USA: Rentefrygt sendte aktier ned – Micron fortsatte nedtur",
+      "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-rentefrygt-sendte-aktier-ned-micron-fortsatte-nedtur",
+      "source": "Børsen",
+      "published_at": "2026-12-30T21:09:03Z",
+      "summary": "Onsdag faldt de amerikanske aktier tungt, da investorerne fortsat var skeptiske over for teknologiaktierne med udsigten til skarpere eksportkontrol af chips, da der kom nye bekymrende meldinger fra AI-fronten, og da referatet af det seneste rentemøde i den amerikanske centralbank understregede…",
+      "category": "økonomi"
+    },
+    {
+      "title": "Novo planter potentielt nytårsforsæt midt i New Yorks store nytårsfest",
+      "url": "https://borsen.dk/nyheder/virksomheder/novo-planter-potentielt-nytarsforsaet-midt-i-new-yorks-store-nytarsfest",
+      "source": "Børsen",
+      "published_at": "2026-12-30T20:30:00Z",
+      "summary": "Når omkring 100.000 amerikanere samles til nytårsfejring på Times Square i New York, vil nogle af dem måske blive inspireret til et nytårsforsæt om at smide nogle kilo i 2027.",
+      "category": "samfund"
+    },
+    {
+      "title": "Næsten hele Kyiv uden strøm efter angreb få timer inden våbenhvile",
+      "url": "https://borsen.dk/nyheder/udland/naesten-hele-kyiv-uden-strom-efter-angreb-fa-timer-inden-vabenhvile",
+      "source": "Børsen",
+      "published_at": "2026-12-30T20:08:27Z",
+      "summary": "En våbenhvile mellem Ukraine og Rusland skal efter planen træde i kraft kl. 22.01 dansk tid",
+      "category": "samfund"
+    },
+    {
+      "title": "Investeringsstrateg ser amerikansk renteløft allerede i januar",
+      "url": "https://borsen.dk/nyheder/okonomi/investeringsstrateg-ser-amerikansk-renteloft-allerede-i-januar",
+      "source": "Børsen",
+      "published_at": "2026-12-30T20:02:50Z",
+      "summary": "Onsdagens referat af det seneste rentemøde, for tre uger siden, viste, at ledelsen i Federal Reserve ser mere anstrengt på inflationsudviklingen, end centralbankformand Kevin Warsh på sin pressekonference efterfølgende gav udtryk for.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Mindst 4.400 migranter er døde eller forsvundet til søs i år",
+      "url": "https://www.dr.dk/nyheder/seneste/mindst-4-400-migranter-er-doede-eller-forsvundet-til-soes-i-aar",
+      "source": "DR",
+      "published_at": "2026-12-30T19:34:39Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Flere amerikanske centralbankchefer åbne for dobbelte renteløft",
+      "url": "https://borsen.dk/nyheder/okonomi/flere-amerikanske-centralbankchefer-abne-for-dobbelte-renteloft",
+      "source": "Børsen",
+      "published_at": "2026-12-30T19:22:10Z",
+      "summary": "Ledelsen i den amerikanske centralbank, Federal Reserve, var på sit seneste rentemøde for tre uger siden fuldstændigt enige om at hæve renten, men flere af dem havde været parate til at hæve renten med det dobbelte af det vedtagne.",
+      "category": "økonomi"
+    },
     {
       "title": "Aktiestatus i USA: Fortsat intet julerally – Apple, Nvidia, Alphabet og Meta tynger",
       "url": "https://borsen.dk/nyheder/generelt/aktiestatus-i-usa-fortsat-intet-julerally-apple-nvidia-alphabet-og-meta-tynger",
@@ -16,7 +96,7 @@
       "category": "økonomi"
     },
     {
-      "title": "Færdselsuheld forstyrrer togtrafikken mellem Varde og Nr. Nebel",
+      "title": "Nu kører der igen tog mellem Varde og Nr. Nebel",
       "url": "https://www.dr.dk/nyheder/seneste/faerdselsuheld-forstyrrer-togtrafikken-mellem-varde-og-nr-nebel",
       "source": "DR",
       "published_at": "2026-12-30T18:12:12Z",
@@ -56,8 +136,8 @@
       "category": "samfund"
     },
     {
-      "title": "Afrikas handelsboom har en slagside – nu vil rederierne drage fordel af den",
-      "url": "https://borsen.dk/nyheder/virksomheder/afrikas-handelsboom-har-en-slagside-nu-vil-rederierne-drage-fordel-af-den",
+      "title": "Tomme containere er en dyr hovedpine: Afrikas nye fabrikker kan blive løsningen",
+      "url": "https://borsen.dk/nyheder/virksomheder/tomme-containere-er-en-dyr-hovedpine-afrikas-nye-fabrikker-kan-blive-losningen",
       "source": "Børsen",
       "published_at": "2026-12-30T17:05:00Z",
       "summary": "Afrikas voksende import efterlader rederierne med et bjerg af tomme containere. Men nye fabrikker og mere lokal forarbejdning kan ændre regnestykket for verdens største rederier",
@@ -480,59 +560,11 @@
       "category": "samfund"
     },
     {
-      "title": "Aktier i Europa: Energi og banker trak op i næsten fladt marked",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/aktier-i-europa-energi-og-banker-trak-op-i-naesten-fladt-marked",
-      "source": "Børsen",
-      "published_at": "2026-12-29T16:53:45Z",
-      "summary": "De europæiske aktiebørser skiftede flere gange i løbet af tirsdagen mellem små fald og ligeså små stigninger, men det endte med et marginalt plus til det brede Stoxx 600-indeks. I London, Paris og Frankfurt sluttede de ledende indeks også næsten uændret. “Det er på mange måder stille og roligt.",
-      "category": "økonomi"
-    },
-    {
       "title": "Større tyveri af ladekabler i Nordjylland",
       "url": "https://www.dr.dk/nyheder/seneste/stoerre-tyveri-af-ladekabler-i-nordjylland",
       "source": "DR",
       "published_at": "2026-12-29T16:36:57Z",
       "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Holger Rune har tjent 100 mio. kr. i præmiepenge: Sådan investerer han og familien",
-      "url": "https://borsen.dk/nyheder/pleasure/holger-rune-har-tjent-100-mio-kr-i-praemiepenge-sadan-investerer-han-og-familien",
-      "source": "Børsen",
-      "published_at": "2026-12-29T16:30:56Z",
-      "summary": "23-årige Holger Rune har allerede tjent mere end de fleste på et helt liv, og han er nu begyndt at lade pengene yngle.",
-      "category": "samfund"
-    },
-    {
-      "title": "Musk, Altman og Amodei skal stå skoleret ved høring om AI-sikkerhed til februar",
-      "url": "https://borsen.dk/nyheder/udland/musk-altman-og-amodei-skal-sta-skoleret-ved-horing-om-ai-sikkerhed-til-februar",
-      "source": "Børsen",
-      "published_at": "2026-12-29T16:10:13Z",
-      "summary": "Verdens rigeste mand, Elon Musk, Sam Altman fra Open AI og Dario Amodei fra Anthropic skal stå skoleret i Repræsentanternes Hus den 9. februar ved en høring. Det skriver flere medier. Ifølge The New York Times drejer det sig om sikkerheden i forhold til kunstig intelligens, AI.",
-      "category": "teknik"
-    },
-    {
-      "title": "Jacob Pedersen: Novo kan løfte danske aktier i 2027",
-      "url": "https://borsen.dk/nyheder/marketreports/jacob-pedersen-novo-kan-lofte-danske-aktier-i-2027",
-      "source": "Børsen",
-      "published_at": "2026-12-29T16:02:44Z",
-      "summary": "C25-indekset steg 0,1 pct. i tirsdagens handel",
-      "category": "økonomi"
-    },
-    {
-      "title": "Opkøbsivrig it-koncern nærmer sig 1 mia. kr.",
-      "url": "https://borsen.dk/nyheder/virksomheder/opkobsivrig-it-koncern-naermer-sig-1-mia-kr",
-      "source": "Børsen",
-      "published_at": "2026-12-29T16:00:00Z",
-      "summary": "Den opkøbsivrige teknologivirksomhed CCIT Group med hovedsæde i Odense har slået til igen. Og denne gang debuterer virksomheden med et opkøb i udlandet. CCIT har indgået aftale om overtagelse af svenske ITS Nordic AB.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Londons indbyggere flygter fra de høje boligpriser",
-      "url": "https://borsen.dk/nyheder/udland/londons-indbyggere-flygter-fra-de-hoje-boligpriser",
-      "source": "Børsen",
-      "published_at": "2026-12-29T15:45:00Z",
-      "summary": "London har siden 2006 oplevet den største fraflytning blandt hovedstæderne i den industrialiserede verden. Det viser en undersøgelse fra OECD , som får flere økonomer til at tale om behovet for at understøtte Londons “genopblomstring”.",
       "category": "samfund"
     },
     {
@@ -565,38 +597,6 @@
       "source": "Version2",
       "published_at": "2026-12-29T12:58:40Z",
       "summary": "En bruger rapporterede om en skjult funktion i Claude, som kunne bygge en detaljeret profil af brugeren. Anthropic har nu fjernet funktionen.",
-      "category": "samfund"
-    },
-    {
-      "title": "DSB lukker billetautomater over nytår",
-      "url": "https://www.dr.dk/nyheder/seneste/dsb-lukker-billetautomater-over-nytaar",
-      "source": "DR",
-      "published_at": "2026-12-29T10:19:41Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Kosmetiktyv rev vagt i skægget",
-      "url": "https://www.dr.dk/nyheder/seneste/kosmetiktyv-rev-vagt-i-skaegget",
-      "source": "DR",
-      "published_at": "2026-12-29T08:58:53Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Finland anskaffer nyt radarsystem",
-      "url": "https://www.dr.dk/nyheder/seneste/finland-anskaffer-nyt-radarsystem",
-      "source": "DR",
-      "published_at": "2026-12-29T08:23:30Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
-      "title": "Politi overvåger igen torv i Aarhus til nytår",
-      "url": "https://www.dr.dk/nyheder/seneste/politi-overvaager-igen-torv-i-aarhus-til-nytaar",
-      "source": "DR",
-      "published_at": "2026-12-29T08:03:08Z",
-      "summary": "",
       "category": "samfund"
     },
     {
