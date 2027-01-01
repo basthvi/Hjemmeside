@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:08:13Z",
+  "generated_at": "2027-01-01T12:05:05Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,102 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Kina varsler modsvar på amerikansk forbud mod kinesiske biler",
+      "url": "https://borsen.dk/nyheder/udland/kina-varsler-modsvar-pa-amerikansk-forbud-mod-kinesiske-biler",
+      "source": "Børsen",
+      "published_at": "2027-01-01T12:02:21Z",
+      "summary": "En ny amerikansk lov vil holde kinesiske bilproducenter ude af det amerikanske marked frem til mindst 2042. Nu varsler Kina modforanstaltninger",
+      "category": "samfund"
+    },
+    {
+      "title": "Uheld spærrer strækning på motorvej mod Esbjerg - pas på, det er glat",
+      "url": "https://www.dr.dk/nyheder/seneste/uheld-spaerrer-straekning-paa-motorvej-mod-esbjerg",
+      "source": "DR",
+      "published_at": "2027-01-01T11:43:48Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Kongen: Danmark står stærkere tilbage efter Grønland-aftale",
+      "url": "https://borsen.dk/nyheder/samfund/kongen-danmark-star-staerkere-tilbage-efter-gronland-aftale",
+      "source": "Børsen",
+      "published_at": "2027-01-01T11:24:53Z",
+      "summary": "Kongen kom i sin nytårstale ind på den aftale om Grønlands fremtid, som blev indgået med USA tidligere i år",
+      "category": "samfund"
+    },
+    {
+      "title": "AI buldrer frem, og Trump mister magt: Verden går et uroligt år i møde",
+      "url": "https://borsen.dk/nyheder/proeconomist/ai-buldrer-frem-og-trump-mister-magt-verden-gar-et-uroligt-ar-i-mode",
+      "source": "Børsen",
+      "published_at": "2027-01-01T11:06:14Z",
+      "summary": "Forvent dramatiske op- og nedture, efterhånden som trumpismen mister styrke, og avanceret kunstig intelligens vinder frem, skriver Zanny Minton Beddoes, chefredaktør, The Economist",
+      "category": "teknik"
+    },
+    {
+      "title": "Trump udpeger ny fungerende FN-ambassadør",
+      "url": "https://borsen.dk/nyheder/udland/trump-udpeger-ny-fungerende-fn-ambassador",
+      "source": "Børsen",
+      "published_at": "2027-01-01T10:19:55Z",
+      "summary": "Lee Zeldin, der er nuværende chef for USA's miljøstyrelse, skal midlertidigt repræsentere landet i FN",
+      "category": "ledelse"
+    },
+    {
+      "title": "Ukraines militær melder om seks dræbte under nytårsvåbenhvile",
+      "url": "https://borsen.dk/nyheder/udland/ukraines-militaer-melder-om-seks-draebte-under-nytarsvabenhvile",
+      "source": "Børsen",
+      "published_at": "2027-01-01T09:42:34Z",
+      "summary": "Både Rusland og Ukraine anklager hinanden for overtrædelser af en nytårsvåbenhvile, som begyndte sent onsdag",
+      "category": "samfund"
+    },
+    {
+      "title": "Trump skruer op for tolden mod Canada – Carney varsler muligt modsvar",
+      "url": "https://borsen.dk/nyheder/udland/trump-skruer-op-for-tolden-mod-canada-carney-varsler-muligt-modsvar",
+      "source": "Børsen",
+      "published_at": "2027-01-01T09:18:57Z",
+      "summary": "Godt fire måneder efter at handelsforhandlingerne mellem USA og Canada kollapsede, vil Donald Trump nu hæve tolden på canadiske biler og bilkomponenter",
+      "category": "samfund"
+    },
+    {
+      "title": "“AI ændrer, hvilke idéer det kan betale sig at forfølge”",
+      "url": "https://borsen.dk/nyheder/opinion/ai-aendrer-hvilke-ideer-det-kan-betale-sig-at-forfolge",
+      "source": "Børsen",
+      "published_at": "2027-01-01T08:55:23Z",
+      "summary": "Generativ AI kan udligne betydelige kompetenceforskelle. Vi kan i dag analysere data, skrive kode og udvikle prototyper uden at have den tekniske ekspertise, det tidligere krævede.",
+      "category": "teknik"
+    },
+    {
+      "title": "Trump: Ingen nært forestående planer i forhold til Iran",
+      "url": "https://borsen.dk/nyheder/udland/trump-ingen-naert-forestaende-planer-i-forhold-til-iran",
+      "source": "Børsen",
+      "published_at": "2027-01-01T08:21:38Z",
+      "summary": "Efter mediers meldinger om mulige angreb mod Iran siger Trump, at der ikke er umiddelbart forestående planer",
+      "category": "samfund"
+    },
+    {
+      "title": "Zelenskyj kalder Ukraine for en såret løvinde i sin nytårstale",
+      "url": "https://borsen.dk/nyheder/udland/zelenskyj-kalder-ukraine-for-en-saret-lovinde-i-sin-nytarstale",
+      "source": "Børsen",
+      "published_at": "2027-01-01T08:08:51Z",
+      "summary": "Ukraines præsident fremhæver ukrainernes styrke og mod i sin tale til nationen i anledning af nytåret",
+      "category": "samfund"
+    },
+    {
+      "title": "Ung pige i kritisk tilstand efter påkørsel i nat",
+      "url": "https://www.dr.dk/nyheder/seneste/ung-pige-i-kritisk-tilstand-efter-paakoersel-i-nat",
+      "source": "DR",
+      "published_at": "2027-01-01T07:53:00Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Her er årets værste C25-aktier: Én er næsten halveret",
+      "url": "https://borsen.dk/nyheder/investor/her-er-arets-vaerste-c25-aktier-en-er-naesten-halveret",
+      "source": "Børsen",
+      "published_at": "2027-01-01T07:00:00Z",
+      "summary": "To historiske danske vinderaktier er blandt årets største skuffelser i C25-indekset. Flere investorer tror dog på comeback i 2027",
+      "category": "økonomi"
+    },
     {
       "title": "Trump udpeger miljøchef til fungerende FN-ambassadør",
       "url": "https://www.dr.dk/nyheder/seneste/trump-udpeger-miljoechef-til-fungerende-fn-ambassadoer",
@@ -376,14 +472,6 @@
       "category": "økonomi"
     },
     {
-      "title": "Større mængde ulovligt fyrværkeri beslaglagt i Tønder",
-      "url": "https://www.dr.dk/nyheder/seneste/stoerre-maengde-ulovligt-fyrvaerkeri-beslaglagt-i-toender",
-      "source": "DR",
-      "published_at": "2026-12-30T16:45:08Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "Putin efter opkald med Trump: Nye fredsforhandlinger på vej",
       "url": "https://borsen.dk/nyheder/udland/putin-efter-opkald-med-trump-nye-fredsforhandlinger-pa-vej",
       "source": "Børsen",
@@ -406,14 +494,6 @@
       "published_at": "2026-12-30T16:10:03Z",
       "summary": "Årets sidste handler er gennemført på Københavns Fondsbørs, hvor C25-indekset onsdag lukker i indeks 2027,07 efter en stigning på 0,02 pct. Dermed slutter de danske eliteaktier i 2026 med et samlet plus på 11,1 pct.",
       "category": "økonomi"
-    },
-    {
-      "title": "Houthi-ministerium melder om 12 dræbte i saudisk angreb",
-      "url": "https://www.dr.dk/nyheder/seneste/houthi-ministerium-melder-om-12-draebte-i-saudisk-angreb",
-      "source": "DR",
-      "published_at": "2026-12-30T15:40:25Z",
-      "summary": "",
-      "category": "samfund"
     },
     {
       "title": "Forsikringsformand ser fusion medføre kæmpe ændring i If-ansattes arbejdsliv",
@@ -512,86 +592,6 @@
       "category": "økonomi"
     },
     {
-      "title": "Hvor har Saxo Bank-formand sin formue stående?",
-      "url": "https://borsen.dk/nyheder/quiz/hvor-har-saxo-bank-formand-sin-formue-staende",
-      "source": "Børsen",
-      "published_at": "2026-12-30T10:05:30Z",
-      "summary": "Test din viden om årets børsskandaler, vinderaktier og opsigtsvækkende strategier",
-      "category": "økonomi"
-    },
-    {
-      "title": "Regioners logoskifte koster 11 mio. kr.",
-      "url": "https://borsen.dk/nyheder/samfund/regioners-logoskifte-koster-11-mio-kr",
-      "source": "Børsen",
-      "published_at": "2026-12-30T09:37:57Z",
-      "summary": "Det kommer til at koste millioner at udskifte logoer og design på skilte ved hospitaler, regionshuse, ambulancer, uniformer og sengelinned ved sammenlægningen af Region Sjælland og Region Hovedstaden.",
-      "category": "samfund"
-    },
-    {
-      "title": "Stor investeringsbank sælger kryptoforretning",
-      "url": "https://borsen.dk/nyheder/finans/stor-investeringsbank-saelger-kryptoforretning",
-      "source": "Børsen",
-      "published_at": "2026-12-30T09:08:29Z",
-      "summary": "Den japanske investeringsbank Nomura sælger sin kryptoforretning Laser Digital, som har belastet koncernens indtjening. Det skriver Bloomberg News. Køberen er London-baserede Marex Group, som er en mægler med aktiviteter inden for blandt andet metaller og energi.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Hun byttede cheftitlen ud med en årelang drøm: “Jeg var helt klar til at komme ud”",
-      "url": "https://borsen.dk/nyheder/samfund/hun-byttede-cheftitlen-ud-med-en-arelang-drom-jeg-var-helt-klar-til-at-komme-ud",
-      "source": "Børsen",
-      "published_at": "2026-12-30T09:00:00Z",
-      "summary": "Jasmina Pless arbejdede i årevis for at forbedre vilkårene for danske iværksættere. Men for halvandet år siden byttede hun de bonede gulve, gunstige vilkår og cheftitlen ud med madpakker, en hangar i Avedøre og rollen som medstifter",
-      "category": "ledelse"
-    },
-    {
-      "title": "Tillidsmand: Fusioner af banker er ikke for børn",
-      "url": "https://borsen.dk/nyheder/finans/tillidsmand-fusioner-af-banker-er-ikke-for-born",
-      "source": "Børsen",
-      "published_at": "2026-12-30T08:45:00Z",
-      "summary": "Det er et kæmpe arbejde at lægge banker sammen, og det kan tage lang tid, lyder det fra tre tillidsfolk i tre danske bankfusioner",
-      "category": "økonomi"
-    },
-    {
-      "title": "Hackere truer: Tre nederlandske banker låser kunders konti",
-      "url": "https://borsen.dk/nyheder/finans/hackere-truer-tre-nederlandske-banker-laser-kunders-konti",
-      "source": "Børsen",
-      "published_at": "2026-12-30T08:38:40Z",
-      "summary": "For at undgå ubudne gæster har kunders adgang til deres penge været begrænset",
-      "category": "økonomi"
-    },
-    {
-      "title": "Lydfil afslører topchef: Kalder kunder “galninge”",
-      "url": "https://borsen.dk/nyheder/virksomheder/lydfil-afslorer-topchef-kalder-kunder-galninge",
-      "source": "Børsen",
-      "published_at": "2026-12-30T08:28:51Z",
-      "summary": "På et internt møde taler den kriseramte luksusvarekæmpe Kerings administrerende direktør, Luca de Meo, – hvad nogen ville kalde bramfrit – om kunderne.",
-      "category": "ledelse"
-    },
-    {
-      "title": "Bocian: Verdens økonomi har gjort pessimisterne til skamme – igen",
-      "url": "https://borsen.dk/nyheder/okonomi/bocian-verdens-okonomi-har-gjort-pessimisterne-til-skamme-igen",
-      "source": "Børsen",
-      "published_at": "2026-12-30T08:21:43Z",
-      "summary": "Trods handelskrig, energikrise og geopolitiske spændinger har verdensøkonomien klaret sig bedre end ventet. Jeg tillader mig også at være optimist på vej ind i 2027. Denne gang dog med streg under forsigtig",
-      "category": "økonomi"
-    },
-    {
-      "title": "Aktiedarling spås stigning på 25 pct. – sådan åbner markedet",
-      "url": "https://borsen.dk/nyheder/marketreports/aktiedarling-spas-stigning-pa-25-pct-sadan-abner-markedet",
-      "source": "Børsen",
-      "published_at": "2026-12-30T08:07:48Z",
-      "summary": "C25-indekset stiger omkring 0,4 pct. kort efter åbning på årets sidste handelsdag. Her følger tre aktier i fokus: Chemometec: +1,75 pct. Chemometec, der producerer udstyr til celletælling, har fået et gevaldigt kursløft af Danske Bank, der venter et stærkt andet kvartal fra selskabet.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Kina advarer Mongoliet efter udnævnelse af 11-årig buddhistisk leder",
-      "url": "https://borsen.dk/nyheder/udland/kina-advarer-mongoliet-efter-udnaevnelse-af-11-arig-buddhistisk-leder",
-      "source": "Børsen",
-      "published_at": "2026-12-30T07:57:05Z",
-      "summary": "Kina har rettet en advarsel mod nabolandet Mongoliet, efter en 11-årig dreng tirsdag blev indsat som landets øverste buddhistiske leder ved en ceremoni i hovedstaden Ulaanbaatar. Det skriver Financial Times .",
-      "category": "samfund"
-    },
-    {
       "title": "Synspunkt: Hvad cyberpakken mangler: Danmarks cybersikkerhed stopper ikke ved statens ressortgrænser",
       "url": "https://www.version2.dk/holdning/hvad-cyberpakken-mangler-danmarks-cybersikkerhed-stopper-ikke-ved-statens-ressortgraenser",
       "source": "Version2",
@@ -605,14 +605,6 @@
       "source": "Version2",
       "published_at": "2026-12-29T12:58:40Z",
       "summary": "En bruger rapporterede om en skjult funktion i Claude, som kunne bygge en detaljeret profil af brugeren. Anthropic har nu fjernet funktionen.",
-      "category": "samfund"
-    },
-    {
-      "title": "Dansk kvinde delte »sortliste« med 42 mænd og fik et femårigt polititilhold: I dag er hun ambassadør for center mod vold",
-      "url": "https://www.version2.dk/artikel/dansk-kvinde-delte-sortliste-med-42-maend-og-fik-et-femaarigt-polititilhold-i-dag-er-hun-ambassadoer",
-      "source": "Version2",
-      "published_at": "2026-12-29T04:00:00Z",
-      "summary": "To dage før politiet udstedte et femårigt tilhold mod en 27-årig kvinde, blev hun præsenteret som officiel ambassadør for Center for Voldsforebyggelse. Organisationens Instagram-profil har undervejs liket hendes opslag om konflikten, men efter henvendelse fra Ingeniøren tager centret nu afstand fra en kontroversiel navneliste og gennemgår forløbet.",
       "category": "samfund"
     }
   ]
