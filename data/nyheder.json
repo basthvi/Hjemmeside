@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:05:05Z",
+  "generated_at": "2027-01-01T21:55:50Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,86 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Mette Frederiksen lavede mærkeligt humørskifte",
+      "url": "https://borsen.dk/nyheder/opinion/mette-frederiksen-lavede-maerkeligt-humorskifte",
+      "source": "Børsen",
+      "published_at": "2027-01-01T20:29:26Z",
+      "summary": "“Vi kan mere, end vi tror.” Lettelsens optimistiske budskab ville statsminister Mette Frederiksen (S) meget gerne efterlade millioner af danskere med i sofaerne på årets første dag. Europa kan, Danmark kan, vi kan, du kan.",
+      "category": "samfund"
+    },
+    {
+      "title": "AI kan ændre verdens magtbalance – og øge risikoen for krig",
+      "url": "https://borsen.dk/nyheder/proeconomist/ai-kan-aendre-verdens-magtbalance-og-oge-risikoen-for-krig",
+      "source": "Børsen",
+      "published_at": "2027-01-01T19:15:00Z",
+      "summary": "I 2027 vil det omsider blive tydeligt, hvilke konsekvenser kunstig intelligens får for internationale forhold, skriver Edward Carr, vicechefredaktør, The Economist",
+      "category": "teknik"
+    },
+    {
+      "title": "Mette Frederiksen varsler regulering af kunstig intelligens",
+      "url": "https://borsen.dk/nyheder/politik/4113507-mette-frederiksen-varsler-regulering-af-kunstig-intelligens",
+      "source": "Børsen",
+      "published_at": "2027-01-01T17:45:19Z",
+      "summary": "Flere pensionskroner skal investeres i Europa, og der skal fjernes byrder for de danske virksomheder. Sådan lyder det fra statsminister Mette Frederiksen (S) i den årlige nytårstale, hvor hun også varsler indgreb over for kunstig intelligens",
+      "category": "teknik"
+    },
+    {
+      "title": "“Autenticitet bliver en undskyldning for giftig ledelse”",
+      "url": "https://borsen.dk/nyheder/opinion/autenticitet-bliver-en-undskyldning-for-giftig-ledelse",
+      "source": "Børsen",
+      "published_at": "2027-01-01T16:15:00Z",
+      "summary": "I oktober fortalte 35 nuværende og tidligere ansatte i Danish Crown til Finans om en frygtkultur under topchef Niels Duedahl. Han afviste billedet, de tegnede, men sagde selv, at det var “fair” at betegne hans ledelsesstil som hård. En måned senere var han fyret.",
+      "category": "ledelse"
+    },
+    {
+      "title": "Polen opruster med stort droneskjold til 30 mia. kr.",
+      "url": "https://borsen.dk/nyheder/virksomheder/polen-opruster-med-stort-droneskjold-til-30-mia-kr",
+      "source": "Børsen",
+      "published_at": "2027-01-01T15:01:18Z",
+      "summary": "Et nyt, omfattende forsvarssystem skal gøre det billigere og mere effektivt at bekæmpe fjendtlige droner i Polen, der har en central placering på Natos østlige flanke. Systemet skal efter planen stå klar om et år",
+      "category": "samfund"
+    },
+    {
+      "title": "Der var markant flere boligsalg i 2026 end normalt",
+      "url": "https://borsen.dk/nyheder/okonomi/der-var-markant-flere-boligsalg-i-2026-end-normalt",
+      "source": "Børsen",
+      "published_at": "2027-01-01T14:24:06Z",
+      "summary": "I år var der et højere salg af villaer og sommerhuse end normalt. Lejlighedssalg lå på linje med tidligere år",
+      "category": "samfund"
+    },
+    {
+      "title": "Er du kongen af statistik? Test dig selv",
+      "url": "https://borsen.dk/nyheder/quiz/er-du-kongen-af-statistik-test-dig-selv",
+      "source": "Børsen",
+      "published_at": "2027-01-01T14:00:00Z",
+      "summary": "På Børsen bringer vi hver dag grafer, der på den ene eller anden måde fortæller en historie om den verden, vi lever i. Som regel gør vi os umage med at forklare, hvad der gemmer sig bag tallene. Men denne gang vender vi det på hovedet.",
+      "category": "økonomi"
+    },
+    {
+      "title": "Ny analyse: Ruslands fremrykning er næsten gået i stå i 2026",
+      "url": "https://borsen.dk/nyheder/udland/ny-analyse-ruslands-fremrykning-er-naesten-gaet-i-sta-i-2026",
+      "source": "Børsen",
+      "published_at": "2027-01-01T13:33:40Z",
+      "summary": "Ikke siden krigens begyndelse har Rusland på et år erobret så lidt territorium i Ukraine, viser analyse",
+      "category": "samfund"
+    },
+    {
+      "title": "Dagens prisoverblik: Følg elprisen time for time",
+      "url": "https://borsen.dk/nyheder/generelt/dagens-prisoverblik-folg-elprisen-time-for-time",
+      "source": "Børsen",
+      "published_at": "2027-01-01T13:22:14Z",
+      "summary": "På denne side kan du dag for dag følge med i, hvordan priserne på el, gas, benzin og diesel udvikler sig",
+      "category": "samfund"
+    },
+    {
+      "title": "“Europa skal lære af den benhårde konkurrence i Kina”",
+      "url": "https://borsen.dk/nyheder/opinion/europa-skal-laere-af-den-benharde-konkurrence-i-kina",
+      "source": "Børsen",
+      "published_at": "2027-01-01T13:00:00Z",
+      "summary": "Konkurrencen mellem kinesiske virksomheder og provinser har skabt både teknologiske landvindinger og massiv overkapacitet. Europa bør lære af det første uden at gentage det sidste.",
+      "category": "samfund"
+    },
     {
       "title": "Kina varsler modsvar på amerikansk forbud mod kinesiske biler",
       "url": "https://borsen.dk/nyheder/udland/kina-varsler-modsvar-pa-amerikansk-forbud-mod-kinesiske-biler",
@@ -16,7 +96,7 @@
       "category": "samfund"
     },
     {
-      "title": "Uheld spærrer strækning på motorvej mod Esbjerg - pas på, det er glat",
+      "title": "Esbjergmotorvejen er helt åben igen efter uheld",
       "url": "https://www.dr.dk/nyheder/seneste/uheld-spaerrer-straekning-paa-motorvej-mod-esbjerg",
       "source": "DR",
       "published_at": "2027-01-01T11:43:48Z",
@@ -496,60 +576,12 @@
       "category": "økonomi"
     },
     {
-      "title": "Forsikringsformand ser fusion medføre kæmpe ændring i If-ansattes arbejdsliv",
-      "url": "https://borsen.dk/nyheder/finans/forsikringsformand-ser-fusion-medfore-kaempe-aendring-i-if-ansattes-arbejdsliv",
-      "source": "Børsen",
-      "published_at": "2026-12-30T15:17:11Z",
-      "summary": "Mens If mener, at integrationen med Topdanmark er nået langt, så er forbundsformanden noget mere skeptisk",
-      "category": "ledelse"
-    },
-    {
-      "title": "Aktieåbning i USA: Cybersikkerhedsaktier fortsætter i vejret i fladt marked",
-      "url": "https://borsen.dk/nyheder/markedsberetninger/aktieabning-i-usa-cybersikkerhedsaktier-fortsaetter-i-vejret-i-fladt-marked",
-      "source": "Børsen",
-      "published_at": "2026-12-30T15:03:01Z",
-      "summary": "Der er meget små udsving på det amerikanske aktiemarked fra åbningen onsdag, hvor de tre ledende indeks kredser omkring tirsdagens slutniveau. Efter fem minutters handel ligger S&P 500-indekset 0,04 pct. højere, mens Nasdaq-indekset stiger 0,1 pct. Imens ligger Dow Jones-indekset marginalt lavere.",
-      "category": "økonomi"
-    },
-    {
       "title": "Hvor lang levetid har en iPhone? Ny lov afslører svaret",
       "url": "https://www.version2.dk/artikel/hvor-lang-levetid-har-en-iphone-ny-lov-afsloerer-svaret-0",
       "source": "Version2",
       "published_at": "2026-12-30T15:00:00Z",
       "summary": "Redaktionens favoritter: Fredag træder ny lovgivning i kraft fra EU, der betyder, at hardware-producenter som eksempelvis Apple bliver pålagt at deklarere levetiden på sine produkter.",
       "category": "teknik"
-    },
-    {
-      "title": "Fangeudveksling mellem Rusland og Ukraine er i gang",
-      "url": "https://borsen.dk/nyheder/udland/fangeudveksling-mellem-rusland-og-ukraine-er-i-gang",
-      "source": "Børsen",
-      "published_at": "2026-12-30T14:36:41Z",
-      "summary": "En fangeudveksling, som ifølge russiske medier finder sted onsdag, er seneste fase af en større udveksling",
-      "category": "samfund"
-    },
-    {
-      "title": "Zelenskyj: Rusland brugte nordkoreanske missiler i seneste angreb",
-      "url": "https://borsen.dk/nyheder/udland/zelenskyj-rusland-brugte-nordkoreanske-missiler-i-seneste-angreb",
-      "source": "Børsen",
-      "published_at": "2026-12-30T14:16:48Z",
-      "summary": "Ruslands præsident, Volodymyr Zelenskyj, meddelte tidligere onsdag om et “massivt” angreb fra russerne",
-      "category": "samfund"
-    },
-    {
-      "title": "Slutspurt redder afkastet for forsikringskæmper i 2026",
-      "url": "https://borsen.dk/nyheder/finans/slutspurt-redder-afkastet-for-forsikringskaemper-i-2026",
-      "source": "Børsen",
-      "published_at": "2026-12-30T14:02:13Z",
-      "summary": "En højesteretsdom og AI-frygt satte spor i forsikringsselskabers aktier gennem 2026",
-      "category": "økonomi"
-    },
-    {
-      "title": "400 hunde tjekkes ind på lufthavnshotel for at undgå nytårskrudt",
-      "url": "https://borsen.dk/nyheder/generelt/400-hunde-tjekkes-ind-pa-lufthavnshotel-for-at-undga-nytarskrudt",
-      "source": "Børsen",
-      "published_at": "2026-12-30T13:11:44Z",
-      "summary": "Et stigende antal hunde og deres ejere fejrer nytårsaften langtfra brag og farvestrålende glimt på himlen. Hos Clarion Hotel og søsterhotellet Comfort Hotel ved Københavns Lufthavn har 400 hunde og deres ejere indlogeret sig nytårsaften.",
-      "category": "samfund"
     },
     {
       "title": "Banedanmarks russiske it-affære arbejdede for Putins missilchef",
@@ -560,52 +592,12 @@
       "category": "økonomi"
     },
     {
-      "title": "Næsten hver femte dansker ser behov for et mere Rusland-neutralt parti",
-      "url": "https://borsen.dk/nyheder/politik/naesten-hver-femte-dansker-ser-behov-for-et-mere-rusland-neutralt-parti",
-      "source": "Børsen",
-      "published_at": "2026-12-30T12:53:25Z",
-      "summary": "En ny måling for Børsen viser, at et betydeligt mindretal efterspørger et parti, der vil gøre op med den dominerende sikkerhedspolitiske kurs i Danmark. Men betingelserne for et sådant parti er svære, vurderer professor",
-      "category": "økonomi"
-    },
-    {
-      "title": "Huscompagniet får ny storaktionær",
-      "url": "https://borsen.dk/nyheder/investor/huscompagniet-far-ny-storaktionaer",
-      "source": "Børsen",
-      "published_at": "2026-12-30T12:04:09Z",
-      "summary": "Nordic Compound Invest, der er stiftet af Jakob Have, har købt aktier i Huscompagniet. Det viser en meddelelse fra selskabet onsdag formiddag.",
-      "category": "økonomi"
-    },
-    {
-      "title": "Martin Haugaard mangler hænder – han finder dem på kanten af arbejdsmarkedet",
-      "url": "https://borsen.dk/nyheder/virksomheder/martin-haugaard-mangler-haender-han-finder-dem-pa-kanten-af-arbejdsmarkedet",
-      "source": "Børsen",
-      "published_at": "2026-12-30T11:00:00Z",
-      "summary": "En pulje på 80 mio. kr. skal hjælpe flere virksomheder til at ansætte udsatte ledige. Hos kantinevirksomheden Simply Cooking har det længe været en del af rekrutteringsstrategien",
-      "category": "økonomi"
-    },
-    {
-      "title": "Yen i kortvarig styrkelse på formodet intervention",
-      "url": "https://borsen.dk/nyheder/okonomi/yen-i-kortvarig-styrkelse-pa-formodet-intervention",
-      "source": "Børsen",
-      "published_at": "2026-12-30T10:53:22Z",
-      "summary": "Den japanske valuta, yen, blev for en kort bemærkning styrket onsdag morgen, da valutahandlerne formodede, at det japanske finansministerium var ude og intervenere for at støtte valutaen.",
-      "category": "økonomi"
-    },
-    {
       "title": "Synspunkt: Hvad cyberpakken mangler: Danmarks cybersikkerhed stopper ikke ved statens ressortgrænser",
       "url": "https://www.version2.dk/holdning/hvad-cyberpakken-mangler-danmarks-cybersikkerhed-stopper-ikke-ved-statens-ressortgraenser",
       "source": "Version2",
       "published_at": "2026-12-30T05:00:00Z",
       "summary": "822 millioner kroner til styrket cybersikkerhed er en vigtig og nødvendig investering. Men hvor er støtten til kommunerne, som sikrer det digitale fundament for vores borgernære velfærd?",
       "category": "teknik"
-    },
-    {
-      "title": "Anthropic erkender: Høstede data om Claude-bruger med skjult modul",
-      "url": "https://www.version2.dk/artikel/anthropic-erkender-hoestede-data-om-claude-bruger-med-skjult-modul",
-      "source": "Version2",
-      "published_at": "2026-12-29T12:58:40Z",
-      "summary": "En bruger rapporterede om en skjult funktion i Claude, som kunne bygge en detaljeret profil af brugeren. Anthropic har nu fjernet funktionen.",
-      "category": "samfund"
     }
   ]
 }
