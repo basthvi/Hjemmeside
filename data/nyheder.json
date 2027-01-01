@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:26:11Z",
+  "generated_at": "2027-01-01T01:08:13Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,22 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Trump udpeger miljøchef til fungerende FN-ambassadør",
+      "url": "https://www.dr.dk/nyheder/seneste/trump-udpeger-miljoechef-til-fungerende-fn-ambassadoer",
+      "source": "DR",
+      "published_at": "2026-12-31T21:47:34Z",
+      "summary": "",
+      "category": "samfund"
+    },
+    {
+      "title": "Kvinde i 80'erne død i lejlighedsbrand i Risskov",
+      "url": "https://www.dr.dk/nyheder/seneste/kvinde-i-80-erne-doed-i-lejlighedsbrand-i-risskov",
+      "source": "DR",
+      "published_at": "2026-12-31T21:10:33Z",
+      "summary": "",
+      "category": "samfund"
+    },
     {
       "title": "Mette Frederiksen reagerer på 'krudtkrig' i Odense",
       "url": "https://www.dr.dk/nyheder/seneste/mette-frederiksen-reagerer-paa-krudtkrig-i-odense",
@@ -424,14 +440,6 @@
       "category": "teknik"
     },
     {
-      "title": "Mand idømt retspsykiatrisk behandling for trusler ved svensk kongeslot",
-      "url": "https://www.dr.dk/nyheder/seneste/mand-idoemt-retspsykiatrisk-behandling-trusler-ved-svensk-kongeslot",
-      "source": "DR",
-      "published_at": "2026-12-30T14:53:40Z",
-      "summary": "",
-      "category": "samfund"
-    },
-    {
       "title": "Fangeudveksling mellem Rusland og Ukraine er i gang",
       "url": "https://borsen.dk/nyheder/udland/fangeudveksling-mellem-rusland-og-ukraine-er-i-gang",
       "source": "Børsen",
@@ -454,14 +462,6 @@
       "published_at": "2026-12-30T14:02:13Z",
       "summary": "En højesteretsdom og AI-frygt satte spor i forsikringsselskabers aktier gennem 2026",
       "category": "økonomi"
-    },
-    {
-      "title": "Lavalamper tilbagekaldes",
-      "url": "https://www.dr.dk/nyheder/seneste/lavalamper-tilbagekaldes",
-      "source": "DR",
-      "published_at": "2026-12-30T13:42:41Z",
-      "summary": "",
-      "category": "samfund"
     },
     {
       "title": "400 hunde tjekkes ind på lufthavnshotel for at undgå nytårskrudt",
