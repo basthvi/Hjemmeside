@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:55:50Z",
+  "generated_at": "2027-01-02T04:36:45Z",
   "sources_ok": [
     "DR",
     "Børsen",
@@ -7,6 +7,14 @@
   ],
   "source_errors": [],
   "items": [
+    {
+      "title": "Iranske statsmedier melder om eksplosioner i Teheran",
+      "url": "https://www.dr.dk/nyheder/seneste/iranske-statsmedier-melder-om-eksplosioner-i-teheran",
+      "source": "DR",
+      "published_at": "2027-01-01T22:45:28Z",
+      "summary": "",
+      "category": "samfund"
+    },
     {
       "title": "Mette Frederiksen lavede mærkeligt humørskifte",
       "url": "https://borsen.dk/nyheder/opinion/mette-frederiksen-lavede-maerkeligt-humorskifte",
@@ -509,14 +517,6 @@
       "source": "Børsen",
       "published_at": "2026-12-30T18:00:45Z",
       "summary": "Efter årtiers medieopmærksomhed nød Rigmor Zobel at være inkognito i Schweiz, hvor hun flyttede til med sin familie for 11 år siden. Nu er de voksne børn installeret i egne lejligheder, Rigmor Zobel har færre forpligtelser og er gået ind i en ny fase i sit liv",
-      "category": "samfund"
-    },
-    {
-      "title": "Magnus Carlsen vinder VM i lynskak for tiende gang",
-      "url": "https://www.dr.dk/sporten/seneste-sport/magnus-carlsen-vinder-vm-i-lynskak-tiende-gang",
-      "source": "DR",
-      "published_at": "2026-12-30T17:52:41Z",
-      "summary": "",
       "category": "samfund"
     },
     {
